@@ -14,7 +14,7 @@ Read `README.md` before building anything. It has the full pipeline, commands, s
 
 Before writing anything for a short (pitch, script, scene sheet), read this file, `README.md`, the hub's Overview tab and the hub tabs and repo folders of the last two shorts. Then write it the way those were written. On #16 a script was drafted without reading the hub, and the creator had to send it back.
 
-Ask the creator before you pick a topic, treat a script as final, spend credits (vidIQ, paid Flow, HeyGen), post or publish anything, or delete files.
+Ask the creator before you pick a topic, spend credits (vidIQ, paid Flow, HeyGen), post or publish anything, or delete files. From 27 Nov 2026 the creator wants to approve the topic only: once a pitch is picked, write the script and send it straight to recording, with no script sign-off (step 3's "Wait for the creator's OK" no longer applies).
 
 1. **Pitch.** Research AI news, papers and launches from the last 2–3 weeks, plus evergreen ideas. Check what is trending only when the creator asks: Google Trends' daily list, then vidIQ rising keywords and Shorts outliers (5 credits a call, so check the balance first). Pitch three ideas, each with a one-line hook, the real thing that happens said in one plain sentence, the real people it happens to, the primary source and why it matters in any country. Frame each one around a mystery or what's at stake for ordinary people (money, family, privacy, safety), never the technical term: the drama-led shorts ($1M math problem, 2,250 clouds) travel furthest. Wait for the pick.
 2. **Tab and folder.** Once a topic is picked, add the hub tab, a row in the posting tracker and `shorts/NN-slug/`.
@@ -79,6 +79,12 @@ Script standards, on top of the Rules below:
   2. The script sounds like a real person talking from experience, not generated narration: feelings, reactions and thinking out loud ("I didn't believe it either.", "Honestly? This one got to me."), and real people's documented stories in their own words. Never invent an experience for the creator's voice: ask for theirs, or tell a documented person's story and say who they are.
   3. Explain the real thing itself, plainly, as it happens. No stand-in objects or metaphors (the coin, the training wheels, the hospital).
 - Full videos (YouTube long-form, from 16 Nov) follow the same steps and rules, at the length the creator picks. A Short is cut from one only when the creator asks.
+- From #20 (27 Nov 2026), the channel focuses on brands, so brands see the work and pay for videos like it:
+  - each short is the true, sourced story of one brand's AI (what the brand did, who it happened to, the catch), pitched as three ideas for the creator's one tap;
+  - visuals look like UGC told as a whole story: phone-in-hand shots, a thumb scrolling real pages, phone-style captions, handheld sway, more sound effects and our own background score (never the brand's music);
+  - the brand's own footage, pages and logo carry every brand picture; generated clips (Flow, driven in the creator's browser, asking before spending credits) are only generic phone and room shots with no logos, within the limit of 10;
+  - it stays narration with AI labels on, never a fake first-person review or testimonial; a sponsored video is marked #ad / paid partnership;
+  - the voice is still the creator's ElevenLabs clone: they paste the script, record and send the WAV.
 - From #17, titles are written for the person searching: the human stakes, never the technical term. The YouTube title (main keyword in the first 40 characters) and the description's first line answer a question people search ("how to tell if it's really Mom calling"), then the hook follows. The Shorts feed still brings about 90% of views, so the first 2 seconds matter most (hub Overview, rule 9).
 - From #14, one short per episode, posted as it is on YouTube, TikTok and Instagram. No carousels, no Trial Reel variants and no Instagram-only posts (the creator dropped them on 30 Oct).
 - No face on camera for now.

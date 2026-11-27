@@ -11,7 +11,7 @@ subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "0.6", "-i", "assets/plate
 bg = base64.b64encode(open("work/cover_bg.jpg", "rb").read()).decode()
 logo = open("assets/logos/cocacola.svg").read().replace("<svg ", '<svg fill="#fff" style="height:40px;width:auto" ', 1)
 html = f"""<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="assets/base.css"><style>
-html, body {{ margin: 0; width: 1080px; height: 1920px; }}
+html, body {{ margin: 0; width: 1080px; height: 1920px; font-family: "InterV", sans-serif; }}
 .st {{ position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #04050a url(data:image/jpeg;base64,{bg}) center/cover; }}
 .sh {{ position: absolute; inset: 0; background: linear-gradient(180deg, rgba(4,5,10,0.92) 0%, rgba(4,5,10,0.55) 30%, rgba(4,5,10,0) 45%, rgba(4,5,10,0) 70%, rgba(4,5,10,0.85) 100%); }}
 .tag {{ position: absolute; left: 70px; top: 270px; display: inline-flex; align-items: center; gap: 14px; padding: 12px 24px 12px 18px; border-radius: 999px;
@@ -34,7 +34,8 @@ with sync_playwright() as p:
     b = p.chromium.launch()
     pg = b.new_page(viewport={"width": 1080, "height": 1920})
     pg.goto("file://" + __import__("os").path.abspath("cover20.html"))
-    pg.wait_for_timeout(600)
+    pg.evaluate("document.fonts.ready")
+    pg.wait_for_timeout(900)
     pg.screenshot(path="short20-cover.png")
     b.close()
 print("short20-cover.png")

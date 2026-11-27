@@ -559,7 +559,7 @@ def main():
         return
     n0, n1 = int(round(a.t0 * FPS)), int(round(a.t1 * FPS))
     p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-                          "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", "-movflags", "+faststart", a.out],
+                          "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-g", "30", "-keyint_min", "30", "-pix_fmt", "yuv420p", "-movflags", "+faststart", a.out],
                          stdin=subprocess.PIPE)
     for n in range(n0, n1):
         p.stdin.write(frame_at(n / FPS).tobytes())

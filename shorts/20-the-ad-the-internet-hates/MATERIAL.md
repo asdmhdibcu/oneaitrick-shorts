@@ -49,20 +49,18 @@ The look is UGC storytime, built around a hand-held phone: a slight handheld swa
 
 ## Material
 
+All in on 27 Nov. Coca-Cola's ads are the creator's downloads; the 2026 AI ad is a vertical TikTok cut. In the phone it plays full screen, and its 16:9 part (with London's Tower Bridge) plays on the TV and in the split.
+
 | Need | File name | What | Link |
 | --- | --- | --- | --- |
-| NEEDED | rec1_1995.mp4 | Screen recording, about 20 s, of the original 1995 ad: the trucks rolling through the snow as their lights come on. Full screen, Do Not Disturb on, no YouTube ad in it | https://www.youtube.com/results?search_query=coca-cola+holidays+are+coming+1995 |
-| NEEDED | rec2_ai2024.mp4 | About 20 s of the first AI version (2024), from Coca-Cola's own channel: trucks and people | https://www.youtube.com/results?search_query=coca-cola+holidays+are+coming+2024 |
-| NEEDED | rec3_ai2026.mp4 | About 20 s of this year's AI version: trucks and animals | https://www.youtube.com/results?search_query=coca-cola+holidays+are+coming+2026 |
-| NEEDED | rec4_enjoyjoy.mp4 | About 20 s of the 2026 US "Enjoy Joy" ad: backyard football, the turkey fryer | https://www.youtube.com/results?search_query=coca-cola+enjoy+joy |
-| NEEDED | flow01_phone_hold.mp4 | Flow, Veo 3.1 Fast, 9:16: a hand holding a phone with a green screen in a living room with Christmas lights (prompt sent in chat, 27 Nov) | https://labs.google/fx/tools/flow |
-| NEEDED | flow02_thumb_scroll.mp4 | Flow: a thumb scrolling a green-screen phone | same |
-| NEEDED | flow03_tv_glow.mp4 | Flow: a slow push toward a green-screen TV in a lit living room | same |
-| NEEDED | flow04_lights_slowmo.mp4 | Flow: fairy lights switching on in slow motion | same |
-| NEEDED | flow05_snow_street.mp4 | Flow: a slow-motion walk down a snowy street with Christmas lights | same |
-| NEEDED | flow06_phone_down.mp4 | Flow: a hand setting a phone face down on a sofa, slow motion | same |
+| DONE | rec1_1995.mp4 | The original 1995 ad, long version (480p, 61 s). Used: the lit truck fronts (13–15 s), the bridge (41 s, frozen for "weren't real either"), the trucks in town (46–48 s) | — |
+| DONE | rec2_ai2024.mp4 | The first AI version, 2024 (15 s cut, "Created by Real Magic AI"): the match cut, the tiles, behind Tindall and the catch | — |
+| DONE | rec3_ai2025.mp4 | The 2025 AI version (Europe, the animals): behind "People plan it" and the boss's quote, and in the tiles | — |
+| DONE | rec4_enjoyjoy.mp4 | The 2026 US "Enjoy Joy" ad (30 s, ends on "Enjoy joy"): real people in a backyard | — |
+| CHECK | rec5_ai2026.mp4 | The 2026 AI truck ad, vertical TikTok cut (28 s). To confirm: it came from Coca-Cola's own TikTok (the chips say REAL · COCA-COLA AI AD 2026) | — |
+| NOT USED | "Pass it On" | A spec ad made outside Coca-Cola, so it is not shown as Coke's ad | — |
+| DONE | flow01–flow06 | The creator's six Flow clips (Veo 3.1 Fast, 9:16): 6 of 10 generated videos, 0 of 5 images. Chip AI ILLUSTRATION on each | — |
 | DONE | assets/logos/cocacola.svg | Coca-Cola logo, Simple Icons 16.37 (`npm pack simple-icons`) | — |
-| DONE | proof cards | One sentence each, re-set from the page's own words: Coca-Cola history page; Coca-Cola release 3 Nov 2025; Marketing Dive 5 Nov 2025 and 19 Nov 2026; The Drum 9 Nov 2026; DAIVID release 3 Dec 2024 | in the fact-check table |
-| DONE | headline cards | Outlet name plus headline, re-set in our type (not the sites' designs): TechRadar 2024, VnExpress 5 Nov 2025, Creative Bloq 2025 | in the fact-check table |
-| DONE | music.wav, sfx | Our own sleigh-bell score, our SFX and the sound-effects skill's CC0 library | — |
-| OPTIONAL | logos | System1, The Drum, DAIVID, Ogilvy, Industrial Light & Magic: shown as text credits unless you attach their logos | — |
+| DONE | proof and headline cards | One sentence each, re-set in our type from the pages in the fact-check table; headlines from TechRadar, VnExpress, Creative Bloq, Marketing Dive and DesignRush | — |
+| DONE | music, SFX | Our own festive score (`make_score20.py`), our SFX and 46 CC0 sounds (`cc0.json`) | — |
+| OPTIONAL | logos | System1, The Drum, DAIVID, Ogilvy, Industrial Light & Magic: shown as text credits unless the creator attaches their logos | — |

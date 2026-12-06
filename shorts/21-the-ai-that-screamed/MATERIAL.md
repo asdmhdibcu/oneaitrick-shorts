@@ -6,7 +6,7 @@ ElevenLabs flow: "Short #21 The AI that screamed", https://elevenlabs.io/app/flo
 
 | Need | File name | What | Link |
 | --- | --- | --- | --- |
-| NEEDED | voice_take1, voice_take2 | Both voice takes (Eleven v4, Professional Voice Clone). Transcribe both, keep the one that matches the script word for word | the flow |
+| NEEDED | voice_take1, voice_take2 | Both voice takes (Eleven v4, Instant clone, 81.8 s and 82.6 s; the Professional clone failed "not fine-tuned", not charged). Transcribe both, keep the one that matches the script word for word | the flow |
 | NEEDED | score | Node "#21 score (instrumental, 90 s)", the instrumental take. The first take on that node used the vocal default: ignore it | the flow |
 | NEEDED | clip_webcam, clip_call | Veo 3.1 Lite, 9:16, 8 s, 1080p, no audio: "#21 clip: webcam light on", "#21 clip: blurred video call" | the flow |
 | NEEDED | rec1_viral_clip | Screen recording of the viral clip, full length with sound (about 80 s) | X, search "Emma say the letter A 100 times" |

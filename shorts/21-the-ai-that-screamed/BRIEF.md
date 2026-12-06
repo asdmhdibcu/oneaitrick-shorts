@@ -19,7 +19,7 @@ Nuance Labs' video-call AI, Emma, glitched into garbled sounds and an eerie laug
 
 ## Script v1
 
-`script.txt` (231 words, about 86 s). Natural voice style; `python3 tools/script_check.py script.txt` passes. Voiced on 6 Dec in ElevenLabs (Eleven v4, Professional Voice Clone "Asad Mehdi", two takes) on the flow "Short #21 The AI that screamed".
+`script.txt` (231 words, about 86 s). Natural voice style; `python3 tools/script_check.py script.txt` passes. Voiced on 6 Dec in ElevenLabs (Eleven v4, Instant clone "Asad Mehdi", two takes; the Professional clone is not fine-tuned yet) on the flow "Short #21 The AI that screamed".
 
 ## Fact check
 

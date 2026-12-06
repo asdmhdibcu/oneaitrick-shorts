@@ -17,6 +17,7 @@ REACTIONS = {"laughs", "chuckles", "laughs softly", "sighs", "exhales", "gasps",
 PAUSES = {"short pause", "pause", "long pause"}
 HEDGES = r"\b(i think|honestly|maybe|probably|i guess|my gut says|i don't know)\b"
 SIGNPOSTS = r"\b(here's the (weird |crazy |strange )?(part|thing)|think about (it|that)|imagine|picture this|the thing is|here's what)\b"
+WPM = 160  # the creator's clone read #20 (225 words) in 83.8 s
 CLOSING = ("there's one word in this video", "follow for more ai")
 
 # (name, short limit (lo, hi), long-form per 2 min (lo, hi))
@@ -82,7 +83,7 @@ def main():
     if long_min:
         scale = long_min / 2.0
     over = False
-    print(f"{path}: {n} words, about {n / 140 * 60:.0f} s at 140 words a minute")
+    print(f"{path}: {n} words, about {n / WPM * 60:.0f} s at {WPM} words a minute (the clone read #20 at 161)")
     print(f"{'habit':38} {'count':>5}  limit")
     for name, (short_lim, long_lim) in LIMITS.items():
         lo, hi = short_lim if not scale else (round(long_lim[0] * scale), round(long_lim[1] * scale))

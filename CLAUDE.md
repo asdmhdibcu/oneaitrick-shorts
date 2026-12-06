@@ -14,7 +14,7 @@ Read `README.md` before building anything. It has the full pipeline, commands, s
 
 Before writing anything for a short (pitch, script, scene sheet), read this file, `README.md`, the hub's Overview tab and the hub tabs and repo folders of the last two shorts. Then write it the way those were written. On #16 a script was drafted without reading the hub, and the creator had to send it back.
 
-Ask the creator before you pick a topic, spend credits (vidIQ, paid Flow, HeyGen), post or publish anything, or delete files. From 27 Nov 2026 the creator wants to approve the topic only: once a pitch is picked, write the script and send it straight to recording, with no script sign-off (step 3's "Wait for the creator's OK" no longer applies).
+Ask the creator before you pick a topic, spend vidIQ or HeyGen credits, post or publish anything, or delete files. From 6 Dec 2026 the creator approves the topic only: once a pitch is picked, write the script, voice it and make the music, sound effects, images and clips in ElevenLabs with no further sign-off, within the per-short budget of about 25,000 ElevenLabs credits (hub Overview, "Cost"). Check the balance first (`account_get_usage`), price each batch with `estimate_only`, and ask before going over the budget or when the month's credits would not cover the short.
 
 1. **Pitch.** Research AI news, papers and launches from the last 2–3 weeks, plus evergreen ideas. Check what is trending only when the creator asks: Google Trends' daily list, then vidIQ rising keywords and Shorts outliers (5 credits a call, so check the balance first). Pitch three ideas, each with a one-line hook, the real thing that happens said in one plain sentence, the real people it happens to, the primary source and why it matters in any country. Frame each one around a mystery or what's at stake for ordinary people (money, family, privacy, safety), never the technical term: the drama-led shorts ($1M math problem, 2,250 clouds) travel furthest. Wait for the pick.
 2. **Tab and folder.** Once a topic is picked, add the hub tab, a row in the posting tracker and `shorts/NN-slug/`.
@@ -26,8 +26,8 @@ Ask the creator before you pick a topic, spend credits (vidIQ, paid Flow, HeyGen
    - from #18, `## Script with pictures`: a two-column table (Spoken line | On screen and sound), one row per sentence, a new visual cue at least every 4 s, so no line is talk over a still picture;
    - `## Fact check`: a table (Script says | The source says | Source), then a "Left out on purpose" line.
 
-   Mirror it in `BRIEF.md` (the story, the facts table, the pitches not picked) and `script.txt` (the tagged lines only). Wait for the creator's OK. A rewrite is v2, v3… and the old version stays in git history.
-4. **Voice.** The creator records the approved script in ElevenLabs with their cloned voice and attaches the take. Give Gemini TTS settings only if they ask for Gemini.
+   Mirror it in `BRIEF.md` (the story, the facts table, the pitches not picked) and `script.txt` (the tagged lines only). No sign-off: go straight to the voice. A rewrite is v2, v3… and the old version stays in git history.
+4. **Voice.** Generate it with the ElevenLabs connector (`creative_generate_speech`, model `eleven_v4`) in the creator's Professional Voice Clone "Asad Mehdi" (`lJwUPShfTLtDI5ZInSkd`; the Instant clone `GikVzLs4gqx07FuQ5OmI` is the fallback), with `script.txt` as the prompt. Keep the default two takes and never call it again to retry. Transcribe both takes and keep the one that matches the script word for word and lands nearest the target length; pin it on the flow (`creative_add_flow_asset_node`) and say which take you kept. The files live on elevenlabsusercontent.com, which this workspace could not reach on 6 Dec: until that domain is allowed, ask the creator to download the pinned take (and every other ElevenLabs file) from the flow link and attach it. Gemini TTS only if the creator asks for it.
 5. **Scene sheet and material.** From the take's word timings, write the hub table (# | Time (s) | Line | What moves | Into it | Source), with a real page, logo, clip or graphic for every line. Then write the material table (Need | File name | What | Link), each row marked NEEDED, OPTIONAL or DONE. Mirror both in `MATERIAL.md`.
 6. **Build** with README's pipeline. Put the notes and rebuild commands in `BUILD.md`.
 7. **Deliver** the MP4 and phone copy, the cover, the English SRT and the es, pt, hi and id SRTs. Put the upload pack in the tab and in `UPLOAD.md`. Update the tracker row and the hub's Log row.
@@ -38,7 +38,7 @@ Script standards, on top of the Rules below:
 
 - Length: 60–90 s unless the creator asks for longer (#15 ran 2:56). The best-held shorts are 84–87 s, and retention falls apart past 110 s. Never go past 3:00. #18 tests a 45–60 s package (hub Experiments): the 2-minute shorts keep only 10–25 % of viewers for their last 15 s.
 - The first frame shows the claim. Seconds 4–12 carry the conflict and why it matters, never definitions or backstory (that is where the $1M math and brain-research shorts lost a quarter of their viewers). By 0:10 the viewer knows the real thing that happens, said plainly, and whose story it is. Add a twist every 15–20 s. Include the catch: what the headline leaves out. End on something the viewer can do or say.
-- Read every number and quote on the primary page: the paper, the official post or the filing. A search snippet or press summary is not a source. Anything not yet read there goes in the fact-check table marked as a gap, and is settled before the creator records.
+- Read every number and quote on the primary page: the paper, the official post or the filing. A search snippet or press summary is not a source. Anything not yet read there goes in the fact-check table marked as a gap, and is settled before the voice is made.
 - A company that is named gets its logo on screen. Real news gets real footage or real documents, never generated stand-ins. A page is proof, not reading: one sentence on a dark card, 2–3 s, with the result carried by a chart or counter (MOTION.md, "Proof on screen").
 - From #18, the visual, motion and sound techniques from YouTube's retention notes (12 Nov) are in MOTION.md: threat vs normal colours, keyword pops, a 0.2 s zoom into the conflict, odometer numbers, the 60/40 split for abstract parts, a sub-bass hit on the open, tactile UI sounds, deeper music ducking, and an end card over the mirrored first frame so the short loops.
 
@@ -54,7 +54,7 @@ Script standards, on top of the Rules below:
 ## Rules
 
 - Story first, never an information dump. 60–90 s unless the creator asks for longer (see Script standards). Something moves on screen in every line, and every cut has a transition.
-- The creator records the voice in ElevenLabs (a clone of their own voice, so the AI labels stay on). Video timing follows their WAV, aligned word by word.
+- The voice is the creator's own cloned voice in ElevenLabs, generated by Claude from #21 (so the AI labels stay on). Video timing follows the kept take, aligned word by word.
 - Before rendering, check `npx hyperframes check` and snapshot contact sheets of every scene **and** ±0.1 s around every cut. Fix anything cramped, overlapping or empty.
 - Render with `-f 30 -q high`. Verify the MP4: 1080×1920, 30 fps, −14 LUFS. Look at frames pulled from the file itself.
 - Keep the session active while a render runs (watch it with a monitor). An idle session once killed a background render.
@@ -63,13 +63,20 @@ Script standards, on top of the Rules below:
 - Real photos: the workspace can't download from Unsplash, Pexels or Hugging Face. Ask the creator to attach them. Never work around a network block.
 - Credit "3D art: Microsoft Fluent Emoji (MIT licence)" in every YouTube description that uses it.
 - From Short #7: at most 10 generated videos and 5 generated images per short. Everything else is stock (Pexels, Pixabay, Unsplash, Mixkit, Coverr), public-domain or Creative Commons footage, screen recordings, screenshots and our own graphics. The Content Hub's "Visual playbook" lists the techniques.
-- Scripts from #7: an expression tag on almost every line; [whispers] at most once, only when the story needs it.
+- Scripts from #21 (6 Dec 2026) are written the way people really talk, measured from three real interviews and a podcast the creator shared. The hub's "Natural voice scripts" tab holds the full table, the tag list and the script-writer prompt. In a 60–90 s short, at most:
+  - 2–3 small-word repeats ("the the", "and and", "that's, that's"), on the small word right before the word that carries the idea, never on the key word, a name or a number;
+  - one doubled word for emphasis ("very, very", "no, no"), one "um" after a comma at the start of a phrase, one "you know", 1–2 hedges ("I think", "honestly"), 0–1 "like," as a filler;
+  - one question the voice answers straight away, one signpost ("Here's the weird part:"), 0–1 acted-out thought framed as "you", 0–1 run of three, 0–1 mid-sentence restart;
+  - sentence shape: about 1 in 4 has 5 words or fewer, 1–2 longer run-ons joined with "and", about 1 in 3 starts with "And", "So" or "But", 2–3 questions;
+  - Eleven v4 tags: an emotion or delivery tag where the mood changes (about one per paragraph, it holds until the next), 1–2 reactions ([laughs] or [chuckles]; at most one of [sighs], [exhales], [gasps], [clears throat]), [short pause] before a reveal, [long pause] and [whispers] at most once each, and one CAPS word per paragraph;
+  - the hook, every name and number, and the last three lines (hidden word, "Follow for more AI, explained like this.", the loop line) stay clean.
+  This replaces the #7 rule of a tag on almost every line.
 - Scripts from #18 are spoken, not written (YouTube's script notes, 12 Nov):
   - three beats: the paradox hook (0–3 s, one sentence: an anomaly or a high-stakes question); rapid escalation (the obstacle, the data and the tension, no background); the takeaway that rolls back into the hook;
   - about a 6th-grade reading level: short sentences (about 12 words, one breath), active voice, no essay words ("Furthermore", "In addition", "It is important to"), no buzzwords;
   - natural turns a narrator would say: "Here's the weird part:", "Wait, how does that work?";
   - from the source, find the single most surprising finding for an everyday person, and explain what actually happens in plain words, the way you would tell a friend (see the 16 Nov rules below: no stand-in pictures);
-  - before sending the script for the creator's OK, read it at speaking speed: split any sentence that runs out of breath, and cut any sentence that only gives background.
+  - before voicing the script, read it at speaking speed: split any sentence that runs out of breath, and cut any sentence that only gives background.
 - The skills in `.claude/skills/` (HyperFrames, motion graphics, sound effects) are technique libraries. Read `MOTION.md` before animating anything; this file, README.md and the project instructions decide the workflow. `.claude/skills/README.md` lists where they clash with our rules. Before hand-building a transition, title or chart, look for a block in `hyperframes-registry`. Every short gets a sound pass with the `sound-effects` skill's CC0 library on top of our own SFX, uses `MOTION.md`'s signature visuals, and passes its quality pass (choreography, motionmaxxing taste and render gates, `review-animations`, an independent critic) before the full render.
 - From #9: the first 1–2 seconds lead with the surprising result or a high-stakes question (the brain-research short held 70.8%), never background, a greeting or a slow title card. Every script runs Hook → evidence → twist → takeaway, 60–90 s. Story-led explainers, not how-to tutorials.
 - From #12, the hidden word: every short hides one on-screen word that the voice never says. The line before "Follow for more AI, explained like this." is "There's one word in this video I never said out loud. Spotted it? Comment it." From #18 (the creator's pick, 12 Nov) these two lines are no longer the end: one last line follows them and rolls straight back into the hook, so the short loops when spoken (e.g. "So next time your phone rings and it says Mom…" into "Nearly one in three people…"). The video cuts on that last word.
@@ -82,9 +89,15 @@ Script standards, on top of the Rules below:
 - From #20 (27 Nov 2026), the channel focuses on brands, so brands see the work and pay for videos like it:
   - each short is the true, sourced story of one brand's AI (what the brand did, who it happened to, the catch), pitched as three ideas for the creator's one tap;
   - visuals look like UGC told as a whole story: phone-in-hand shots, a thumb scrolling real pages, phone-style captions, handheld sway, more sound effects and our own background score (never the brand's music);
-  - the brand's own footage, pages and logo carry every brand picture; generated clips (Flow, driven in the creator's browser, asking before spending credits) are only generic phone and room shots with no logos, within the limit of 10;
-  - it stays narration with AI labels on, never a fake first-person review or testimonial; a sponsored video is marked #ad / paid partnership;
-  - the voice is still the creator's ElevenLabs clone: they paste the script, record and send the WAV.
+  - the brand's own footage, pages and logo carry every brand picture; generated clips are only generic phone and room shots with no logos, within the limit of 10;
+  - it stays narration with AI labels on, never a fake first-person review or testimonial; a sponsored video is marked #ad / paid partnership.
+- From #21 (6 Dec 2026), Claude makes the media in ElevenLabs (the connector is in this session) after the topic pick, with no other sign-off:
+  - voice: step 4 above;
+  - score: one instrumental track per short from ElevenLabs Music (`creative_generate_in_flow`, node `music`, model `eleven_music_v2_5`), prompted by sound only (genre, mood, instruments, tempo, how the energy moves), never a named artist or the brand's music; the CC0 library and our synth tools stay for extra hits;
+  - sound effects: ElevenLabs (`creative_generate_in_flow`, node `sfx`, model `eleven_text_to_sound_v3`), one clear sound per prompt, on top of the CC0 sound pass;
+  - images and clips: within the limits of 5 images and 10 clips; Veo 3.1 Lite by default (`veo-3.1-lite-generate-001`, 9:16, 8 s), Veo 3.1 Fast only for a hero shot, an image as the start frame when a look must hold across shots; generic phone, room and street shots only, never a logo, a real person or a stand-in for real news;
+  - one flow per short (`creative_create_flow`), named for the short, so every take sits in one place for the creator;
+  - estimates on 6 Dec: voice about 1,800 credits for two takes, a score about 1,650, a sound about 55, an image about 190, a Lite clip about 2,400, a Fast clip about 7,300. The Creator plan gives about 166,000 a month.
 - From #17, titles are written for the person searching: the human stakes, never the technical term. The YouTube title (main keyword in the first 40 characters) and the description's first line answer a question people search ("how to tell if it's really Mom calling"), then the hook follows. The Shorts feed still brings about 90% of views, so the first 2 seconds matter most (hub Overview, rule 9).
 - From #14, one short per episode, posted as it is on YouTube, TikTok and Instagram. No carousels, no Trial Reel variants and no Instagram-only posts (the creator dropped them on 30 Oct).
 - No face on camera for now.

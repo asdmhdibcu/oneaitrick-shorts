@@ -32,10 +32,11 @@ Network: the shell can reach PyPI, npm and GitHub (raw files and release downloa
 ## Pipeline
 
 1. **Script.** Write a 60–90 s story or analogy, with a hook in the first 2 s and one clear idea. CLAUDE.md "Every short, step by step" sets the order, the hub tab layout and the fact-check standard.
-   - The creator records it in **ElevenLabs** with a clone of their own voice and attaches the take.
-   - Write for that voice: an expression tag on almost every line (`[excited]`, `[serious]`, `[short pause]`…) and CAPS for emphasis words.
+   - Write it the way people really talk (from #21): small-word repeats, one "um", one doubled word, an Eleven v4 tag where the mood changes. CLAUDE.md has the limits; the hub's "Natural voice scripts" tab has the measured table, the tags and the script-writer prompt.
+   - Check it: `python3 tools/script_check.py script.txt` counts every habit, the sentence shape, the tags and the CAPS against those limits, and flags a stumble in the hook or the closing lines.
+   - From #21 Claude voices it in **ElevenLabs** with the creator's Professional Voice Clone (CLAUDE.md step 4). Until this workspace can reach elevenlabsusercontent.com, the creator downloads the kept take from the flow and attaches it.
    - Before #12 the voice was Gemini TTS: Google AI Studio → Generate media → Gemini speech generation, Gemini 3.8 Flash TTS, single speaker, voice Achird (or Sulafat / Charon), `<chuckle>` and `<short pause>` tags, downloaded as WAV. Use it only if the creator asks.
-2. **Voice in.** Re-encode the upload, which fixes odd WAV headers:
+2. **Voice in.** Re-encode the take (ElevenLabs gives MP3; the same commands fix odd WAV headers):
    `ffmpeg -i raw.wav -ar 48000 -ac 1 voice_clean.wav` and `ffmpeg -i raw.wav -ar 16000 -ac 1 voice16k.wav`.
 3. **Align.** Run `python3 tools/align.py voice16k.wav script.txt words.json`.
    - Edit `SUBS` (substring fixes, e.g. centres→centers) or `WORDMAP` (whole words, e.g. ai's→"a eyes") in `align.py` for words the dictionary lacks or says wrong.
@@ -51,6 +52,7 @@ Network: the shell can reach PyPI, npm and GitHub (raw files and release downloa
    - **Check every PNG opens before rendering.** A half-written file renders as a blank image.
    - Commit the new 1024 px images to `library/3d/` and add them to `library/README.md`.
 6. **Music + SFX.**
+   - From #21 the score is one ElevenLabs Music track and extra hits come from ElevenLabs sound effects, on the short's flow (CLAUDE.md, "From #21"). Trim the track to the short, then mix it as `music.wav`. The synth tools below stay as the fallback.
    - Run `python3 tools/make_track.py music.json music.wav` (styles: lofi, pulse, dream).
    - Run `python3 tools/make_sfx.py sfx.json sfx.wav` (whoosh, boom, pop, ding, scan, ring, rumble, tick(s), shimmer, glitch, zap, swell).
    - Time SFX events to the visual hits.

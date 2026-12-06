@@ -108,6 +108,7 @@ ready-made blocks: use one before hand-building.
 - The voice leads. The score is ducked under it, and the mix ends at −14 LUFS with a −1.5 dBTP peak.
 - Every visual hit gets a sound: a whoosh on whips, a pop on pop-ins, a tick on counters, an impact on stamps, a riser into reveals, a glitch on glitches.
 - Our score and SFX tools stay. The sound-effects skill's CC0 recordings go on top.
+- From #21 the score is an ElevenLabs Music track and any sound the CC0 library lacks is made with ElevenLabs sound effects, one clear sound per prompt (CLAUDE.md, "From #21").
 - From #18:
   - a deep sub-bass hit or braam under the first 0.5 s, for earbud listeners;
   - tactile UI sounds: a muffled key click (`click`, `typing`) when data or code appears, a fast glitch or static

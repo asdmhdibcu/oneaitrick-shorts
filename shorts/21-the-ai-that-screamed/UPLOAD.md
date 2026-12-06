@@ -76,9 +76,9 @@ Sources in the YouTube description. AI info: on.
 #AI #Emma #AIVideoCall
 
 **Alt text:** A hand holds a phone showing Emma, a video-call AI with a woman's face, laughing mid-glitch under the
-words "She started screaming". A row of A's on screen breaks into red symbols as her voice falls apart. Cards show
+words "The AI started screaming". A row of A's on screen breaks into red symbols as her voice falls apart. Cards show
 Nuance Labs' own page warning she can make confident mistakes, the word SEVENTEEN with its four E's lit, the actress
-Courtney Goffney, an amber stamp "Cause: not confirmed", and a switch "Tells you it's an AI" flipping off.
+Courtney Goffney beside Emma, an amber stamp "Cause: not confirmed", and a switch "Tells you it's an AI" flipping off.
 
 ## Translations (YouTube: "Add language" for title and description; upload the matching SRT as subtitles)
 

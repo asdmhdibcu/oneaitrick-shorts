@@ -103,6 +103,18 @@ Pick by meaning, not at random:
 Story transitions sit under the captions and labels so the words stay readable. The hyperframes-registry has about 450
 ready-made blocks: use one before hand-building.
 
+## The picture follows the voice (from #21)
+
+The creator's rule (6 Dec 2026): the voice's mood keeps changing in a short, so the picture and the sound change with
+it, suddenly, on the first word of each new Eleven v4 tag. Give every segment of the edit list a `mood` (its tag) and
+drive five things from it: the grade of the footage, the handheld energy, the accent colour and entrance of the
+captions and pops, the transition into the shot, and the score (level, low-pass, which part of it plays). Add a hit on
+each change (a flash, a punch-in, a shake or a slow pull-back, whichever fits the new mood), and mark the reactions
+too: a sigh settles and drains the colour for a breath, a laugh or chuckle bounces something on screen. #21's table is
+in its BUILD.md: serious = cold and still, curious = clean, amused = warm and bouncy, a breakdown = red and jittery,
+softly = soft, warm and slow, surprised = bright with a flash, the catch = amber and dark, warmly = golden, playful =
+vivid. The last frame blends back to frame one's look so the loop holds.
+
 ## Sound
 
 - The voice leads. The score is ducked under it, and the mix ends at −14 LUFS with a −1.5 dBTP peak.

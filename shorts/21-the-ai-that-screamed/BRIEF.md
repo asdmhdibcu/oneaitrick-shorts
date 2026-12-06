@@ -29,7 +29,7 @@ Nuance Labs' video-call AI, Emma, glitched into garbled sounds and an eerie laug
 | A woman asked her to say "A" 100 times; she pushed back, then tried; her voice fell apart into garbled sounds and a laugh | Same, with no pausing; Emma pushed back, gave in, veered into nonsense and an eerie laugh | Complex, 1 Dec; the clip on X from about 29 Nov (the creator's screen recording confirms the wording) |
 | Her makers warned us: confident mistakes, like miscounting letters | "What Emma can't do yet": confident mistakes; might miscount the e's in "seventeen" or the r's in "strawberry" | Nuance Labs, "Meet Emma" |
 | Her face is real: actress Courtney Goffney licensed it | Face and voice licensed from an actress; Goffney named, paid for the license | Nuance Labs; theGrio, 3 Dec |
-| No race, no religion, no politics; "surreal" | Kept those topics off limits to keep her identity and career apart from Emma; called it surreal | theGrio 3 Dec and Complex 2 Dec, from NewsNation 1 Dec (broadcast not opened: reported) |
+| No race, no religion, no politics; "surreal" | Kept those topics off limits to keep her identity and career apart from Emma; called it surreal | The Root 30 Nov (her request: race, religion, politics off limits; "I licensed my likeness"); "surreal": theGrio 3 Dec and Complex 2 Dec, from NewsNation 1 Dec (broadcast not opened: reported) |
 | She can see you | With your camera on, Emma can talk about what she sees, but can miss details | Nuance Labs, "Meet Emma" |
 | She told Kai Cenat his hoodie color | With his camera on, Emma identified his hoodie color | Complex, 1 Dec (stream not opened: reported) |
 | Nuance hasn't said why she broke | Cause not confirmed; no company statement | Complex 2 Dec; theGrio 3 Dec |

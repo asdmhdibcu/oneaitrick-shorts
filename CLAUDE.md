@@ -6,13 +6,14 @@ Read `README.md` before building anything. It has the full pipeline, commands, s
 
 ## Where things live
 
-- **Content Hub** (a Claude doc): https://claude.ai/artifact/4jAqayBZERE2sH6SkepU5Q. Its Overview tab holds the posting tracker, brand, "Raising the bar" (scorecard, "Every short from #10", experiments, log) and the visual playbook. Every short has its own tab, `#NN Title`, tab order `bNN`. There is one hub: update it, never start a second.
-- **This repo**: the sources. A short's hub tab and its `shorts/NN-slug/` folder mirror each other.
+- **Content Hub** (a Claude doc): https://claude.ai/artifact/4jAqayBZERE2sH6SkepU5Q. Read its Overview for the brand kit and visual playbook. **From 8 Dec 2026 (the creator's rule, to save tokens) it is not edited per short:** no new tabs, tracker rows, log rows or scorecards. Edit it only when the brand kit itself changes. There is one hub; never start a second.
+- **What is kept up to date:** the brand kit, the instructions (this file, README.md, MOTION.md, and the project instructions, via the creator) and the skills. Nothing else is tracked.
+- **This repo**: the sources. Each short's `shorts/NN-slug/` folder holds its brief, script, material, build notes and upload pack.
 - **Finished files** (MP4 and phone copy, cover, SRTs) go to the creator as files, never into git.
 
 ## Every short, step by step
 
-Before writing anything for a short (pitch, script, scene sheet), read this file, `README.md`, the hub's Overview tab and the hub tabs and repo folders of the last two shorts. Then write it the way those were written. On #16 a script was drafted without reading the hub, and the creator had to send it back.
+Before writing anything for a short (pitch, script, scene sheet), read this file, `README.md`, the hub's Overview (brand kit) and the repo folders of the last two shorts. Then write it the way those were written.
 
 Ask the creator before you pick a topic, spend vidIQ or HeyGen credits, post or publish anything, or delete files. From 6 Dec 2026 the creator approves the topic only: once a pitch is picked, write the script, voice it and make the music, sound effects, images and clips in ElevenLabs with no further sign-off, within the per-short budget of about 25,000 ElevenLabs credits (hub Overview, "Cost"). Check the balance first (`account_get_usage`), price each batch with `estimate_only`, and ask before going over the budget or when the month's credits would not cover the short.
 
@@ -22,8 +23,8 @@ Ask the creator before you pick a topic, spend vidIQ or HeyGen credits, post or 
    - **the biggest buzz in AI or tech right now**: what is spiking on Google Trends, YouTube, TikTok, X, Reddit and Hacker News this week.
 
    Check the trend signals every round with free sources (Google Trends daily and 7-day, Google News, Reddit's r/technology, r/artificial and r/singularity, Hacker News, YouTube and X search). vidIQ's rising keywords and outliers cost 5 credits a call: use them only when the creator has said yes. Each pitch gives a one-line hook, the real thing that happens in one plain sentence, who it happens to, the trend signal (what shows it is hot, with a date), the controversy or stakes, the primary source (the company's own post, the filing, the official statement or the original report) and why it matters in any country. Frame it around a mystery or what's at stake for ordinary people (money, family, privacy, safety, jobs), never the technical term. In a controversy, say what is alleged and what is proven, give the other side's answer (the company's statement or a named critic), and leave the verdict to the viewer. Wait for the pick.
-2. **Tab and folder.** Once a topic is picked, add the hub tab, a row in the posting tracker and `shorts/NN-slug/`.
-3. **Script.** The hub tab, in this order:
+2. **Folder.** Once a topic is picked, add `shorts/NN-slug/` (no hub tab, no tracker row).
+3. **Script.** In `BRIEF.md`, in this order:
    - the title, then the date · creator byline;
    - a bold status line (what is waiting, and for whom);
    - `## The story`: Hook, The real thing (said plainly), Whose story, Evidence, Twist, Catch, Takeaway, Hidden word, First frame;
@@ -31,13 +32,13 @@ Ask the creator before you pick a topic, spend vidIQ or HeyGen credits, post or 
    - from #18, `## Script with pictures`: a two-column table (Spoken line | On screen and sound), one row per sentence, a new visual cue at least every 4 s, so no line is talk over a still picture;
    - `## Fact check`: a table (Script says | The source says | Source), then a "Left out on purpose" line.
 
-   Mirror it in `BRIEF.md` (the story, the facts table, the pitches not picked) and `script.txt` (the tagged lines only). No sign-off: go straight to the voice. A rewrite is v2, v3… and the old version stays in git history.
+   Add the pitches not picked at the end of `BRIEF.md`, and put the tagged lines only in `script.txt`. No sign-off: go straight to the voice. A rewrite is v2, v3… and the old version stays in git history.
 4. **Voice.** Generate it with the ElevenLabs connector (`creative_generate_speech`, model `eleven_v4`) in the creator's Professional Voice Clone "Asad Mehdi" (`lJwUPShfTLtDI5ZInSkd`; the Instant clone `GikVzLs4gqx07FuQ5OmI` is the fallback), with `script.txt` as the prompt. On 6 Dec the Professional clone failed with "not fine-tuned and cannot be used" (the failed takes were not charged): use the Instant clone until the creator finishes its fine-tuning in ElevenLabs. A failed run shows only in `creative_get_flow_run_status`, so check it once a minute after starting the voice. Keep the default two takes and never call it again to retry. Transcribe both takes and keep the one that matches the script word for word and lands nearest the target length; pin it on the flow (`creative_add_flow_asset_node`) and say which take you kept. The files live on elevenlabsusercontent.com, which this workspace could not reach on 6 Dec: until that domain is allowed, ask the creator to download the pinned take (and every other ElevenLabs file) from the flow link and attach it. Gemini TTS only if the creator asks for it.
-5. **Scene sheet and material.** From the take's word timings, write the hub table (# | Time (s) | Line | What moves | Into it | Source), with a real page, logo, clip or graphic for every line. Then write the material table (Need | File name | What | Link), each row marked NEEDED, OPTIONAL or DONE. Mirror both in `MATERIAL.md`.
+5. **Scene sheet and material.** From the take's word timings, write the scene table (# | Time (s) | Line | What moves | Into it | Source), with a real page, logo, clip or graphic for every line, and the material table (Need | File name | What | Link), each row marked NEEDED, OPTIONAL or DONE, in `MATERIAL.md`.
 6. **Build** with README's pipeline. Put the notes and rebuild commands in `BUILD.md`.
-7. **Deliver** the MP4 and phone copy, the cover, the English SRT and the es, pt, hi and id SRTs. Put the upload pack in the tab and in `UPLOAD.md`. Update the tracker row and the hub's Log row.
+7. **Deliver** the MP4 and phone copy, the cover, the English SRT and the es, pt, hi and id SRTs. Put the upload pack in `UPLOAD.md`.
 8. **Push** sources straight to `main`, with no pull requests. Commit message: `Short #NN 'Title': what changed`.
-9. **48 hours after posting**, fill the scorecard row from the creator's analytics screenshots.
+9. **Analytics** only when the creator asks: read their screenshots or Windsor.ai and say what to change next. No scorecard upkeep.
 
 Script standards, on top of the Rules below:
 

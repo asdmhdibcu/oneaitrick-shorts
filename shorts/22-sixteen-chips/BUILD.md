@@ -65,4 +65,6 @@ phone copy.
 - ElevenLabs' transcription of a generated take returns the script text aligned to the audio, so it gives word timings
   but can't confirm the take reads the script word for word: listen to it.
 - Clip frames are read from JPEGs extracted once: seeking the MP4 per frame made the second half ~10x slower.
+- Render: HyperFrames, 2 workers, about 11 min for 4,821 frames. Delivered: short22-sixteen-chips.mp4 (145 MB) and
+  short22-sixteen-chips-phone.mp4 (56 MB, CRF 20, 10 Mbps cap), both -14.0 LUFS, -1.5 dBTP, checked on frames pulled from the files.
 - Check runtime windows 0-40 and 80-120 timed out (heavy video seeking), with no errors; lint, layout and motion pass.

@@ -2,7 +2,7 @@
 
 8 Dec 2026 · Asad Mehdi (One AI Trick), written with Claude
 
-**Status: script v3 voiced (8 Dec, two takes on the flow); waiting to pick the take, then the creator downloads it with the score and sound effects. All gaps settled from the creator's asset pack (CNBC PDF, FT text, State fact sheet, paper, Senate clip).**
+**Status: delivered 8 Dec: renders/short22-sixteen-chips.mp4 (2:40.7, 1080x1920, 30 fps, -14.0 LUFS, -1.5 dBTP) and the phone copy, cover, SRTs in 5 languages, UPLOAD.md. Waiting for the creator to post (14:00 UTC) and to confirm the source of the Chang Guang HQ photo.**
 
 Picked from the second pitch round of 8 Dec (the backup slot: the most controversial AI story of the last two weeks).
 

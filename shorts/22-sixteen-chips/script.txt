@@ -1,16 +1,18 @@
 [serious] Sixteen Nvidia chips trained a Chinese company's AI. And the US says that company photographed American bases... for Iran.
 
-[curious] The company is Chang Guang. It runs a HUGE fleet of camera satellites, and its AI reads their photos: buildings, cranes, what changed.
+[curious] The company is Chang Guang. It runs a HUGE fleet of camera satellites, and its AI reads their photos: buildings, cranes, what changed. So how do we know Nvidia's chips trained it? [short pause] The company said so itself.
 
-[amused] Here's the weird part: its own scientists put a paper online, and and they listed EVERYTHING. Sixteen Nvidia A800 chips. A hundred and fifty days of training. [chuckles]
+[amused] Here's the weird part: its scientists put a paper online, and and they listed EVERYTHING. Sixteen Nvidia A800 chips. A hundred and fifty days of training. [chuckles]
 
 [serious] And back THEN, those chips were legal. Nvidia built them to fit the the US rules for China. But the US blocked them in 2023.
 
-[tense] Then it gets worse. Leaked Iranian documents, reported by the Financial Times, say Iran's Revolutionary Guard bought a Chinese satellite and used it to watch US bases before and after strikes. And CNBC says it came from that same network. So a senator asked Nvidia's boss how that felt. [short pause] "Terrible, sir." And how? "I don't know."
+[tense] Then it gets worse. Leaked Iranian documents, reported by the Financial Times, say Iran's Revolutionary Guard bought a Chinese satellite and used it to watch US bases before and after strikes. And CNBC says it came from that same network. That same morning, a senator read the story out loud... to Nvidia's boss.
 
 [thoughtful] But here's the catch. No report shows this AI looked at those photos; even CNBC calls that unclear. Nvidia says its chips reached China legally. And China called the satellite story fabricated. [sighs]
 
-[warmly] Honestly? This one stuck with me. Once a chip is sold, it's very, very hard to follow what it trains next, you know? So when a company says, um, "we followed the rules," ask one more question: and then where did it GO?
+[warmly] Honestly? This one stuck with me. Once a chip is sold, it's very, very hard to follow what it trains next, you know? So when a company says, um, "we followed the rules," that's not the end of the story. It's where it STARTS.
+
+[warmly] Send this to someone who thinks a chip is just a chip.
 
 [warmly] Follow for more AI, explained like this.
 

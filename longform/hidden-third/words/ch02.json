@@ -1,0 +1,922 @@
+[
+{
+"text": "So",
+"start": 0.0,
+"end": 0.21
+},
+{
+"text": "first,",
+"start": 0.21,
+"end": 1.02
+},
+{
+"text": "what",
+"start": 1.18,
+"end": 1.5
+},
+{
+"text": "even",
+"start": 1.5,
+"end": 1.83
+},
+{
+"text": "IS",
+"start": 1.94,
+"end": 2.39
+},
+{
+"text": "a",
+"start": 2.39,
+"end": 2.47
+},
+{
+"text": "black",
+"start": 2.47,
+"end": 2.74
+},
+{
+"text": "market?",
+"start": 2.74,
+"end": 3.29
+},
+{
+"text": "Picture",
+"start": 3.8,
+"end": 4.13
+},
+{
+"text": "a",
+"start": 4.13,
+"end": 4.17
+},
+{
+"text": "man",
+"start": 4.17,
+"end": 4.48
+},
+{
+"text": "selling",
+"start": 4.48,
+"end": 4.82
+},
+{
+"text": "fruit",
+"start": 4.82,
+"end": 5.22
+},
+{
+"text": "from",
+"start": 5.22,
+"end": 5.42
+},
+{
+"text": "a",
+"start": 5.42,
+"end": 5.49
+},
+{
+"text": "cart",
+"start": 5.49,
+"end": 5.82
+},
+{
+"text": "on",
+"start": 5.82,
+"end": 5.91
+},
+{
+"text": "the",
+"start": 5.91,
+"end": 5.98
+},
+{
+"text": "corner.",
+"start": 5.98,
+"end": 6.36
+},
+{
+"text": "No",
+"start": 6.8,
+"end": 6.97
+},
+{
+"text": "license,",
+"start": 6.97,
+"end": 7.65
+},
+{
+"text": "no",
+"start": 7.79,
+"end": 7.94
+},
+{
+"text": "taxes.",
+"start": 7.94,
+"end": 8.49
+},
+{
+"text": "Mariana",
+"start": 8.93,
+"end": 9.5
+},
+{
+"text": "calls",
+"start": 9.5,
+"end": 9.81
+},
+{
+"text": "that",
+"start": 9.81,
+"end": 10.11
+},
+{
+"text": "a",
+"start": 10.11,
+"end": 10.18
+},
+{
+"text": "gray",
+"start": 10.18,
+"end": 10.56
+},
+{
+"text": "market.",
+"start": 10.56,
+"end": 11.14
+},
+{
+"text": "Legal",
+"start": 11.37,
+"end": 11.69
+},
+{
+"text": "stuff,",
+"start": 11.69,
+"end": 12.0
+},
+{
+"text": "sold",
+"start": 12.25,
+"end": 12.66
+},
+{
+"text": "outside",
+"start": 12.66,
+"end": 13.14
+},
+{
+"text": "the",
+"start": 13.14,
+"end": 13.21
+},
+{
+"text": "system.",
+"start": 13.21,
+"end": 13.71
+},
+{
+"text": "Now",
+"start": 14.24,
+"end": 14.43
+},
+{
+"text": "picture",
+"start": 14.43,
+"end": 14.77
+},
+{
+"text": "drugs",
+"start": 14.77,
+"end": 15.29
+},
+{
+"text": "being",
+"start": 15.29,
+"end": 15.54
+},
+{
+"text": "sold.",
+"start": 15.54,
+"end": 15.93
+},
+{
+"text": "Or",
+"start": 16.35,
+"end": 16.48
+},
+{
+"text": "people.",
+"start": 16.48,
+"end": 17.11
+},
+{
+"text": "That's",
+"start": 17.45,
+"end": 17.86
+},
+{
+"text": "black.",
+"start": 17.86,
+"end": 18.45
+},
+{
+"text": "Illegal,",
+"start": 18.69,
+"end": 19.3
+},
+{
+"text": "full",
+"start": 19.36,
+"end": 19.61
+},
+{
+"text": "stop.",
+"start": 19.61,
+"end": 20.03
+},
+{
+"text": "Put",
+"start": 20.53,
+"end": 20.71
+},
+{
+"text": "the",
+"start": 20.71,
+"end": 20.78
+},
+{
+"text": "gray",
+"start": 20.78,
+"end": 21.14
+},
+{
+"text": "and",
+"start": 21.14,
+"end": 21.24
+},
+{
+"text": "the",
+"start": 21.24,
+"end": 21.32
+},
+{
+"text": "black",
+"start": 21.32,
+"end": 21.56
+},
+{
+"text": "together,",
+"start": 21.56,
+"end": 22.26
+},
+{
+"text": "and",
+"start": 22.33,
+"end": 22.48
+},
+{
+"text": "you",
+"start": 22.48,
+"end": 22.57
+},
+{
+"text": "get",
+"start": 22.57,
+"end": 22.78
+},
+{
+"text": "what",
+"start": 22.78,
+"end": 22.94
+},
+{
+"text": "she",
+"start": 22.94,
+"end": 23.08
+},
+{
+"text": "calls",
+"start": 23.08,
+"end": 23.56
+},
+{
+"text": "the",
+"start": 23.56,
+"end": 23.74
+},
+{
+"text": "hidden",
+"start": 23.74,
+"end": 24.17
+},
+{
+"text": "third.",
+"start": 24.17,
+"end": 24.72
+},
+{
+"text": "And",
+"start": 25.06,
+"end": 25.17
+},
+{
+"text": "that's,",
+"start": 25.17,
+"end": 25.56
+},
+{
+"text": "that's",
+"start": 25.76,
+"end": 26.01
+},
+{
+"text": "not",
+"start": 26.01,
+"end": 26.18
+},
+{
+"text": "just",
+"start": 26.18,
+"end": 26.41
+},
+{
+"text": "a",
+"start": 26.41,
+"end": 26.44
+},
+{
+"text": "catchy",
+"start": 26.44,
+"end": 26.79
+},
+{
+"text": "name.",
+"start": 26.79,
+"end": 27.2
+},
+{
+"text": "An",
+"start": 27.51,
+"end": 27.68
+},
+{
+"text": "IMF",
+"start": 27.68,
+"end": 28.14
+},
+{
+"text": "study",
+"start": 28.14,
+"end": 28.57
+},
+{
+"text": "of",
+"start": 28.57,
+"end": 28.66
+},
+{
+"text": "a",
+"start": 28.66,
+"end": 28.71
+},
+{
+"text": "hundred",
+"start": 28.71,
+"end": 29.12
+},
+{
+"text": "and",
+"start": 29.12,
+"end": 29.22
+},
+{
+"text": "fifty-eight",
+"start": 29.22,
+"end": 29.73
+},
+{
+"text": "countries",
+"start": 29.73,
+"end": 30.3
+},
+{
+"text": "found",
+"start": 30.3,
+"end": 30.56
+},
+{
+"text": "the",
+"start": 30.56,
+"end": 30.62
+},
+{
+"text": "shadow",
+"start": 30.62,
+"end": 31.0
+},
+{
+"text": "economy",
+"start": 31.0,
+"end": 31.5
+},
+{
+"text": "averages",
+"start": 31.5,
+"end": 32.04
+},
+{
+"text": "about",
+"start": 32.04,
+"end": 32.36
+},
+{
+"text": "a",
+"start": 32.36,
+"end": 32.4
+},
+{
+"text": "third",
+"start": 32.4,
+"end": 32.97
+},
+{
+"text": "of",
+"start": 32.97,
+"end": 33.06
+},
+{
+"text": "a",
+"start": 33.06,
+"end": 33.14
+},
+{
+"text": "country's",
+"start": 33.14,
+"end": 33.6
+},
+{
+"text": "whole",
+"start": 33.6,
+"end": 34.05
+},
+{
+"text": "economy.",
+"start": 34.05,
+"end": 34.61
+},
+{
+"text": "So",
+"start": 35.08,
+"end": 35.5
+},
+{
+"text": "why",
+"start": 35.7,
+"end": 35.92
+},
+{
+"text": "does",
+"start": 35.92,
+"end": 36.11
+},
+{
+"text": "it",
+"start": 36.11,
+"end": 36.17
+},
+{
+"text": "get",
+"start": 36.17,
+"end": 36.36
+},
+{
+"text": "so",
+"start": 36.36,
+"end": 36.54
+},
+{
+"text": "big?",
+"start": 36.54,
+"end": 37.04
+},
+{
+"text": "Her",
+"start": 37.45,
+"end": 37.65
+},
+{
+"text": "answer",
+"start": 37.65,
+"end": 38.06
+},
+{
+"text": "is",
+"start": 38.06,
+"end": 38.28
+},
+{
+"text": "really",
+"start": 38.28,
+"end": 38.66
+},
+{
+"text": "simple.",
+"start": 38.66,
+"end": 39.18
+},
+{
+"text": "Black",
+"start": 39.51,
+"end": 39.78
+},
+{
+"text": "markets",
+"start": 39.78,
+"end": 40.2
+},
+{
+"text": "grow",
+"start": 40.2,
+"end": 40.53
+},
+{
+"text": "wherever",
+"start": 40.53,
+"end": 40.99
+},
+{
+"text": "the",
+"start": 40.99,
+"end": 41.11
+},
+{
+"text": "system",
+"start": 41.11,
+"end": 41.58
+},
+{
+"text": "stops",
+"start": 41.58,
+"end": 41.98
+},
+{
+"text": "working",
+"start": 41.98,
+"end": 42.4
+},
+{
+"text": "for",
+"start": 42.4,
+"end": 42.52
+},
+{
+"text": "people.",
+"start": 42.52,
+"end": 42.99
+},
+{
+"text": "Here's",
+"start": 43.42,
+"end": 43.6
+},
+{
+"text": "her",
+"start": 43.6,
+"end": 43.69
+},
+{
+"text": "favorite",
+"start": 43.69,
+"end": 44.05
+},
+{
+"text": "example.",
+"start": 44.05,
+"end": 44.61
+},
+{
+"text": "California",
+"start": 44.98,
+"end": 45.6
+},
+{
+"text": "made",
+"start": 45.6,
+"end": 45.81
+},
+{
+"text": "cannabis",
+"start": 45.81,
+"end": 46.29
+},
+{
+"text": "legal,",
+"start": 46.29,
+"end": 46.76
+},
+{
+"text": "and",
+"start": 46.81,
+"end": 46.95
+},
+{
+"text": "everyone",
+"start": 46.95,
+"end": 47.31
+},
+{
+"text": "said,",
+"start": 47.31,
+"end": 47.61
+},
+{
+"text": "great,",
+"start": 47.83,
+"end": 48.25
+},
+{
+"text": "the",
+"start": 48.25,
+"end": 48.44
+},
+{
+"text": "black",
+"start": 48.44,
+"end": 48.67
+},
+{
+"text": "market",
+"start": 48.67,
+"end": 48.97
+},
+{
+"text": "is",
+"start": 48.97,
+"end": 49.13
+},
+{
+"text": "finished.",
+"start": 49.13,
+"end": 49.62
+},
+{
+"text": "But",
+"start": 49.96,
+"end": 50.09
+},
+{
+"text": "the",
+"start": 50.09,
+"end": 50.18
+},
+{
+"text": "taxes",
+"start": 50.18,
+"end": 50.76
+},
+{
+"text": "and",
+"start": 50.76,
+"end": 50.9
+},
+{
+"text": "license",
+"start": 50.9,
+"end": 51.33
+},
+{
+"text": "costs",
+"start": 51.33,
+"end": 51.71
+},
+{
+"text": "were",
+"start": 51.71,
+"end": 51.81
+},
+{
+"text": "so",
+"start": 51.81,
+"end": 52.23
+},
+{
+"text": "high",
+"start": 52.23,
+"end": 52.63
+},
+{
+"text": "that",
+"start": 52.63,
+"end": 52.81
+},
+{
+"text": "a",
+"start": 52.81,
+"end": 52.87
+},
+{
+"text": "lot",
+"start": 52.87,
+"end": 53.07
+},
+{
+"text": "of",
+"start": 53.07,
+"end": 53.15
+},
+{
+"text": "small",
+"start": 53.15,
+"end": 53.53
+},
+{
+"text": "sellers",
+"start": 53.53,
+"end": 54.04
+},
+{
+"text": "just...",
+"start": 54.04,
+"end": 54.33
+},
+{
+"text": "couldn't",
+"start": 54.49,
+"end": 54.85
+},
+{
+"text": "get",
+"start": 54.85,
+"end": 55.03
+},
+{
+"text": "in.",
+"start": 55.03,
+"end": 55.33
+},
+{
+"text": "And",
+"start": 55.66,
+"end": 55.83
+},
+{
+"text": "today,",
+"start": 55.83,
+"end": 56.35
+},
+{
+"text": "the",
+"start": 56.35,
+"end": 56.47
+},
+{
+"text": "state's",
+"start": 56.47,
+"end": 56.88
+},
+{
+"text": "own",
+"start": 56.88,
+"end": 57.21
+},
+{
+"text": "cannabis",
+"start": 57.21,
+"end": 57.67
+},
+{
+"text": "enforcement",
+"start": 57.67,
+"end": 58.27
+},
+{
+"text": "chief",
+"start": 58.27,
+"end": 58.54
+},
+{
+"text": "says",
+"start": 58.54,
+"end": 58.79
+},
+{
+"text": "the",
+"start": 58.79,
+"end": 58.97
+},
+{
+"text": "illegal",
+"start": 58.97,
+"end": 59.4
+},
+{
+"text": "market",
+"start": 59.4,
+"end": 59.83
+},
+{
+"text": "is",
+"start": 59.83,
+"end": 59.96
+},
+{
+"text": "still",
+"start": 59.96,
+"end": 60.47
+},
+{
+"text": "bigger",
+"start": 60.47,
+"end": 60.77
+},
+{
+"text": "than",
+"start": 60.77,
+"end": 60.95
+},
+{
+"text": "the",
+"start": 60.95,
+"end": 61.03
+},
+{
+"text": "legal",
+"start": 61.03,
+"end": 61.39
+},
+{
+"text": "one.",
+"start": 61.39,
+"end": 61.64
+},
+{
+"text": "Keep",
+"start": 62.01,
+"end": 62.24
+},
+{
+"text": "that",
+"start": 62.24,
+"end": 62.4
+},
+{
+"text": "idea",
+"start": 62.4,
+"end": 62.72
+},
+{
+"text": "in",
+"start": 62.72,
+"end": 62.8
+},
+{
+"text": "your",
+"start": 62.8,
+"end": 62.9
+},
+{
+"text": "pocket,",
+"start": 62.9,
+"end": 63.46
+},
+{
+"text": "because",
+"start": 63.56,
+"end": 63.77
+},
+{
+"text": "it",
+"start": 63.77,
+"end": 63.85
+},
+{
+"text": "explains,",
+"start": 63.85,
+"end": 64.56
+},
+{
+"text": "honestly,",
+"start": 64.74,
+"end": 65.34
+},
+{
+"text": "everything",
+"start": 65.59,
+"end": 66.15
+},
+{
+"text": "that",
+"start": 66.15,
+"end": 66.27
+},
+{
+"text": "comes",
+"start": 66.27,
+"end": 66.56
+},
+{
+"text": "next.",
+"start": 66.56,
+"end": 67.0
+}
+]

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" data-resolution="landscape">
+<head><meta charset="UTF-8"/><meta name="viewport" content="width=1920, height=1080"/>
+<link rel="stylesheet" href="assets/base.css"/>
+<script src="assets/js/gsap.min.js"></script>
+<script src="assets/js/ht.js"></script>
+<script src="assets/maps.js"></script>
+<script src="assets/words/ch{KK}.js"></script>
+<script src="assets/caps/ch{KK}.js"></script>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="{DUR}" data-width="1920" data-height="1080">
+  <div id="bg" class="clip scene" data-start="0" data-duration="{DUR}" data-track-index="0"><canvas id="bgc" width="1920" height="1080"></canvas><div class="vign"></div></div>
+  <div id="stageclip" class="clip scene" data-start="0" data-duration="{DUR}" data-track-index="1"><div id="stage" class="cam"></div></div>
+  <div id="ui" class="clip" data-start="0" data-duration="{DUR}" data-track-index="2">
+    <div class="scrim" id="scrim"></div>
+    <div id="qlayer" style="position:absolute;inset:0"></div>
+    <div id="caps"></div>
+    <div class="grain" id="grain"></div>
+    <div class="flash" id="flash"></div>
+    <div class="black" id="black"></div>
+  </div>
+</div>
+<script src="scenes/ch{KK}.js"></script>
+<script>
+  window.__timelines = window.__timelines || {};
+  try { const E = HT.create({ dur: {DUR}, lead: {LEAD}, words: window.WORDS }); buildChapter(E); E.captions(window.CAPS || []); E.finalize(); }
+  catch (err) { document.title = "BUILD_ERROR: " + err.message; var d = document.createElement("div"); d.id = "builderr"; d.textContent = String(err && err.stack || err); d.style.cssText = "position:absolute;left:20px;top:20px;color:#ff4f45;font:22px monospace;white-space:pre-wrap;z-index:99"; document.body.appendChild(d); throw err; }
+</script>
+</body></html>

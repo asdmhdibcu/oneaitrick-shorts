@@ -1,0 +1,892 @@
+[
+{
+"text": "Okay.",
+"start": 0.09,
+"end": 0.8
+},
+{
+"text": "This",
+"start": 1.33,
+"end": 1.6
+},
+{
+"text": "next",
+"start": 1.6,
+"end": 1.97
+},
+{
+"text": "one,",
+"start": 1.97,
+"end": 2.26
+},
+{
+"text": "most",
+"start": 2.51,
+"end": 2.93
+},
+{
+"text": "people",
+"start": 2.93,
+"end": 3.27
+},
+{
+"text": "never",
+"start": 3.27,
+"end": 3.82
+},
+{
+"text": "see",
+"start": 3.82,
+"end": 4.04
+},
+{
+"text": "coming.",
+"start": 4.04,
+"end": 4.49
+},
+{
+"text": "Medicine.",
+"start": 5.16,
+"end": 5.85
+},
+{
+"text": "In",
+"start": 6.35,
+"end": 6.45
+},
+{
+"text": "a",
+"start": 6.45,
+"end": 6.48
+},
+{
+"text": "lot",
+"start": 6.48,
+"end": 6.76
+},
+{
+"text": "of",
+"start": 6.76,
+"end": 6.88
+},
+{
+"text": "places,",
+"start": 6.88,
+"end": 7.52
+},
+{
+"text": "medicine",
+"start": 7.65,
+"end": 8.27
+},
+{
+"text": "is",
+"start": 8.27,
+"end": 8.5
+},
+{
+"text": "expensive.",
+"start": 8.5,
+"end": 9.45
+},
+{
+"text": "Like,",
+"start": 9.7,
+"end": 10.01
+},
+{
+"text": "really",
+"start": 10.14,
+"end": 10.94
+},
+{
+"text": "expensive.",
+"start": 10.94,
+"end": 11.65
+},
+{
+"text": "So",
+"start": 12.18,
+"end": 12.52
+},
+{
+"text": "people",
+"start": 12.52,
+"end": 12.9
+},
+{
+"text": "look",
+"start": 12.9,
+"end": 13.1
+},
+{
+"text": "for",
+"start": 13.1,
+"end": 13.28
+},
+{
+"text": "a",
+"start": 13.28,
+"end": 13.32
+},
+{
+"text": "cheaper",
+"start": 13.32,
+"end": 13.67
+},
+{
+"text": "box.",
+"start": 13.67,
+"end": 14.17
+},
+{
+"text": "A",
+"start": 14.51,
+"end": 14.57
+},
+{
+"text": "market",
+"start": 14.57,
+"end": 14.96
+},
+{
+"text": "stall,",
+"start": 14.96,
+"end": 15.57
+},
+{
+"text": "a",
+"start": 15.6,
+"end": 15.68
+},
+{
+"text": "pharmacy",
+"start": 15.68,
+"end": 16.18
+},
+{
+"text": "across",
+"start": 16.18,
+"end": 16.52
+},
+{
+"text": "the",
+"start": 16.52,
+"end": 16.61
+},
+{
+"text": "border,",
+"start": 16.61,
+"end": 17.39
+},
+{
+"text": "a",
+"start": 17.39,
+"end": 17.47
+},
+{
+"text": "website.",
+"start": 17.47,
+"end": 18.14
+},
+{
+"text": "Mariana's",
+"start": 18.78,
+"end": 19.2
+},
+{
+"text": "team",
+"start": 19.2,
+"end": 19.58
+},
+{
+"text": "visited",
+"start": 19.58,
+"end": 20.0
+},
+{
+"text": "a",
+"start": 20.0,
+"end": 20.07
+},
+{
+"text": "lab",
+"start": 20.07,
+"end": 20.37
+},
+{
+"text": "in",
+"start": 20.37,
+"end": 20.49
+},
+{
+"text": "India",
+"start": 20.49,
+"end": 21.0
+},
+{
+"text": "that",
+"start": 21.0,
+"end": 21.14
+},
+{
+"text": "was",
+"start": 21.14,
+"end": 21.3
+},
+{
+"text": "making",
+"start": 21.3,
+"end": 21.77
+},
+{
+"text": "\"amoxicillin,\"",
+"start": 21.77,
+"end": 22.69
+},
+{
+"text": "a",
+"start": 22.86,
+"end": 22.97
+},
+{
+"text": "very",
+"start": 22.97,
+"end": 23.4
+},
+{
+"text": "common",
+"start": 23.4,
+"end": 23.75
+},
+{
+"text": "antibiotic.",
+"start": 23.75,
+"end": 24.54
+},
+{
+"text": "There",
+"start": 25.12,
+"end": 25.23
+},
+{
+"text": "was",
+"start": 25.23,
+"end": 25.45
+},
+{
+"text": "no",
+"start": 25.45,
+"end": 25.76
+},
+{
+"text": "medicine",
+"start": 25.76,
+"end": 26.3
+},
+{
+"text": "in",
+"start": 26.3,
+"end": 26.45
+},
+{
+"text": "it.",
+"start": 26.45,
+"end": 26.66
+},
+{
+"text": "Just",
+"start": 27.3,
+"end": 27.55
+},
+{
+"text": "powder,",
+"start": 27.55,
+"end": 28.14
+},
+{
+"text": "mixed",
+"start": 28.28,
+"end": 28.52
+},
+{
+"text": "with",
+"start": 28.52,
+"end": 28.66
+},
+{
+"text": "food",
+"start": 28.66,
+"end": 28.92
+},
+{
+"text": "coloring,",
+"start": 28.92,
+"end": 29.38
+},
+{
+"text": "so",
+"start": 29.38,
+"end": 29.61
+},
+{
+"text": "it",
+"start": 29.61,
+"end": 29.69
+},
+{
+"text": "looked",
+"start": 29.69,
+"end": 29.95
+},
+{
+"text": "right.",
+"start": 29.95,
+"end": 30.32
+},
+{
+"text": "And,",
+"start": 30.77,
+"end": 31.14
+},
+{
+"text": "um,",
+"start": 31.14,
+"end": 31.53
+},
+{
+"text": "that's",
+"start": 31.85,
+"end": 32.14
+},
+{
+"text": "the",
+"start": 32.14,
+"end": 32.26
+},
+{
+"text": "SAFE",
+"start": 32.26,
+"end": 32.81
+},
+{
+"text": "version.",
+"start": 32.81,
+"end": 33.32
+},
+{
+"text": "In",
+"start": 34.36,
+"end": 34.46
+},
+{
+"text": "Mexico,",
+"start": 34.46,
+"end": 35.18
+},
+{
+"text": "reporters",
+"start": 35.29,
+"end": 35.85
+},
+{
+"text": "from",
+"start": 35.85,
+"end": 36.01
+},
+{
+"text": "the",
+"start": 36.01,
+"end": 36.07
+},
+{
+"text": "Los",
+"start": 36.07,
+"end": 36.39
+},
+{
+"text": "Angeles",
+"start": 36.39,
+"end": 36.8
+},
+{
+"text": "Times",
+"start": 36.8,
+"end": 37.25
+},
+{
+"text": "bought",
+"start": 37.25,
+"end": 37.52
+},
+{
+"text": "pills",
+"start": 37.52,
+"end": 37.89
+},
+{
+"text": "from",
+"start": 37.89,
+"end": 38.12
+},
+{
+"text": "regular",
+"start": 38.12,
+"end": 38.5
+},
+{
+"text": "pharmacies",
+"start": 38.5,
+"end": 39.13
+},
+{
+"text": "in",
+"start": 39.13,
+"end": 39.26
+},
+{
+"text": "tourist",
+"start": 39.26,
+"end": 39.69
+},
+{
+"text": "towns",
+"start": 39.69,
+"end": 40.15
+},
+{
+"text": "and",
+"start": 40.15,
+"end": 40.27
+},
+{
+"text": "had",
+"start": 40.27,
+"end": 40.5
+},
+{
+"text": "them",
+"start": 40.5,
+"end": 40.65
+},
+{
+"text": "tested.",
+"start": 40.65,
+"end": 41.2
+},
+{
+"text": "Pills",
+"start": 41.76,
+"end": 42.13
+},
+{
+"text": "sold",
+"start": 42.13,
+"end": 42.38
+},
+{
+"text": "as",
+"start": 42.38,
+"end": 42.49
+},
+{
+"text": "painkillers",
+"start": 42.49,
+"end": 43.23
+},
+{
+"text": "had",
+"start": 43.23,
+"end": 43.52
+},
+{
+"text": "fentanyl",
+"start": 43.52,
+"end": 44.2
+},
+{
+"text": "in",
+"start": 44.2,
+"end": 44.32
+},
+{
+"text": "them.",
+"start": 44.32,
+"end": 44.6
+},
+{
+"text": "Pills",
+"start": 44.95,
+"end": 45.21
+},
+{
+"text": "sold",
+"start": 45.21,
+"end": 45.45
+},
+{
+"text": "as",
+"start": 45.45,
+"end": 45.61
+},
+{
+"text": "Adderall",
+"start": 45.61,
+"end": 46.21
+},
+{
+"text": "had",
+"start": 46.21,
+"end": 46.5
+},
+{
+"text": "meth.",
+"start": 46.5,
+"end": 47.05
+},
+{
+"text": "Mariana's",
+"start": 47.69,
+"end": 48.16
+},
+{
+"text": "own",
+"start": 48.16,
+"end": 48.45
+},
+{
+"text": "reporting",
+"start": 48.45,
+"end": 48.99
+},
+{
+"text": "found",
+"start": 48.99,
+"end": 49.3
+},
+{
+"text": "cartels",
+"start": 49.3,
+"end": 49.84
+},
+{
+"text": "pushing",
+"start": 49.84,
+"end": 50.26
+},
+{
+"text": "their",
+"start": 50.26,
+"end": 50.38
+},
+{
+"text": "fakes",
+"start": 50.38,
+"end": 50.76
+},
+{
+"text": "into",
+"start": 50.76,
+"end": 50.97
+},
+{
+"text": "pharmacies,",
+"start": 50.97,
+"end": 51.67
+},
+{
+"text": "sometimes",
+"start": 51.91,
+"end": 52.42
+},
+{
+"text": "made",
+"start": 52.42,
+"end": 52.64
+},
+{
+"text": "in",
+"start": 52.64,
+"end": 52.73
+},
+{
+"text": "the",
+"start": 52.73,
+"end": 52.8
+},
+{
+"text": "same",
+"start": 52.8,
+"end": 53.21
+},
+{
+"text": "labs",
+"start": 53.21,
+"end": 53.63
+},
+{
+"text": "as",
+"start": 53.63,
+"end": 53.71
+},
+{
+"text": "street",
+"start": 53.71,
+"end": 54.08
+},
+{
+"text": "drugs.",
+"start": 54.08,
+"end": 54.56
+},
+{
+"text": "And",
+"start": 55.22,
+"end": 55.36
+},
+{
+"text": "this,",
+"start": 55.36,
+"end": 55.77
+},
+{
+"text": "this",
+"start": 56.02,
+"end": 56.21
+},
+{
+"text": "isn't",
+"start": 56.21,
+"end": 56.43
+},
+{
+"text": "a",
+"start": 56.43,
+"end": 56.47
+},
+{
+"text": "far-away",
+"start": 56.47,
+"end": 57.04
+},
+{
+"text": "problem.",
+"start": 57.04,
+"end": 57.63
+},
+{
+"text": "The",
+"start": 57.98,
+"end": 58.04
+},
+{
+"text": "World",
+"start": 58.04,
+"end": 58.4
+},
+{
+"text": "Health",
+"start": 58.4,
+"end": 58.66
+},
+{
+"text": "Organization",
+"start": 58.66,
+"end": 59.4
+},
+{
+"text": "estimates",
+"start": 59.4,
+"end": 59.92
+},
+{
+"text": "at",
+"start": 59.92,
+"end": 60.08
+},
+{
+"text": "least",
+"start": 60.08,
+"end": 60.33
+},
+{
+"text": "one",
+"start": 60.33,
+"end": 60.72
+},
+{
+"text": "in",
+"start": 60.72,
+"end": 60.99
+},
+{
+"text": "ten",
+"start": 60.99,
+"end": 61.29
+},
+{
+"text": "medicines",
+"start": 61.29,
+"end": 61.95
+},
+{
+"text": "in",
+"start": 61.95,
+"end": 62.09
+},
+{
+"text": "low-",
+"start": 62.09,
+"end": 62.47
+},
+{
+"text": "and",
+"start": 62.47,
+"end": 62.62
+},
+{
+"text": "middle-income",
+"start": 62.62,
+"end": 63.25
+},
+{
+"text": "countries",
+"start": 63.25,
+"end": 63.79
+},
+{
+"text": "is",
+"start": 63.97,
+"end": 64.12
+},
+{
+"text": "substandard",
+"start": 64.12,
+"end": 64.99
+},
+{
+"text": "or",
+"start": 64.99,
+"end": 65.13
+},
+{
+"text": "fake.",
+"start": 65.13,
+"end": 65.68
+},
+{
+"text": "So,",
+"start": 66.15,
+"end": 66.51
+},
+{
+"text": "buy",
+"start": 66.83,
+"end": 67.06
+},
+{
+"text": "from",
+"start": 67.06,
+"end": 67.26
+},
+{
+"text": "a",
+"start": 67.26,
+"end": 67.29
+},
+{
+"text": "licensed",
+"start": 67.29,
+"end": 67.76
+},
+{
+"text": "pharmacy,",
+"start": 67.76,
+"end": 68.38
+},
+{
+"text": "keep",
+"start": 68.64,
+"end": 68.91
+},
+{
+"text": "the",
+"start": 68.91,
+"end": 68.99
+},
+{
+"text": "box,",
+"start": 68.99,
+"end": 69.47
+},
+{
+"text": "and",
+"start": 69.77,
+"end": 69.89
+},
+{
+"text": "if",
+"start": 69.89,
+"end": 69.98
+},
+{
+"text": "the",
+"start": 69.98,
+"end": 70.07
+},
+{
+"text": "price",
+"start": 70.07,
+"end": 70.43
+},
+{
+"text": "looks",
+"start": 70.43,
+"end": 70.73
+},
+{
+"text": "too",
+"start": 70.73,
+"end": 70.99
+},
+{
+"text": "good",
+"start": 70.99,
+"end": 71.2
+},
+{
+"text": "to",
+"start": 71.2,
+"end": 71.29
+},
+{
+"text": "be",
+"start": 71.29,
+"end": 71.44
+},
+{
+"text": "true...",
+"start": 71.44,
+"end": 71.91
+},
+{
+"text": "it",
+"start": 72.4,
+"end": 72.58
+},
+{
+"text": "probably",
+"start": 72.58,
+"end": 73.29
+},
+{
+"text": "isn't",
+"start": 73.35,
+"end": 73.66
+},
+{
+"text": "medicine.",
+"start": 73.66,
+"end": 74.27
+}
+]

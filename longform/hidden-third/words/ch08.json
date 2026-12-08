@@ -1,0 +1,972 @@
+[
+{
+"text": "The",
+"start": 0.0,
+"end": 0.23
+},
+{
+"text": "last",
+"start": 0.23,
+"end": 0.56
+},
+{
+"text": "story",
+"start": 0.56,
+"end": 1.04
+},
+{
+"text": "is",
+"start": 1.32,
+"end": 1.38
+},
+{
+"text": "the",
+"start": 1.38,
+"end": 1.54
+},
+{
+"text": "one",
+"start": 1.54,
+"end": 1.75
+},
+{
+"text": "that",
+"start": 1.75,
+"end": 1.94
+},
+{
+"text": "sticks.",
+"start": 1.94,
+"end": 2.53
+},
+{
+"text": "In",
+"start": 3.15,
+"end": 3.23
+},
+{
+"text": "South",
+"start": 3.23,
+"end": 3.52
+},
+{
+"text": "Africa,",
+"start": 3.52,
+"end": 4.1
+},
+{
+"text": "Mariana",
+"start": 4.36,
+"end": 4.91
+},
+{
+"text": "interviewed",
+"start": 4.91,
+"end": 5.47
+},
+{
+"text": "a",
+"start": 5.47,
+"end": 5.51
+},
+{
+"text": "hitman.",
+"start": 5.51,
+"end": 6.19
+},
+{
+"text": "He",
+"start": 6.62,
+"end": 6.71
+},
+{
+"text": "killed",
+"start": 6.71,
+"end": 7.09
+},
+{
+"text": "people",
+"start": 7.09,
+"end": 7.47
+},
+{
+"text": "for",
+"start": 7.47,
+"end": 7.66
+},
+{
+"text": "about",
+"start": 7.66,
+"end": 7.92
+},
+{
+"text": "fifteen",
+"start": 7.92,
+"end": 8.52
+},
+{
+"text": "hundred",
+"start": 8.52,
+"end": 8.89
+},
+{
+"text": "dollars",
+"start": 8.89,
+"end": 9.26
+},
+{
+"text": "each.",
+"start": 9.26,
+"end": 9.77
+},
+{
+"text": "That's",
+"start": 10.33,
+"end": 10.58
+},
+{
+"text": "what",
+"start": 10.58,
+"end": 10.71
+},
+{
+"text": "a",
+"start": 10.71,
+"end": 10.79
+},
+{
+"text": "life",
+"start": 10.79,
+"end": 11.06
+},
+{
+"text": "cost",
+"start": 11.06,
+"end": 11.39
+},
+{
+"text": "there.",
+"start": 11.39,
+"end": 11.62
+},
+{
+"text": "He",
+"start": 12.25,
+"end": 12.35
+},
+{
+"text": "said",
+"start": 12.35,
+"end": 12.62
+},
+{
+"text": "he",
+"start": 12.62,
+"end": 12.75
+},
+{
+"text": "only",
+"start": 12.75,
+"end": 12.98
+},
+{
+"text": "killed",
+"start": 12.98,
+"end": 13.4
+},
+{
+"text": "\"bad",
+"start": 13.4,
+"end": 13.94
+},
+{
+"text": "men.\"",
+"start": 13.94,
+"end": 14.29
+},
+{
+"text": "So",
+"start": 14.78,
+"end": 14.93
+},
+{
+"text": "she",
+"start": 14.93,
+"end": 15.12
+},
+{
+"text": "asked",
+"start": 15.12,
+"end": 15.43
+},
+{
+"text": "him,",
+"start": 15.43,
+"end": 15.71
+},
+{
+"text": "do",
+"start": 15.96,
+"end": 16.11
+},
+{
+"text": "you",
+"start": 16.11,
+"end": 16.25
+},
+{
+"text": "see",
+"start": 16.25,
+"end": 16.44
+},
+{
+"text": "yourself",
+"start": 16.44,
+"end": 16.92
+},
+{
+"text": "as",
+"start": 16.92,
+"end": 17.03
+},
+{
+"text": "a",
+"start": 17.03,
+"end": 17.09
+},
+{
+"text": "bad",
+"start": 17.09,
+"end": 17.35
+},
+{
+"text": "person?",
+"start": 17.35,
+"end": 17.92
+},
+{
+"text": "And",
+"start": 18.33,
+"end": 18.44
+},
+{
+"text": "he",
+"start": 18.44,
+"end": 18.6
+},
+{
+"text": "said,",
+"start": 18.6,
+"end": 18.95
+},
+{
+"text": "\"Unfortunately,",
+"start": 19.38,
+"end": 20.34
+},
+{
+"text": "I",
+"start": 20.52,
+"end": 20.6
+},
+{
+"text": "do.\"",
+"start": 20.6,
+"end": 20.91
+},
+{
+"text": "Then",
+"start": 21.47,
+"end": 21.65
+},
+{
+"text": "she",
+"start": 21.65,
+"end": 21.83
+},
+{
+"text": "asked",
+"start": 21.83,
+"end": 22.08
+},
+{
+"text": "about",
+"start": 22.08,
+"end": 22.33
+},
+{
+"text": "his",
+"start": 22.33,
+"end": 22.51
+},
+{
+"text": "childhood.",
+"start": 22.51,
+"end": 23.13
+},
+{
+"text": "Both",
+"start": 23.56,
+"end": 23.81
+},
+{
+"text": "of",
+"start": 23.81,
+"end": 23.89
+},
+{
+"text": "his",
+"start": 23.89,
+"end": 24.05
+},
+{
+"text": "parents",
+"start": 24.05,
+"end": 24.49
+},
+{
+"text": "had",
+"start": 24.49,
+"end": 24.6
+},
+{
+"text": "been",
+"start": 24.6,
+"end": 24.8
+},
+{
+"text": "killed...",
+"start": 24.8,
+"end": 25.33
+},
+{
+"text": "by",
+"start": 25.68,
+"end": 25.82
+},
+{
+"text": "hitmen.",
+"start": 25.82,
+"end": 26.44
+},
+{
+"text": "He",
+"start": 26.92,
+"end": 27.02
+},
+{
+"text": "grew",
+"start": 27.02,
+"end": 27.27
+},
+{
+"text": "up",
+"start": 27.27,
+"end": 27.41
+},
+{
+"text": "alone,",
+"start": 27.41,
+"end": 27.92
+},
+{
+"text": "on",
+"start": 28.07,
+"end": 28.23
+},
+{
+"text": "the",
+"start": 28.23,
+"end": 28.29
+},
+{
+"text": "street.",
+"start": 28.29,
+"end": 28.86
+},
+{
+"text": "So",
+"start": 29.58,
+"end": 29.73
+},
+{
+"text": "she",
+"start": 29.73,
+"end": 29.94
+},
+{
+"text": "asked",
+"start": 29.94,
+"end": 30.26
+},
+{
+"text": "him,",
+"start": 30.26,
+"end": 30.56
+},
+{
+"text": "do",
+"start": 30.85,
+"end": 30.97
+},
+{
+"text": "you",
+"start": 30.97,
+"end": 31.15
+},
+{
+"text": "see",
+"start": 31.15,
+"end": 31.46
+},
+{
+"text": "that",
+"start": 31.46,
+"end": 31.64
+},
+{
+"text": "you're",
+"start": 31.64,
+"end": 31.77
+},
+{
+"text": "doing",
+"start": 31.77,
+"end": 32.08
+},
+{
+"text": "to",
+"start": 32.08,
+"end": 32.25
+},
+{
+"text": "other",
+"start": 32.25,
+"end": 32.5
+},
+{
+"text": "children",
+"start": 32.5,
+"end": 33.03
+},
+{
+"text": "exactly",
+"start": 33.03,
+"end": 33.69
+},
+{
+"text": "what",
+"start": 33.69,
+"end": 33.85
+},
+{
+"text": "was",
+"start": 33.85,
+"end": 34.05
+},
+{
+"text": "done",
+"start": 34.05,
+"end": 34.28
+},
+{
+"text": "to",
+"start": 34.28,
+"end": 34.41
+},
+{
+"text": "you?",
+"start": 34.41,
+"end": 34.77
+},
+{
+"text": "He",
+"start": 35.7,
+"end": 35.87
+},
+{
+"text": "said",
+"start": 35.87,
+"end": 36.17
+},
+{
+"text": "he",
+"start": 36.17,
+"end": 36.34
+},
+{
+"text": "had",
+"start": 36.34,
+"end": 36.45
+},
+{
+"text": "never",
+"start": 36.45,
+"end": 36.69
+},
+{
+"text": "thought",
+"start": 36.69,
+"end": 36.97
+},
+{
+"text": "about",
+"start": 36.97,
+"end": 37.26
+},
+{
+"text": "that.",
+"start": 37.26,
+"end": 37.56
+},
+{
+"text": "After",
+"start": 38.13,
+"end": 38.41
+},
+{
+"text": "the",
+"start": 38.41,
+"end": 38.51
+},
+{
+"text": "interview,",
+"start": 38.51,
+"end": 39.07
+},
+{
+"text": "he",
+"start": 39.07,
+"end": 39.32
+},
+{
+"text": "came",
+"start": 39.32,
+"end": 39.58
+},
+{
+"text": "back",
+"start": 39.58,
+"end": 39.78
+},
+{
+"text": "to",
+"start": 39.78,
+"end": 39.89
+},
+{
+"text": "her,",
+"start": 39.89,
+"end": 40.18
+},
+{
+"text": "emotional.",
+"start": 40.36,
+"end": 41.11
+},
+{
+"text": "You're",
+"start": 41.54,
+"end": 41.66
+},
+{
+"text": "the",
+"start": 41.66,
+"end": 41.78
+},
+{
+"text": "first",
+"start": 41.78,
+"end": 42.26
+},
+{
+"text": "person,",
+"start": 42.26,
+"end": 42.88
+},
+{
+"text": "he",
+"start": 42.97,
+"end": 43.08
+},
+{
+"text": "said,",
+"start": 43.08,
+"end": 43.44
+},
+{
+"text": "who",
+"start": 43.71,
+"end": 43.89
+},
+{
+"text": "ever",
+"start": 43.89,
+"end": 44.2
+},
+{
+"text": "asked",
+"start": 44.2,
+"end": 44.54
+},
+{
+"text": "about",
+"start": 44.54,
+"end": 44.77
+},
+{
+"text": "my",
+"start": 44.77,
+"end": 44.92
+},
+{
+"text": "life.",
+"start": 44.92,
+"end": 45.4
+},
+{
+"text": "He",
+"start": 45.86,
+"end": 45.96
+},
+{
+"text": "said",
+"start": 45.96,
+"end": 46.18
+},
+{
+"text": "he",
+"start": 46.18,
+"end": 46.28
+},
+{
+"text": "wanted",
+"start": 46.28,
+"end": 46.6
+},
+{
+"text": "to",
+"start": 46.6,
+"end": 46.69
+},
+{
+"text": "quit.",
+"start": 46.69,
+"end": 47.14
+},
+{
+"text": "She",
+"start": 47.52,
+"end": 47.67
+},
+{
+"text": "doesn't",
+"start": 47.67,
+"end": 47.93
+},
+{
+"text": "know",
+"start": 47.93,
+"end": 48.1
+},
+{
+"text": "if",
+"start": 48.1,
+"end": 48.24
+},
+{
+"text": "he",
+"start": 48.24,
+"end": 48.31
+},
+{
+"text": "did.",
+"start": 48.31,
+"end": 48.67
+},
+{
+"text": "That's",
+"start": 49.14,
+"end": 49.37
+},
+{
+"text": "why",
+"start": 49.37,
+"end": 49.52
+},
+{
+"text": "criminals",
+"start": 49.52,
+"end": 50.05
+},
+{
+"text": "talk",
+"start": 50.05,
+"end": 50.31
+},
+{
+"text": "to",
+"start": 50.31,
+"end": 50.43
+},
+{
+"text": "her,",
+"start": 50.43,
+"end": 50.68
+},
+{
+"text": "she",
+"start": 50.8,
+"end": 50.96
+},
+{
+"text": "says.",
+"start": 50.96,
+"end": 51.37
+},
+{
+"text": "Some",
+"start": 51.71,
+"end": 52.04
+},
+{
+"text": "do",
+"start": 52.04,
+"end": 52.19
+},
+{
+"text": "it",
+"start": 52.19,
+"end": 52.28
+},
+{
+"text": "for",
+"start": 52.28,
+"end": 52.4
+},
+{
+"text": "ego.",
+"start": 52.4,
+"end": 53.03
+},
+{
+"text": "Some",
+"start": 53.18,
+"end": 53.54
+},
+{
+"text": "because",
+"start": 53.54,
+"end": 53.79
+},
+{
+"text": "they",
+"start": 53.79,
+"end": 53.93
+},
+{
+"text": "don't",
+"start": 53.93,
+"end": 54.11
+},
+{
+"text": "fear",
+"start": 54.11,
+"end": 54.37
+},
+{
+"text": "the",
+"start": 54.37,
+"end": 54.46
+},
+{
+"text": "police.",
+"start": 54.46,
+"end": 55.0
+},
+{
+"text": "But",
+"start": 55.29,
+"end": 55.45
+},
+{
+"text": "mostly,",
+"start": 55.45,
+"end": 56.09
+},
+{
+"text": "it's",
+"start": 56.2,
+"end": 56.34
+},
+{
+"text": "because",
+"start": 56.34,
+"end": 56.69
+},
+{
+"text": "everyone",
+"start": 56.69,
+"end": 57.21
+},
+{
+"text": "wants",
+"start": 57.21,
+"end": 57.47
+},
+{
+"text": "to",
+"start": 57.47,
+"end": 57.56
+},
+{
+"text": "be",
+"start": 57.56,
+"end": 57.7
+},
+{
+"text": "understood.",
+"start": 57.7,
+"end": 58.38
+},
+{
+"text": "And",
+"start": 58.89,
+"end": 59.06
+},
+{
+"text": "that's",
+"start": 59.06,
+"end": 59.35
+},
+{
+"text": "where",
+"start": 59.35,
+"end": 59.53
+},
+{
+"text": "her",
+"start": 59.53,
+"end": 59.71
+},
+{
+"text": "whole",
+"start": 59.71,
+"end": 60.18
+},
+{
+"text": "view",
+"start": 60.18,
+"end": 60.41
+},
+{
+"text": "of",
+"start": 60.41,
+"end": 60.53
+},
+{
+"text": "the",
+"start": 60.53,
+"end": 60.6
+},
+{
+"text": "world",
+"start": 60.6,
+"end": 60.97
+},
+{
+"text": "lands.",
+"start": 60.97,
+"end": 61.56
+},
+{
+"text": "People",
+"start": 61.85,
+"end": 62.28
+},
+{
+"text": "aren't",
+"start": 62.28,
+"end": 62.66
+},
+{
+"text": "born",
+"start": 62.66,
+"end": 63.01
+},
+{
+"text": "monsters.",
+"start": 63.01,
+"end": 63.72
+},
+{
+"text": "Broken",
+"start": 63.98,
+"end": 64.35
+},
+{
+"text": "systems",
+"start": 64.35,
+"end": 64.96
+},
+{
+"text": "make",
+"start": 64.96,
+"end": 65.22
+},
+{
+"text": "them.",
+"start": 65.22,
+"end": 65.51
+},
+{
+"text": "Fix",
+"start": 65.81,
+"end": 66.07
+},
+{
+"text": "the",
+"start": 66.07,
+"end": 66.18
+},
+{
+"text": "systems,",
+"start": 66.18,
+"end": 66.84
+},
+{
+"text": "and",
+"start": 67.0,
+"end": 67.1
+},
+{
+"text": "there's",
+"start": 67.1,
+"end": 67.27
+},
+{
+"text": "less",
+"start": 67.27,
+"end": 67.57
+},
+{
+"text": "evil",
+"start": 67.57,
+"end": 67.93
+},
+{
+"text": "in",
+"start": 67.93,
+"end": 68.04
+},
+{
+"text": "the",
+"start": 68.04,
+"end": 68.1
+},
+{
+"text": "world.",
+"start": 68.1,
+"end": 68.51
+}
+]

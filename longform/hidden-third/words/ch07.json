@@ -1,0 +1,752 @@
+[
+{
+"text": "And",
+"start": 0.0,
+"end": 0.2
+},
+{
+"text": "here's",
+"start": 0.2,
+"end": 0.52
+},
+{
+"text": "the",
+"start": 0.52,
+"end": 0.62
+},
+{
+"text": "part",
+"start": 0.62,
+"end": 0.87
+},
+{
+"text": "of",
+"start": 0.87,
+"end": 0.95
+},
+{
+"text": "the",
+"start": 0.95,
+"end": 1.07
+},
+{
+"text": "chain",
+"start": 1.07,
+"end": 1.49
+},
+{
+"text": "most",
+"start": 1.49,
+"end": 1.74
+},
+{
+"text": "people",
+"start": 1.74,
+"end": 2.08
+},
+{
+"text": "never",
+"start": 2.08,
+"end": 2.47
+},
+{
+"text": "think",
+"start": 2.47,
+"end": 2.79
+},
+{
+"text": "about.",
+"start": 2.79,
+"end": 3.21
+},
+{
+"text": "Drugs",
+"start": 3.6,
+"end": 4.03
+},
+{
+"text": "go",
+"start": 4.03,
+"end": 4.19
+},
+{
+"text": "north.",
+"start": 4.19,
+"end": 4.79
+},
+{
+"text": "Guns",
+"start": 5.02,
+"end": 5.44
+},
+{
+"text": "and",
+"start": 5.44,
+"end": 5.53
+},
+{
+"text": "money",
+"start": 5.53,
+"end": 5.89
+},
+{
+"text": "go",
+"start": 5.89,
+"end": 6.11
+},
+{
+"text": "south.",
+"start": 6.11,
+"end": 6.68
+},
+{
+"text": "Mexico",
+"start": 7.22,
+"end": 7.65
+},
+{
+"text": "has",
+"start": 7.65,
+"end": 7.84
+},
+{
+"text": "strict",
+"start": 7.84,
+"end": 8.4
+},
+{
+"text": "gun",
+"start": 8.4,
+"end": 8.58
+},
+{
+"text": "laws.",
+"start": 8.58,
+"end": 9.08
+},
+{
+"text": "There's",
+"start": 9.25,
+"end": 9.46
+},
+{
+"text": "basically",
+"start": 9.46,
+"end": 9.88
+},
+{
+"text": "one",
+"start": 9.88,
+"end": 10.28
+},
+{
+"text": "legal",
+"start": 10.28,
+"end": 10.67
+},
+{
+"text": "gun",
+"start": 10.67,
+"end": 10.89
+},
+{
+"text": "store",
+"start": 10.89,
+"end": 11.15
+},
+{
+"text": "in",
+"start": 11.15,
+"end": 11.24
+},
+{
+"text": "the",
+"start": 11.24,
+"end": 11.31
+},
+{
+"text": "whole",
+"start": 11.31,
+"end": 11.7
+},
+{
+"text": "country,",
+"start": 11.7,
+"end": 12.21
+},
+{
+"text": "and",
+"start": 12.43,
+"end": 12.54
+},
+{
+"text": "the",
+"start": 12.54,
+"end": 12.67
+},
+{
+"text": "army",
+"start": 12.67,
+"end": 13.06
+},
+{
+"text": "runs",
+"start": 13.06,
+"end": 13.43
+},
+{
+"text": "it.",
+"start": 13.43,
+"end": 13.54
+},
+{
+"text": "But",
+"start": 13.92,
+"end": 14.07
+},
+{
+"text": "US",
+"start": 14.07,
+"end": 14.41
+},
+{
+"text": "government",
+"start": 14.41,
+"end": 14.85
+},
+{
+"text": "data",
+"start": 14.85,
+"end": 15.14
+},
+{
+"text": "shows",
+"start": 15.14,
+"end": 15.42
+},
+{
+"text": "about",
+"start": 15.42,
+"end": 15.68
+},
+{
+"text": "seven",
+"start": 15.68,
+"end": 16.18
+},
+{
+"text": "in",
+"start": 16.18,
+"end": 16.4
+},
+{
+"text": "ten",
+"start": 16.4,
+"end": 16.84
+},
+{
+"text": "guns",
+"start": 16.84,
+"end": 17.13
+},
+{
+"text": "recovered",
+"start": 17.13,
+"end": 17.53
+},
+{
+"text": "in",
+"start": 17.53,
+"end": 17.64
+},
+{
+"text": "Mexico",
+"start": 17.64,
+"end": 18.17
+},
+{
+"text": "and",
+"start": 18.17,
+"end": 18.31
+},
+{
+"text": "traced",
+"start": 18.31,
+"end": 18.8
+},
+{
+"text": "came",
+"start": 18.8,
+"end": 19.2
+},
+{
+"text": "from",
+"start": 19.2,
+"end": 19.4
+},
+{
+"text": "the",
+"start": 19.4,
+"end": 19.46
+},
+{
+"text": "United",
+"start": 19.46,
+"end": 19.88
+},
+{
+"text": "States.",
+"start": 19.88,
+"end": 20.45
+},
+{
+"text": "Mariana",
+"start": 20.93,
+"end": 21.32
+},
+{
+"text": "showed",
+"start": 21.32,
+"end": 21.63
+},
+{
+"text": "how",
+"start": 21.63,
+"end": 21.88
+},
+{
+"text": "easy",
+"start": 21.88,
+"end": 22.35
+},
+{
+"text": "it",
+"start": 22.35,
+"end": 22.46
+},
+{
+"text": "can",
+"start": 22.46,
+"end": 22.65
+},
+{
+"text": "be.",
+"start": 22.65,
+"end": 22.91
+},
+{
+"text": "For",
+"start": 23.33,
+"end": 23.46
+},
+{
+"text": "a",
+"start": 23.46,
+"end": 23.49
+},
+{
+"text": "story",
+"start": 23.49,
+"end": 23.86
+},
+{
+"text": "in",
+"start": 23.86,
+"end": 23.95
+},
+{
+"text": "Arizona,",
+"start": 23.95,
+"end": 24.56
+},
+{
+"text": "she",
+"start": 24.81,
+"end": 24.98
+},
+{
+"text": "answered",
+"start": 24.98,
+"end": 25.32
+},
+{
+"text": "an",
+"start": 25.32,
+"end": 25.46
+},
+{
+"text": "online",
+"start": 25.46,
+"end": 25.96
+},
+{
+"text": "ad",
+"start": 25.96,
+"end": 26.33
+},
+{
+"text": "and",
+"start": 26.33,
+"end": 26.5
+},
+{
+"text": "bought",
+"start": 26.5,
+"end": 26.68
+},
+{
+"text": "an",
+"start": 26.68,
+"end": 26.79
+},
+{
+"text": "AK-47",
+"start": 26.79,
+"end": 27.86
+},
+{
+"text": "rifle",
+"start": 27.86,
+"end": 28.34
+},
+{
+"text": "in",
+"start": 28.34,
+"end": 28.46
+},
+{
+"text": "a",
+"start": 28.46,
+"end": 28.51
+},
+{
+"text": "Taco",
+"start": 28.51,
+"end": 28.94
+},
+{
+"text": "Bell",
+"start": 28.94,
+"end": 29.15
+},
+{
+"text": "parking",
+"start": 29.15,
+"end": 29.62
+},
+{
+"text": "lot.",
+"start": 29.62,
+"end": 29.86
+},
+{
+"text": "Seven",
+"start": 30.22,
+"end": 30.66
+},
+{
+"text": "hundred",
+"start": 30.66,
+"end": 30.98
+},
+{
+"text": "dollars.",
+"start": 30.98,
+"end": 31.48
+},
+{
+"text": "The",
+"start": 31.87,
+"end": 31.94
+},
+{
+"text": "seller",
+"start": 31.94,
+"end": 32.32
+},
+{
+"text": "never",
+"start": 32.32,
+"end": 32.72
+},
+{
+"text": "asked",
+"start": 32.72,
+"end": 33.02
+},
+{
+"text": "for",
+"start": 33.02,
+"end": 33.15
+},
+{
+"text": "her",
+"start": 33.15,
+"end": 33.31
+},
+{
+"text": "ID.",
+"start": 33.31,
+"end": 33.75
+},
+{
+"text": "Then",
+"start": 34.91,
+"end": 35.24
+},
+{
+"text": "that",
+"start": 35.24,
+"end": 35.47
+},
+{
+"text": "same",
+"start": 35.47,
+"end": 35.83
+},
+{
+"text": "night,",
+"start": 35.83,
+"end": 36.14
+},
+{
+"text": "a",
+"start": 36.33,
+"end": 36.43
+},
+{
+"text": "bar",
+"start": 36.43,
+"end": 36.76
+},
+{
+"text": "wouldn't",
+"start": 36.76,
+"end": 37.07
+},
+{
+"text": "sell",
+"start": 37.07,
+"end": 37.28
+},
+{
+"text": "her",
+"start": 37.28,
+"end": 37.43
+},
+{
+"text": "a",
+"start": 37.43,
+"end": 37.47
+},
+{
+"text": "beer.",
+"start": 37.47,
+"end": 37.9
+},
+{
+"text": "No",
+"start": 38.32,
+"end": 38.56
+},
+{
+"text": "ID.",
+"start": 38.56,
+"end": 38.98
+},
+{
+"text": "Many",
+"start": 39.48,
+"end": 39.72
+},
+{
+"text": "Americans",
+"start": 39.72,
+"end": 40.22
+},
+{
+"text": "see",
+"start": 40.22,
+"end": 40.46
+},
+{
+"text": "owning",
+"start": 40.46,
+"end": 40.74
+},
+{
+"text": "a",
+"start": 40.74,
+"end": 40.79
+},
+{
+"text": "gun",
+"start": 40.79,
+"end": 41.13
+},
+{
+"text": "as",
+"start": 41.13,
+"end": 41.29
+},
+{
+"text": "a",
+"start": 41.29,
+"end": 41.34
+},
+{
+"text": "basic",
+"start": 41.34,
+"end": 41.85
+},
+{
+"text": "right,",
+"start": 41.85,
+"end": 42.17
+},
+{
+"text": "and",
+"start": 42.34,
+"end": 42.46
+},
+{
+"text": "they",
+"start": 42.46,
+"end": 42.56
+},
+{
+"text": "don't",
+"start": 42.56,
+"end": 42.81
+},
+{
+"text": "want",
+"start": 42.81,
+"end": 43.05
+},
+{
+"text": "the",
+"start": 43.05,
+"end": 43.12
+},
+{
+"text": "government",
+"start": 43.12,
+"end": 43.57
+},
+{
+"text": "in",
+"start": 43.57,
+"end": 43.67
+},
+{
+"text": "the",
+"start": 43.67,
+"end": 43.73
+},
+{
+"text": "way.",
+"start": 43.73,
+"end": 44.11
+},
+{
+"text": "Mariana's",
+"start": 44.53,
+"end": 44.96
+},
+{
+"text": "view",
+"start": 44.96,
+"end": 45.29
+},
+{
+"text": "is,",
+"start": 45.29,
+"end": 45.65
+},
+{
+"text": "if",
+"start": 45.79,
+"end": 45.96
+},
+{
+"text": "it's",
+"start": 45.96,
+"end": 46.1
+},
+{
+"text": "a",
+"start": 46.1,
+"end": 46.14
+},
+{
+"text": "right,",
+"start": 46.14,
+"end": 46.55
+},
+{
+"text": "it",
+"start": 46.81,
+"end": 46.96
+},
+{
+"text": "also",
+"start": 46.96,
+"end": 47.31
+},
+{
+"text": "comes",
+"start": 47.31,
+"end": 47.62
+},
+{
+"text": "with",
+"start": 47.62,
+"end": 47.79
+},
+{
+"text": "responsibility.",
+"start": 47.79,
+"end": 48.73
+},
+{
+"text": "You",
+"start": 49.09,
+"end": 49.15
+},
+{
+"text": "know,",
+"start": 49.15,
+"end": 49.39
+},
+{
+"text": "some",
+"start": 49.58,
+"end": 49.77
+},
+{
+"text": "checks.",
+"start": 49.77,
+"end": 50.27
+},
+{
+"text": "Like",
+"start": 50.65,
+"end": 50.93
+},
+{
+"text": "for",
+"start": 50.93,
+"end": 51.2
+},
+{
+"text": "a",
+"start": 51.2,
+"end": 51.23
+},
+{
+"text": "beer.",
+"start": 51.23,
+"end": 51.58
+}
+]

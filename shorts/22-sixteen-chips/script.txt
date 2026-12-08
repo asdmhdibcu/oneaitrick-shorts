@@ -4,11 +4,13 @@
 
 [amused] Here's the weird part: its scientists put a paper online, and and they listed EVERYTHING. Sixteen Nvidia A800 chips. A hundred and fifty days of training. [chuckles]
 
-[serious] And back THEN, those chips were legal. Nvidia built them to fit the the US rules for China. But the US blocked them in 2023.
+[serious] And in a stock filing, the company says this kind of AI helps build "a global database of key military targets." Its own words.
 
-[tense] Then it gets worse. Leaked Iranian documents, reported by the Financial Times, say Iran's Revolutionary Guard bought a Chinese satellite and used it to watch US bases before and after strikes. And CNBC says it came from that same network. That same morning, a senator read the story out loud... to Nvidia's boss.
+[serious] Now, back THEN, those chips were legal to sell in China, as long as the buyer wasn't military. Nvidia built them to fit the the US rules. But the US blocked them in 2023.
 
-[thoughtful] But here's the catch. No report shows this AI looked at those photos; even CNBC calls that unclear. Nvidia says its chips reached China legally. And China called the satellite story fabricated. [sighs]
+[tense] Then it gets worse. Leaked Iranian documents, reported by the Financial Times, say Iran's Revolutionary Guard bought a Chinese satellite and used it to watch US bases before and after strikes. One strike in Saudi Arabia damaged five US Air Force refueling planes. And CNBC says that satellite came from Chang Guang's network. That same morning, a senator read the story out loud... to Nvidia's boss.
+
+[thoughtful] But here's the catch. The Financial Times says a different company, Earth Eye, built that satellite. No report shows this AI ever looked at those photos. And nobody knows when the chips were bought. Nvidia says they reached China legally. And China called the satellite story untrue. [sighs]
 
 [warmly] Honestly? This one stuck with me. Once a chip is sold, it's very, very hard to follow what it trains next, you know? So when a company says, um, "we followed the rules," that's not the end of the story. It's where it STARTS.
 

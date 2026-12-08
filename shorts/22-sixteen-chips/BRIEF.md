@@ -2,7 +2,7 @@
 
 8 Dec 2026 · Asad Mehdi (One AI Trick), written with Claude
 
-**Status: script v2 done (voice pauses for the real Senate clip; ends on share and follow). Waiting for the creator: CNBC's article (Safari Reader PDF) and the Senate clip, to settle the gaps in the fact check before the voice is made. Score and sound effects are made (flow "Short #22 Sixteen chips"); the score is 95 s, so the build extends it under the clip or adds a second score take.**
+**Status: script v3 voiced (8 Dec, two takes on the flow); waiting to pick the take, then the creator downloads it with the score and sound effects. All gaps settled from the creator's asset pack (CNBC PDF, FT text, State fact sheet, paper, Senate clip).**
 
 Picked from the second pitch round of 8 Dec (the backup slot: the most controversial AI story of the last two weeks).
 
@@ -21,9 +21,9 @@ Picked from the second pitch round of 8 Dec (the backup slot: the most controver
 - **Visual idea (its own, for the demonetisation rules):** "Seen from above". Every shot looks straight down, the way a satellite does: the chips, the paper, the satellite photo of a base, the globe with the orbits. The Senate hearing is the only shot at eye level, so Huang's answer lands as the one human face in the film.
 - **Titles:** short title "Sixteen chips" (a number; #20 and #21 were "The ... that ..." shapes). YouTube title (search question, keyword first): "How did Nvidia chips end up helping Iran watch US bases?"
 
-## Script v2 (260 words of voice, about 98 s, plus the real Senate clip: about 2 minutes in all)
+## Script v3 (321 words of voice, about 2:00, plus the 45 s Senate clip: about 2:45 in all)
 
-v2 (8 Dec, the creator's notes): the voice stops while the real hearing clip plays, so viewers hear Huang himself; the short may run longer; the end has no question, only calls to action (share, follow) and the loop line. v1 is in git history.
+v3 (8 Dec): after reading CNBC's page and the FT text. Added the company's own "global database of key military targets" filing (quoted by CNBC), the "not to a military buyer" rule, the five damaged refueling planes (FT). The catch now says what the sources say: the FT names a different builder, Earth Eye, for the satellite; CNBC never says the AI looked at the attack photos, and it says the purchase date of the chips is unclear. "Fabricated" became "untrue" (CNBC's word). v2 added the real clip and the call-to-action ending. v1 and v2 are in git history.
 
 Tagged lines are in `script.txt` (voice only). `python3 tools/script_check.py shorts/22-sixteen-chips/script.txt` passes.
 
@@ -32,15 +32,17 @@ Sixteen Nvidia chips trained a Chinese company's AI. And the US says that compan
 
 The company is Chang Guang. It runs a HUGE fleet of camera satellites, and its AI reads their photos: buildings, cranes, what changed. So how do we know Nvidia's chips trained it? The company said so itself.
 
-Here's the weird part: its scientists put a paper online, and and they listed EVERYTHING. Sixteen Nvidia A800 chips. A hundred and fifty days of training.
+Here's the weird part: its scientists put a paper online, and and they listed EVERYTHING. Sixteen Nvidia A800 chips. A hundred and fifty days of training. 
 
-And back THEN, those chips were legal. Nvidia built them to fit the the US rules for China. But the US blocked them in 2023.
+And in a stock filing, the company says this kind of AI helps build "a global database of key military targets." Its own words.
 
-Then it gets worse. Leaked Iranian documents, reported by the Financial Times, say Iran's Revolutionary Guard bought a Chinese satellite and used it to watch US bases before and after strikes. And CNBC says it came from that same network. That same morning, a senator read the story out loud... to Nvidia's boss.
+Now, back THEN, those chips were legal to sell in China, as long as the buyer wasn't military. Nvidia built them to fit the the US rules. But the US blocked them in 2023.
 
->>> REAL CLIP, voice silent (about 20-25 s): Senate Banking Committee, 3 Dec 2026. Sen. Jim Banks reads CNBC's headline and asks how it makes Huang feel. Huang: "Terrible, sir." Banks asks how it happened. Huang: "I don't know. It is possible that old chips are used in certain circumstances..." Cut after Huang's answer.
+Then it gets worse. Leaked Iranian documents, reported by the Financial Times, say Iran's Revolutionary Guard bought a Chinese satellite and used it to watch US bases before and after strikes. One strike in Saudi Arabia damaged five US Air Force refueling planes. And CNBC says that satellite came from Chang Guang's network. That same morning, a senator read the story out loud... to Nvidia's boss.
 
-But here's the catch. No report shows this AI looked at those photos; even CNBC calls that unclear. Nvidia says its chips reached China legally. And China called the satellite story fabricated.
+>>> REAL CLIP, voice silent (45.5 s): Senate Banking Committee, 3 Dec 2026. Banks: "This morning, an article appeared on CNBC..." reads the headline, "How does that make you feel?" Huang: "Terrible, sir." Banks: "How does that happen?" Huang: "I don't know. It just depends on what chips are used... we'll look into it and I'll come back to you."
+
+But here's the catch. The Financial Times says a different company, Earth Eye, built that satellite. No report shows this AI ever looked at those photos. And nobody knows when the chips were bought. Nvidia says they reached China legally. And China called the satellite story untrue. 
 
 Honestly? This one stuck with me. Once a chip is sold, it's very, very hard to follow what it trains next, you know? So when a company says, um, "we followed the rules," that's not the end of the story. It's where it STARTS.
 
@@ -51,7 +53,7 @@ Follow for more AI, explained like this.
 Because it all started with...
 ```
 
-The last line rolls into the hook ("...Sixteen Nvidia chips"), so the short loops. In the edit the voice take is cut after "to Nvidia's boss." and the clip goes in whole; the clip's own words get word-by-word captions from its transcript.
+The last line rolls into the hook ("...Sixteen Nvidia chips"), so the short loops. In the edit the voice take is cut after "to Nvidia's boss." and the clip goes in whole; its words get word-by-word captions from the clip's own transcript (the creator's SRT, checked against the video).
 
 ## Script with pictures
 
@@ -92,23 +94,30 @@ Clean template: shots one after another, word-by-word captions only, every shot 
 
 ## Fact check
 
+All rows read on the page named, 8 Dec. PDFs from the creator's asset pack, kept outside git.
+
 | Script says | The source says | Source |
 | --- | --- | --- |
-| Sixteen Nvidia A800 chips; a hundred and fifty days of training | "The experiment was conducted over 150 days using 16 NVIDIA A800 GPUs (80GB)" (section 3.1) | Chang Guang and Jilin University, "CGEarthEye", arXiv 2507.00356, 1 Jul 2025 (read) |
-| Its own scientists put a paper online | Authors from Chang Guang Satellite Technology Co., Ltd and Jilin University | same paper (read) |
-| A huge fleet of camera satellites | Jilin-1 is "the world's largest sub-meter-level commercial" remote-sensing constellation, operated by Chang Guang | same paper (read) |
-| Its AI reads their photos: buildings, cranes, what changed | Tested on building extraction, crane detection and building change detection (section 4.6) | same paper (read) |
-| The US says that company photographed American bases for Iran | Chang Guang "has collected satellite imagery of U.S. and allied military facilities to support Iranian imagery requests during Operation Epic Fury" | State Department fact sheet, 8 May 2026 (read on IranWatch's copy; state.gov page to be saved for the shot) |
-| Nvidia built them to fit the US rules for China | Nvidia, Nov 2022: the A800 is "another alternative product to the Nvidia A100 GPU for customers in China" that meets the US test for reduced export control | Nvidia statement to Reuters, Nov 2022 (reported) |
-| The US blocked them in 2023 | **GAP.** Reported by CNBC ("placed under export controls in 2023") and others; read on CNBC's page or Nvidia's 8-K of Oct 2023 before voicing | CNBC, 3 Dec 2026 |
-| Leaked Iranian documents, reported by the FT: IRGC bought a Chinese satellite and used it to watch US bases before and after strikes | FT: TEE-01B was acquired by the IRGC Aerospace Force after launch from China (late 2024); images taken in March before and after drone and missile strikes. Reuters could not verify | Reuters report of the FT story, 15 Apr 2026 (read via Business Recorder and Geo); FT itself is paywalled |
-| CNBC says it came from that same network | **GAP.** Reported that CNBC ties the chips to TEE-01B, a Jilin-1 satellite. Note: the FT named Earth Eye Co as its builder; the wording must follow CNBC's page | CNBC, 3 Dec 2026 |
-| That same morning, a senator read the story out loud to Nvidia's boss; the clip: "Terrible, sir." / "I don't know." | **GAP.** Banks: "this morning an article appeared on CNBC..." (reported transcript). Sen. Banks asked how it made him feel: "Terrible, sir." Asked how it happened: "I don't know. It is possible that old chips are used in certain circumstances." | Senate Banking hearing, 3 Dec 2026 (reported by several outlets; check on the hearing video) |
-| Even CNBC calls that unclear | **GAP.** CNBC said it remained unclear whether the Nvidia-trained model analysed the specific images linked to the attacks | CNBC, 3 Dec 2026 (reported by Gulf News) |
-| Nvidia says its chips reached China legally | **GAP.** Nvidia told CNBC the A800 is four generations old, not sold since 2023, and reached Chinese customers in line with US export rules | CNBC, 3 Dec 2026 (reported by several outlets) |
-| China called the satellite story fabricated | China's foreign ministry to Reuters: "some forces have been keen on fabricating rumours and maliciously associating them with China"; spokesperson Lin Jian called the reports "purely fabricated" | Reuters, 15 Apr 2026 (read via Prothom Alo and Financial Express) |
+| The US says that company photographed American bases for Iran | Chang Guang "has collected satellite imagery of U.S. and allied military facilities to support Iranian imagery requests during Operation Epic Fury" | State Department fact sheet, 8 May 2026 |
+| A huge fleet of camera satellites | Jilin-1 is "the world's largest sub-meter-level commercial" remote-sensing constellation, operated by Chang Guang; CNBC: "China's largest commercial satellite network" | arXiv 2507.00356; CNBC 3 Dec 2026 |
+| Its AI reads their photos: buildings, cranes, what changed | Building extraction, crane detection, building change detection (section 4.6, figs 6-8) | arXiv 2507.00356 |
+| Its scientists put a paper online; sixteen Nvidia A800 chips; a hundred and fifty days | "The experiment was conducted over 150 days using 16 NVIDIA A800 GPUs (80GB)"; Table 2 "GPU: 16× NVIDIA A800 GPU / 80GB VRAM"; authors at Chang Guang; submitted 1 Jul 2025 | arXiv 2507.00356, p.16 |
+| A stock filing: "a global database of key military targets" | "In a stock exchange filing, Chang Guang says the technology 'serves as a critical component in building a global database of key military targets for the Jilin-1 system'" | CNBC 3 Dec 2026 (CNBC's translation of the filing) |
+| Legal to sell in China as long as the buyer wasn't military | "legal to sell in China during parts of 2022 and 2023 for commercial use, but were prohibited to export if the end user was a military entity" | CNBC 3 Dec 2026 |
+| Nvidia built them to fit the US rules | Nvidia, Nov 2022: the A800 is "another alternative product to the Nvidia A100 GPU for customers in China" that meets the US test for reduced export control | Nvidia statement to Reuters, Nov 2022 |
+| The US blocked them in 2023 | "placed under export controls in 2023"; Nvidia has not sold it "since 2023, the year it was put under export controls" | CNBC 3 Dec 2026; BIS rule of 17 Oct 2023 |
+| Leaked Iranian documents, reported by the FT: the IRGC bought a Chinese satellite and watched US bases before and after strikes | TEE-01B acquired by the IRGC Aerospace Force in late 2024; images "taken in March before and after drone and missile strikes" | FT, 15 Apr 2026 (Irish Times syndication) |
+| One strike in Saudi Arabia damaged five US Air Force refueling planes | Prince Sultan Air Base imaged 13-15 Mar; "Five US Air Force refuelling planes were damaged" | FT, 15 Apr 2026; CNBC repeats it |
+| CNBC says that satellite came from Chang Guang's network | "bought a satellite known as TEE-01B from the Jilin-1 network"; "The satellite was built by China's Chang Guang" | CNBC 3 Dec 2026 |
+| That same morning, a senator read the story out loud to Nvidia's boss | CNBC published 6:00 AM EST; the hearing was "after this story was first published"; Banks: "This morning, an article appeared on CNBC" | CNBC; the Senate clip |
+| The clip: "Terrible, sir." / "I don't know..." | Word for word in the clip and in CNBC's article | Senate Banking hearing video, 3 Dec 2026 |
+| The FT says a different company, Earth Eye, built that satellite | "TEE-01B was built and launched by Earth Eye Co" (the State Department sanctioned The Earth Eye too) | FT, 15 Apr 2026; State fact sheet |
+| No report shows this AI ever looked at those photos | Neither CNBC, the FT nor the paper says CGEarthEye processed the March images; the paper never mentions Iran or TEE-01B | all three, read in full |
+| Nobody knows when the chips were bought | "It isn't clear when the chips involved in training the satellite's AI were purchased" | CNBC 3 Dec 2026 |
+| Nvidia says they reached China legally | "The chips were delivered to customers in China in compliance with U.S. export controls" | CNBC 3 Dec 2026 (Nvidia's statement) |
+| China called the satellite story untrue | "The Chinese Foreign Ministry denied the FT report, calling it untrue" | CNBC 3 Dec 2026; Reuters 15 Apr 2026 |
 
-Left out on purpose: the satellite's price (only seen on an aggregator), the base names and damaged aircraft (not read on a primary page), Tesari (the firm that found the documents: one more name), the Houthi claim in the fact sheet, Huang's wider testimony about smuggling, the paper's line about "national security surveillance" (cut for length), and when the chips were bought (unknown; Nvidia's side is given instead).
+Left out on purpose: the satellite's price ($36.6M, FT; one more number), the full list of sites the FT says the satellite watched (on screen as a map only if it stays readable), Tesari and CapitalOnline's 20,000 GPUs (a second thread), Emposat, Huang's wider testimony, the Houthi and Russia sanctions history.
 
 ## Pitches not picked (8 Dec)
 

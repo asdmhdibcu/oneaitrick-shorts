@@ -2,6 +2,8 @@
 
 This repo makes the vertical Shorts for **One AI Trick** (@oneaitrick): AI explained through short stories and examples, posted on YouTube Shorts, TikTok and Instagram Reels.
 
+**History is part of One AI Trick, not a separate channel (the creator's decision, 8 Dec 2026).** History stories and "what if" history videos (started with "Wake Up In… the Great Pyramid", 7 Dec) post on the same accounts in their own playlist. They keep the channel's rules (true sources, the creator's voice, the clean template) plus their own: the recurring 3D hero (`characters/hero.json` in the history workspace) as still renders with camera moves, and a different kind of story each time. Their pitches are history topics, not the three AI-news pitches.
+
 Read `README.md` before building anything. It has the full pipeline, commands, style rules and known gotchas.
 
 ## Where things live
@@ -60,7 +62,7 @@ Script standards, on top of the Rules below:
 
 ## Rules
 
-- **From 8 Dec 2026, the clean template (the creator's rule after the "Wake Up In Egypt" pilot; it applies to this channel and the history channel, and overrides anything below, in MOTION.md, the hub or the project instructions):**
+- **From 8 Dec 2026, the clean template (the creator's rule after the "Wake Up In Egypt" pilot; it applies to the AI shorts and the history playlist, and overrides anything below, in MOTION.md, the hub or the project instructions):**
   - The picture is clean shots, one after another, and the only thing laid over them is the word-by-word captions. No @handle or channel name, no labels, word pops, source chips, proof cards, counters, bars, trackers, progress lines or end cards. Sources go in the description and the pinned comment.
   - Shots can be footage, real pages, Canva designs and animated Canva slides (the Canva connector), or graphics drawn in code (HTML canvas or HyperFrames). A graphic or a logo that is the shot itself is fine; anything stacked on top of a shot is not.
   - Fast to make: every shot renders in minutes. No hours-long 3D renders; a 3D character appears as still renders animated with camera moves in code.

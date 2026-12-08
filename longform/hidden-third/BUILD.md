@@ -53,7 +53,14 @@ python3 make_srt.py the-hidden-third.en.srt
 - Contact sheets of every chapter. Fixed: empty openings (ch1, 3, 4, 5, 8), centred text drifting off-centre (the engine
   now centres with xPercent), sub-maps that drew the whole world (fit box winding), maps cut off at hard edges (now fade),
   cards over the captions (ch3, 5, 7), the "1 in 10" beat, overlapping props (ch4, 6, 8, 9).
-- Mix: −14.0 LUFS integrated; the bed sits about 13 dB under the voice in pauses.
+- On-screen numbers follow the 8 Dec fact-check notes' scope: "at least / around / may be held" (UN), "estimated" (CFA),
+  "reported Jan–Sep 2025" (FTC), "recovered and submitted for tracing" (guns), "main legal gun store", "may rival",
+  the California bars marked illustrative, no opioid percentage. The voice already said these in scope; no new takes.
+- Final file: 1920×1080, 30 fps, 12:30.2, −14.0 LUFS integrated, −1.4 dBTP. Chapters were rendered to whole frames and the
+  voice is placed on the rendered lengths (`work/chapters_rendered.json`), so it stays in sync after the concat.
+- Frames pulled from the final file: a 50-frame grid every 15 s and ±0.1 s around every chapter cut (each cut dips
+  through the dark background for about 0.6 s). Two overlaps found there and fixed (ch5 stamp, ch7 labels), both re-rendered.
+- Mix: the bed sits about 13 dB under the voice in pauses.
 
 ## Sound
 

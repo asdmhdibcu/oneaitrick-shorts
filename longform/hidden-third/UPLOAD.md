@@ -4,7 +4,7 @@
 
 **Status: v1 built (code-drawn visuals; the asset pack wasn't attached, so v2 adds it). Waiting for Asad: the episode link, then post (Claude does not post).**
 
-Files (sent as files, not in git): `the-hidden-third.mp4`, `the-hidden-third-thumbnail.png`, `the-hidden-third.en.srt` (+ es, pt, hi, id when ready).
+Files (sent as files, not in git): `the-hidden-third.mp4` (1080p master), `the-hidden-third-phone.mp4` (720p review copy), `the-hidden-third-thumbnail.png`, `the-hidden-third.{en,es,pt,hi,id}.srt`.
 
 ## Title
 

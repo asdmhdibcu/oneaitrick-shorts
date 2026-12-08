@@ -20,7 +20,7 @@ Picked from the second pitch round of 8 Dec (the backup slot: the most controver
 - **Visual idea (its own, for the demonetisation rules):** "Seen from above". Every shot looks straight down, the way a satellite does: the chips, the paper, the satellite photo of a base, the globe with the orbits. The Senate hearing is the only shot at eye level, so Huang's answer lands as the one human face in the film.
 - **Titles:** short title "Sixteen chips" (a number; #20 and #21 were "The ... that ..." shapes). YouTube title (search question, keyword first): "How did Nvidia chips end up helping Iran watch US bases?"
 
-## Script v1 (236 words, about 88 s)
+## Script v1 (237 words, about 89 s)
 
 Tagged lines are in `script.txt`. `python3 tools/script_check.py shorts/22-sixteen-chips/script.txt` passes.
 

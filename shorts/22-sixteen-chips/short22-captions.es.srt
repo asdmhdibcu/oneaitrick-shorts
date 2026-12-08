@@ -1,0 +1,227 @@
+1
+00:00:00,110 --> 00:00:04,070
+16 chips de Nvidia entrenaron la IA de una empresa china.
+
+2
+00:00:04,070 --> 00:00:08,830
+Y EE. UU. dice que esa empresa fotografió bases estadounidenses... para Irán.
+
+3
+00:00:08,830 --> 00:00:10,790
+La empresa se llama Chang Guang.
+
+4
+00:00:10,790 --> 00:00:13,310
+Tiene una enorme flota de satélites con cámara,
+
+5
+00:00:13,310 --> 00:00:16,270
+y su IA lee sus fotos: edificios,
+
+6
+00:00:16,270 --> 00:00:18,310
+grúas, lo que cambió.
+
+7
+00:00:18,310 --> 00:00:21,470
+¿Y cómo sabemos que los chips de Nvidia la entrenaron?
+
+8
+00:00:21,497 --> 00:00:23,470
+Lo dijo la propia empresa.
+
+9
+00:00:23,470 --> 00:00:26,750
+Lo raro es esto: sus científicos publicaron un artículo en internet,
+
+10
+00:00:26,750 --> 00:00:28,670
+y lo detallaron todo.
+
+11
+00:00:28,670 --> 00:00:31,230
+16 chips Nvidia A800.
+
+12
+00:00:31,230 --> 00:00:33,790
+150 días de entrenamiento.
+
+13
+00:00:34,177 --> 00:00:37,550
+Y en un documento bursátil, la empresa dice que este tipo de IA ayuda
+
+14
+00:00:37,550 --> 00:00:41,150
+a construir «una base de datos mundial de objetivos militares clave».
+
+15
+00:00:41,150 --> 00:00:42,350
+Palabras suyas.
+
+16
+00:00:42,350 --> 00:00:45,550
+En aquel momento, esos chips se podían vender legalmente en China,
+
+17
+00:00:45,550 --> 00:00:47,550
+siempre que el comprador no fuera militar.
+
+18
+00:00:47,550 --> 00:00:50,243
+Nvidia los fabricó para cumplir las reglas de EE. UU.
+
+19
+00:00:50,243 --> 00:00:52,910
+Pero EE. UU. los bloqueó en 2023.
+
+20
+00:00:52,910 --> 00:00:54,710
+Y luego empeora.
+
+21
+00:00:54,710 --> 00:00:58,030
+Documentos iraníes filtrados, publicados por el Financial Times,
+
+22
+00:00:58,030 --> 00:01:01,710
+dicen que la Guardia Revolucionaria de Irán compró un satélite chino y
+
+23
+00:01:01,710 --> 00:01:05,390
+lo usó para vigilar bases de EE. UU. antes y después de los ataques.
+
+24
+00:01:05,390 --> 00:01:09,897
+Un ataque en Arabia Saudita dañó cinco aviones cisterna de la Fuerza Aérea de EE. UU.
+
+25
+00:01:09,897 --> 00:01:13,870
+Y CNBC dice que ese satélite salió de la red de Chang Guang.
+
+26
+00:01:13,870 --> 00:01:16,883
+Esa misma mañana, un senador leyó la noticia en voz alta...
+
+27
+00:01:16,883 --> 00:01:18,670
+ante el jefe de Nvidia.
+
+28
+00:01:18,850 --> 00:01:22,210
+Banks: Esta mañana apareció un artículo en CNBC.
+
+29
+00:01:22,210 --> 00:01:28,610
+«Los chips de Nvidia ayudaron a entrenar la IA de un satélite chino.
+
+30
+00:01:29,100 --> 00:01:34,620
+Luego Irán lo usó para atacar a Estados Unidos y a nuestras tropas».
+
+31
+00:01:34,620 --> 00:01:36,010
+¿Cómo se siente al respecto?
+
+32
+00:01:36,850 --> 00:01:37,700
+Huang: Fatal, señor.
+
+33
+00:01:37,700 --> 00:01:38,900
+Banks: ¿Cómo pasa algo así?
+
+34
+00:01:39,740 --> 00:01:40,730
+Huang: No lo sé.
+
+35
+00:01:42,330 --> 00:01:45,410
+Depende de qué chips se usen.
+
+36
+00:01:45,440 --> 00:01:48,110
+NVIDIA lleva muchísimo tiempo enviando chips.
+
+37
+00:01:48,390 --> 00:01:52,640
+Es posible que se usen chips antiguos en ciertas circunstancias
+
+38
+00:01:52,640 --> 00:01:56,310
+que están disponibles en todo el mundo.
+
+39
+00:01:56,560 --> 00:02:00,210
+Así que no sé exactamente cómo pasó,
+
+40
+00:02:00,210 --> 00:02:02,680
+pero lo vamos a investigar y le responderé.
+
+41
+00:02:02,943 --> 00:02:04,173
+Pero aquí está el detalle.
+
+42
+00:02:04,173 --> 00:02:06,520
+El Financial Times dice que otra empresa,
+
+43
+00:02:06,520 --> 00:02:08,280
+Earth Eye, construyó ese satélite.
+
+44
+00:02:08,280 --> 00:02:11,507
+Ningún informe muestra que esta IA haya analizado esas fotos.
+
+45
+00:02:11,507 --> 00:02:13,560
+Y nadie sabe cuándo se compraron los chips.
+
+46
+00:02:13,560 --> 00:02:15,907
+Nvidia dice que llegaron a China de forma legal.
+
+47
+00:02:15,907 --> 00:02:19,027
+Y China calificó de falsa la historia del satélite.
+
+48
+00:02:19,480 --> 00:02:20,467
+¿Sinceramente?
+
+49
+00:02:20,467 --> 00:02:21,800
+Esta me impactó.
+
+50
+00:02:21,800 --> 00:02:25,640
+Una vez que se vende un chip, es muy, muy difícil seguir lo que entrena
+
+51
+00:02:25,640 --> 00:02:26,680
+después, ¿sabes?
+
+52
+00:02:26,680 --> 00:02:30,120
+Así que cuando una empresa dice «cumplimos las reglas»,
+
+53
+00:02:30,120 --> 00:02:31,693
+ese no es el final de la historia.
+
+54
+00:02:31,693 --> 00:02:33,160
+Es donde empieza.
+
+55
+00:02:33,160 --> 00:02:36,280
+Envía esto a alguien que cree que un chip es solo un chip.
+
+56
+00:02:36,280 --> 00:02:39,046
+Sígueme para más IA, explicada así.
+
+57
+00:02:39,046 --> 00:02:40,690
+Porque todo empezó con...

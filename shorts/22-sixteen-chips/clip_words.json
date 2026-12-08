@@ -1,0 +1,590 @@
+[
+ {
+  "text": "This",
+  "start": 1.6,
+  "end": 2.09,
+  "who": "BANKS"
+ },
+ {
+  "text": "morning,",
+  "start": 2.09,
+  "end": 2.49,
+  "who": "BANKS"
+ },
+ {
+  "text": "an",
+  "start": 2.49,
+  "end": 2.59,
+  "who": "BANKS"
+ },
+ {
+  "text": "article",
+  "start": 2.59,
+  "end": 3.32,
+  "who": "BANKS"
+ },
+ {
+  "text": "appeared",
+  "start": 3.32,
+  "end": 3.6,
+  "who": "BANKS"
+ },
+ {
+  "text": "on",
+  "start": 3.6,
+  "end": 3.66,
+  "who": "BANKS"
+ },
+ {
+  "text": "CNBC.",
+  "start": 3.66,
+  "end": 4.96,
+  "who": "BANKS"
+ },
+ {
+  "text": "\"Nvidia's",
+  "start": 4.96,
+  "end": 6.01,
+  "who": "BANKS"
+ },
+ {
+  "text": "chips",
+  "start": 6.01,
+  "end": 6.71,
+  "who": "BANKS"
+ },
+ {
+  "text": "helped",
+  "start": 7.25,
+  "end": 7.51,
+  "who": "BANKS"
+ },
+ {
+  "text": "train",
+  "start": 7.51,
+  "end": 7.96,
+  "who": "BANKS"
+ },
+ {
+  "text": "a",
+  "start": 7.96,
+  "end": 8.21,
+  "who": "BANKS"
+ },
+ {
+  "text": "Chinese",
+  "start": 8.21,
+  "end": 9.36,
+  "who": "BANKS"
+ },
+ {
+  "text": "satellite's",
+  "start": 9.36,
+  "end": 10.31,
+  "who": "BANKS"
+ },
+ {
+  "text": "AI.",
+  "start": 10.31,
+  "end": 10.96,
+  "who": "BANKS"
+ },
+ {
+  "text": "Then",
+  "start": 11.85,
+  "end": 12.15,
+  "who": "BANKS"
+ },
+ {
+  "text": "Iran",
+  "start": 12.15,
+  "end": 13.1,
+  "who": "BANKS"
+ },
+ {
+  "text": "used",
+  "start": 14.01,
+  "end": 14.43,
+  "who": "BANKS"
+ },
+ {
+  "text": "it",
+  "start": 14.43,
+  "end": 14.63,
+  "who": "BANKS"
+ },
+ {
+  "text": "to",
+  "start": 14.63,
+  "end": 14.77,
+  "who": "BANKS"
+ },
+ {
+  "text": "attack",
+  "start": 14.77,
+  "end": 15.74,
+  "who": "BANKS"
+ },
+ {
+  "text": "the",
+  "start": 15.74,
+  "end": 15.85,
+  "who": "BANKS"
+ },
+ {
+  "text": "United",
+  "start": 15.85,
+  "end": 16.21,
+  "who": "BANKS"
+ },
+ {
+  "text": "States",
+  "start": 16.21,
+  "end": 16.8,
+  "who": "BANKS"
+ },
+ {
+  "text": "and",
+  "start": 16.8,
+  "end": 16.97,
+  "who": "BANKS"
+ },
+ {
+  "text": "our",
+  "start": 16.97,
+  "end": 17.08,
+  "who": "BANKS"
+ },
+ {
+  "text": "troops.\"",
+  "start": 17.08,
+  "end": 17.37,
+  "who": "BANKS"
+ },
+ {
+  "text": "How",
+  "start": 17.37,
+  "end": 17.45,
+  "who": "BANKS"
+ },
+ {
+  "text": "does",
+  "start": 17.45,
+  "end": 17.58,
+  "who": "BANKS"
+ },
+ {
+  "text": "that",
+  "start": 17.58,
+  "end": 17.69,
+  "who": "BANKS"
+ },
+ {
+  "text": "make",
+  "start": 17.69,
+  "end": 17.86,
+  "who": "BANKS"
+ },
+ {
+  "text": "you",
+  "start": 17.86,
+  "end": 17.97,
+  "who": "BANKS"
+ },
+ {
+  "text": "feel?",
+  "start": 17.97,
+  "end": 18.36,
+  "who": "BANKS"
+ },
+ {
+  "text": "Terrible,",
+  "start": 19.6,
+  "end": 19.87,
+  "who": "HUANG"
+ },
+ {
+  "text": "sir.",
+  "start": 19.87,
+  "end": 20.14,
+  "who": "HUANG"
+ },
+ {
+  "text": "How",
+  "start": 20.45,
+  "end": 20.56,
+  "who": "BANKS"
+ },
+ {
+  "text": "does",
+  "start": 20.56,
+  "end": 20.7,
+  "who": "BANKS"
+ },
+ {
+  "text": "that",
+  "start": 20.7,
+  "end": 20.87,
+  "who": "BANKS"
+ },
+ {
+  "text": "happen?",
+  "start": 20.87,
+  "end": 21.25,
+  "who": "BANKS"
+ },
+ {
+  "text": "I",
+  "start": 22.49,
+  "end": 22.59,
+  "who": "HUANG"
+ },
+ {
+  "text": "don't",
+  "start": 22.59,
+  "end": 22.79,
+  "who": "HUANG"
+ },
+ {
+  "text": "know.",
+  "start": 22.79,
+  "end": 23.08,
+  "who": "HUANG"
+ },
+ {
+  "text": "It",
+  "start": 25.08,
+  "end": 25.25,
+  "who": "HUANG"
+ },
+ {
+  "text": "just",
+  "start": 25.25,
+  "end": 25.6,
+  "who": "HUANG"
+ },
+ {
+  "text": "it",
+  "start": 25.6,
+  "end": 25.71,
+  "who": "HUANG"
+ },
+ {
+  "text": "depends",
+  "start": 25.71,
+  "end": 26.12,
+  "who": "HUANG"
+ },
+ {
+  "text": "on",
+  "start": 26.12,
+  "end": 26.31,
+  "who": "HUANG"
+ },
+ {
+  "text": "what",
+  "start": 26.31,
+  "end": 26.85,
+  "who": "HUANG"
+ },
+ {
+  "text": "chips",
+  "start": 26.85,
+  "end": 27.14,
+  "who": "HUANG"
+ },
+ {
+  "text": "are",
+  "start": 27.14,
+  "end": 27.24,
+  "who": "HUANG"
+ },
+ {
+  "text": "used.",
+  "start": 27.24,
+  "end": 27.76,
+  "who": "HUANG"
+ },
+ {
+  "text": "NVIDIA",
+  "start": 28.19,
+  "end": 28.5,
+  "who": "HUANG"
+ },
+ {
+  "text": "has",
+  "start": 28.5,
+  "end": 28.66,
+  "who": "HUANG"
+ },
+ {
+  "text": "been",
+  "start": 28.66,
+  "end": 28.77,
+  "who": "HUANG"
+ },
+ {
+  "text": "shipping",
+  "start": 28.77,
+  "end": 29.11,
+  "who": "HUANG"
+ },
+ {
+  "text": "chips",
+  "start": 29.11,
+  "end": 29.37,
+  "who": "HUANG"
+ },
+ {
+  "text": "for",
+  "start": 29.37,
+  "end": 29.5,
+  "who": "HUANG"
+ },
+ {
+  "text": "a",
+  "start": 29.5,
+  "end": 29.53,
+  "who": "HUANG"
+ },
+ {
+  "text": "very",
+  "start": 29.53,
+  "end": 29.79,
+  "who": "HUANG"
+ },
+ {
+  "text": "long",
+  "start": 29.79,
+  "end": 30.05,
+  "who": "HUANG"
+ },
+ {
+  "text": "time.",
+  "start": 30.05,
+  "end": 30.46,
+  "who": "HUANG"
+ },
+ {
+  "text": "It",
+  "start": 31.14,
+  "end": 31.27,
+  "who": "HUANG"
+ },
+ {
+  "text": "is",
+  "start": 31.27,
+  "end": 31.39,
+  "who": "HUANG"
+ },
+ {
+  "text": "possible",
+  "start": 31.39,
+  "end": 32.04,
+  "who": "HUANG"
+ },
+ {
+  "text": "that",
+  "start": 32.04,
+  "end": 32.48,
+  "who": "HUANG"
+ },
+ {
+  "text": "old",
+  "start": 32.48,
+  "end": 32.72,
+  "who": "HUANG"
+ },
+ {
+  "text": "chips",
+  "start": 32.72,
+  "end": 33.02,
+  "who": "HUANG"
+ },
+ {
+  "text": "are",
+  "start": 33.02,
+  "end": 33.31,
+  "who": "HUANG"
+ },
+ {
+  "text": "used",
+  "start": 33.79,
+  "end": 34.14,
+  "who": "HUANG"
+ },
+ {
+  "text": "in",
+  "start": 34.14,
+  "end": 34.23,
+  "who": "HUANG"
+ },
+ {
+  "text": "certain",
+  "start": 34.23,
+  "end": 34.58,
+  "who": "HUANG"
+ },
+ {
+  "text": "circumstances",
+  "start": 34.58,
+  "end": 35.39,
+  "who": "HUANG"
+ },
+ {
+  "text": "that",
+  "start": 35.39,
+  "end": 35.91,
+  "who": "HUANG"
+ },
+ {
+  "text": "are",
+  "start": 35.91,
+  "end": 36.13,
+  "who": "HUANG"
+ },
+ {
+  "text": "available",
+  "start": 36.82,
+  "end": 37.91,
+  "who": "HUANG"
+ },
+ {
+  "text": "around",
+  "start": 37.91,
+  "end": 38.19,
+  "who": "HUANG"
+ },
+ {
+  "text": "the",
+  "start": 38.19,
+  "end": 38.26,
+  "who": "HUANG"
+ },
+ {
+  "text": "world.",
+  "start": 38.26,
+  "end": 38.66,
+  "who": "HUANG"
+ },
+ {
+  "text": "And",
+  "start": 39.31,
+  "end": 39.68,
+  "who": "HUANG"
+ },
+ {
+  "text": "so",
+  "start": 40.15,
+  "end": 40.58,
+  "who": "HUANG"
+ },
+ {
+  "text": "I",
+  "start": 40.76,
+  "end": 40.79,
+  "who": "HUANG"
+ },
+ {
+  "text": "don't",
+  "start": 41.06,
+  "end": 41.28,
+  "who": "HUANG"
+ },
+ {
+  "text": "know",
+  "start": 41.28,
+  "end": 41.48,
+  "who": "HUANG"
+ },
+ {
+  "text": "exactly",
+  "start": 41.48,
+  "end": 41.97,
+  "who": "HUANG"
+ },
+ {
+  "text": "how",
+  "start": 41.97,
+  "end": 42.28,
+  "who": "HUANG"
+ },
+ {
+  "text": "that",
+  "start": 42.28,
+  "end": 42.61,
+  "who": "HUANG"
+ },
+ {
+  "text": "happened,",
+  "start": 42.61,
+  "end": 42.96,
+  "who": "HUANG"
+ },
+ {
+  "text": "but",
+  "start": 42.96,
+  "end": 43.07,
+  "who": "HUANG"
+ },
+ {
+  "text": "we'll",
+  "start": 43.07,
+  "end": 43.22,
+  "who": "HUANG"
+ },
+ {
+  "text": "look",
+  "start": 43.22,
+  "end": 43.37,
+  "who": "HUANG"
+ },
+ {
+  "text": "into",
+  "start": 43.37,
+  "end": 43.62,
+  "who": "HUANG"
+ },
+ {
+  "text": "it",
+  "start": 43.62,
+  "end": 43.68,
+  "who": "HUANG"
+ },
+ {
+  "text": "and",
+  "start": 43.68,
+  "end": 43.77,
+  "who": "HUANG"
+ },
+ {
+  "text": "I'll",
+  "start": 43.77,
+  "end": 43.84,
+  "who": "HUANG"
+ },
+ {
+  "text": "come",
+  "start": 43.84,
+  "end": 43.98,
+  "who": "HUANG"
+ },
+ {
+  "text": "back",
+  "start": 43.98,
+  "end": 44.16,
+  "who": "HUANG"
+ },
+ {
+  "text": "to",
+  "start": 44.16,
+  "end": 44.73,
+  "who": "HUANG"
+ },
+ {
+  "text": "you.",
+  "start": 44.87,
+  "end": 45.03,
+  "who": "HUANG"
+ }
+]

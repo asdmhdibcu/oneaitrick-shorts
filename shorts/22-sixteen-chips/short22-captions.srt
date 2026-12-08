@@ -1,0 +1,227 @@
+1
+00:00:00,110 --> 00:00:04,070
+16 Nvidia chips trained a Chinese company's AI.
+
+2
+00:00:04,070 --> 00:00:08,830
+And the US says that company photographed American bases... for Iran.
+
+3
+00:00:08,830 --> 00:00:10,790
+The company is Chang Guang.
+
+4
+00:00:10,790 --> 00:00:13,310
+It runs a huge fleet of camera satellites,
+
+5
+00:00:13,310 --> 00:00:16,270
+and its AI reads their photos: buildings,
+
+6
+00:00:16,270 --> 00:00:18,310
+cranes, what changed.
+
+7
+00:00:18,310 --> 00:00:21,470
+So how do we know Nvidia's chips trained it?
+
+8
+00:00:21,497 --> 00:00:23,470
+The company said so itself.
+
+9
+00:00:23,470 --> 00:00:26,750
+Here's the weird part: its scientists put a paper online,
+
+10
+00:00:26,750 --> 00:00:28,670
+and they listed everything.
+
+11
+00:00:28,670 --> 00:00:31,230
+16 Nvidia A800 chips.
+
+12
+00:00:31,230 --> 00:00:33,790
+150 days of training.
+
+13
+00:00:34,177 --> 00:00:37,550
+And in a stock filing, the company says this kind of AI helps
+
+14
+00:00:37,550 --> 00:00:41,150
+build "a global database of key military targets."
+
+15
+00:00:41,150 --> 00:00:42,350
+Its own words.
+
+16
+00:00:42,350 --> 00:00:45,550
+Now, back then, those chips were legal to sell in China,
+
+17
+00:00:45,550 --> 00:00:47,550
+as long as the buyer wasn't military.
+
+18
+00:00:47,550 --> 00:00:50,243
+Nvidia built them to fit the US rules.
+
+19
+00:00:50,243 --> 00:00:52,910
+But the US blocked them in 2023.
+
+20
+00:00:52,910 --> 00:00:54,710
+Then it gets worse.
+
+21
+00:00:54,710 --> 00:00:58,030
+Leaked Iranian documents, reported by the Financial Times,
+
+22
+00:00:58,030 --> 00:01:01,710
+say Iran's Revolutionary Guard bought a Chinese satellite and
+
+23
+00:01:01,710 --> 00:01:05,390
+used it to watch US bases before and after strikes.
+
+24
+00:01:05,390 --> 00:01:09,897
+One strike in Saudi Arabia damaged five US Air Force refueling planes.
+
+25
+00:01:09,897 --> 00:01:13,870
+And CNBC says that satellite came from Chang Guang's network.
+
+26
+00:01:13,870 --> 00:01:16,883
+That same morning, a senator read the story out loud...
+
+27
+00:01:16,883 --> 00:01:18,670
+to Nvidia's boss.
+
+28
+00:01:18,850 --> 00:01:22,210
+Banks: This morning, an article appeared on CNBC.
+
+29
+00:01:22,210 --> 00:01:28,610
+"Nvidia's chips helped train a Chinese satellite's AI.
+
+30
+00:01:29,100 --> 00:01:34,620
+Then Iran used it to attack the United States and our troops."
+
+31
+00:01:34,620 --> 00:01:36,010
+How does that make you feel?
+
+32
+00:01:36,850 --> 00:01:37,700
+Huang: Terrible, sir.
+
+33
+00:01:37,700 --> 00:01:38,900
+Banks: How does that happen?
+
+34
+00:01:39,740 --> 00:01:40,730
+Huang: I don't know.
+
+35
+00:01:42,330 --> 00:01:45,410
+It just it depends on what chips are used.
+
+36
+00:01:45,440 --> 00:01:48,110
+NVIDIA has been shipping chips for a very long time.
+
+37
+00:01:48,390 --> 00:01:52,640
+It is possible that old chips are used in certain circumstances
+
+38
+00:01:52,640 --> 00:01:56,310
+that are available around the world.
+
+39
+00:01:56,560 --> 00:02:00,210
+And so I don't know exactly how that happened,
+
+40
+00:02:00,210 --> 00:02:02,680
+but we'll look into it and I'll come back to you.
+
+41
+00:02:02,943 --> 00:02:04,173
+But here's the catch.
+
+42
+00:02:04,173 --> 00:02:06,520
+The Financial Times says a different company,
+
+43
+00:02:06,520 --> 00:02:08,280
+Earth Eye, built that satellite.
+
+44
+00:02:08,280 --> 00:02:11,507
+No report shows this AI ever looked at those photos.
+
+45
+00:02:11,507 --> 00:02:13,560
+And nobody knows when the chips were bought.
+
+46
+00:02:13,560 --> 00:02:15,907
+Nvidia says they reached China legally.
+
+47
+00:02:15,907 --> 00:02:19,027
+And China called the satellite story untrue.
+
+48
+00:02:19,480 --> 00:02:20,467
+Honestly?
+
+49
+00:02:20,467 --> 00:02:21,800
+This one stuck with me.
+
+50
+00:02:21,800 --> 00:02:25,640
+Once a chip is sold, it's very, very hard to follow what it trains
+
+51
+00:02:25,640 --> 00:02:26,680
+next, you know?
+
+52
+00:02:26,680 --> 00:02:30,120
+So when a company says "we followed the rules,"
+
+53
+00:02:30,120 --> 00:02:31,693
+that's not the end of the story.
+
+54
+00:02:31,693 --> 00:02:33,160
+It's where it starts.
+
+55
+00:02:33,160 --> 00:02:36,280
+Send this to someone who thinks a chip is just a chip.
+
+56
+00:02:36,280 --> 00:02:39,046
+Follow for more AI, explained like this.
+
+57
+00:02:39,046 --> 00:02:40,690
+Because it all started with...

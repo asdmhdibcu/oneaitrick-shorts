@@ -1,0 +1,227 @@
+1
+00:00:00,110 --> 00:00:04,070
+16 chip Nvidia melatih AI sebuah perusahaan Tiongkok.
+
+2
+00:00:04,070 --> 00:00:08,830
+Dan AS bilang perusahaan itu memotret pangkalan Amerika... untuk Iran.
+
+3
+00:00:08,830 --> 00:00:10,790
+Perusahaannya bernama Chang Guang.
+
+4
+00:00:10,790 --> 00:00:13,310
+Mereka punya armada besar satelit berkamera,
+
+5
+00:00:13,310 --> 00:00:16,270
+dan AI-nya membaca foto-fotonya: gedung,
+
+6
+00:00:16,270 --> 00:00:18,310
+derek, apa yang berubah.
+
+7
+00:00:18,310 --> 00:00:21,470
+Jadi, dari mana kita tahu chip Nvidia yang melatihnya?
+
+8
+00:00:21,497 --> 00:00:23,470
+Perusahaannya sendiri yang bilang.
+
+9
+00:00:23,470 --> 00:00:26,750
+Anehnya begini: para ilmuwannya mengunggah makalah ke internet,
+
+10
+00:00:26,750 --> 00:00:28,670
+dan mereka mencantumkan semuanya.
+
+11
+00:00:28,670 --> 00:00:31,230
+16 chip Nvidia A800.
+
+12
+00:00:31,230 --> 00:00:33,790
+150 hari pelatihan.
+
+13
+00:00:34,177 --> 00:00:37,550
+Dan dalam dokumen bursa, perusahaan itu bilang AI seperti ini membantu
+
+14
+00:00:37,550 --> 00:00:41,150
+membangun “basis data global target militer utama”.
+
+15
+00:00:41,150 --> 00:00:42,350
+Kata-kata mereka sendiri.
+
+16
+00:00:42,350 --> 00:00:45,550
+Waktu itu, chip itu legal dijual di Tiongkok,
+
+17
+00:00:45,550 --> 00:00:47,550
+asalkan pembelinya bukan militer.
+
+18
+00:00:47,550 --> 00:00:50,243
+Nvidia membuatnya agar sesuai aturan AS.
+
+19
+00:00:50,243 --> 00:00:52,910
+Tapi AS memblokirnya pada 2023.
+
+20
+00:00:52,910 --> 00:00:54,710
+Lalu makin buruk.
+
+21
+00:00:54,710 --> 00:00:58,030
+Dokumen Iran yang bocor, diberitakan oleh Financial Times,
+
+22
+00:00:58,030 --> 00:01:01,710
+menyebut Garda Revolusi Iran membeli satelit buatan Tiongkok dan
+
+23
+00:01:01,710 --> 00:01:05,390
+memakainya untuk memantau pangkalan AS sebelum dan sesudah serangan.
+
+24
+00:01:05,390 --> 00:01:09,897
+Satu serangan di Arab Saudi merusak lima pesawat tanker Angkatan Udara AS.
+
+25
+00:01:09,897 --> 00:01:13,870
+Dan CNBC bilang satelit itu berasal dari jaringan Chang Guang.
+
+26
+00:01:13,870 --> 00:01:16,883
+Pagi itu juga, seorang senator membacakan berita itu...
+
+27
+00:01:16,883 --> 00:01:18,670
+di depan bos Nvidia.
+
+28
+00:01:18,850 --> 00:01:22,210
+Banks: Pagi ini, ada artikel di CNBC.
+
+29
+00:01:22,210 --> 00:01:28,610
+“Chip Nvidia membantu melatih AI sebuah satelit Tiongkok.
+
+30
+00:01:29,100 --> 00:01:34,620
+Lalu Iran memakainya untuk menyerang Amerika Serikat dan pasukan kami.”
+
+31
+00:01:34,620 --> 00:01:36,010
+Bagaimana perasaan Anda?
+
+32
+00:01:36,850 --> 00:01:37,700
+Huang: Sangat buruk, Pak.
+
+33
+00:01:37,700 --> 00:01:38,900
+Banks: Bagaimana itu bisa terjadi?
+
+34
+00:01:39,740 --> 00:01:40,730
+Huang: Saya tidak tahu.
+
+35
+00:01:42,330 --> 00:01:45,410
+Itu tergantung chip apa yang dipakai.
+
+36
+00:01:45,440 --> 00:01:48,110
+NVIDIA sudah mengirim chip sejak lama sekali.
+
+37
+00:01:48,390 --> 00:01:52,640
+Mungkin saja chip lama dipakai dalam kondisi tertentu
+
+38
+00:01:52,640 --> 00:01:56,310
+yang tersedia di seluruh dunia.
+
+39
+00:01:56,560 --> 00:02:00,210
+Jadi saya tidak tahu persis bagaimana itu terjadi,
+
+40
+00:02:00,210 --> 00:02:02,680
+tapi kami akan menyelidikinya dan saya akan memberi kabar.
+
+41
+00:02:02,943 --> 00:02:04,173
+Tapi ada satu hal.
+
+42
+00:02:04,173 --> 00:02:06,520
+Financial Times bilang perusahaan lain,
+
+43
+00:02:06,520 --> 00:02:08,280
+Earth Eye, yang membuat satelit itu.
+
+44
+00:02:08,280 --> 00:02:11,507
+Tidak ada laporan yang menunjukkan AI ini pernah melihat foto-foto itu.
+
+45
+00:02:11,507 --> 00:02:13,560
+Dan tidak ada yang tahu kapan chip itu dibeli.
+
+46
+00:02:13,560 --> 00:02:15,907
+Nvidia bilang chip itu sampai di Tiongkok secara legal.
+
+47
+00:02:15,907 --> 00:02:19,027
+Dan Tiongkok menyebut berita satelit itu tidak benar.
+
+48
+00:02:19,480 --> 00:02:20,467
+Jujur?
+
+49
+00:02:20,467 --> 00:02:21,800
+Yang ini membekas buat saya.
+
+50
+00:02:21,800 --> 00:02:25,640
+Begitu chip terjual, sangat, sangat sulit melacak apa yang dilatihnya
+
+51
+00:02:25,640 --> 00:02:26,680
+selanjutnya, tahu kan?
+
+52
+00:02:26,680 --> 00:02:30,120
+Jadi saat perusahaan bilang “kami sudah ikut aturan”,
+
+53
+00:02:30,120 --> 00:02:31,693
+itu bukan akhir ceritanya.
+
+54
+00:02:31,693 --> 00:02:33,160
+Justru di situ ceritanya dimulai.
+
+55
+00:02:33,160 --> 00:02:36,280
+Kirim ini ke orang yang mengira chip itu cuma chip.
+
+56
+00:02:36,280 --> 00:02:39,046
+Ikuti untuk AI lainnya, dijelaskan seperti ini.
+
+57
+00:02:39,046 --> 00:02:40,690
+Karena semuanya berawal dari...

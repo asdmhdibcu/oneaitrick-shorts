@@ -51,6 +51,23 @@ Script standards, on top of the Rules below:
 - From #21 (the creator's rule, 6 Dec), the picture follows the voice: every Eleven v4 emotion tag is a mood in the edit list, and the grade, motion, captions, transitions and score turn suddenly on the first word of each new tag, with a hit on the change (MOTION.md, "The picture follows the voice").
 - From #18, the visual, motion and sound techniques from YouTube's retention notes (12 Nov) are in MOTION.md: threat vs normal colours, keyword pops, a 0.2 s zoom into the conflict, odometer numbers, the 60/40 split for abstract parts, a sub-bass hit on the open, tactile UI sounds, deeper music ducking, and an end card over the mirrored first frame so the short loops.
 
+## Long-form podcast breakdowns (from 8 Dec 2026)
+
+The creator's format for videos of 10 minutes or more, locked on 8 Dec 2026. Where it clashes with the Shorts steps and rules (news pitches, 60–90 s length, the natural-voice caps, the clean template's no-overlay rule, the hidden word and loop line, ElevenLabs music, sound effects, images and clips), this section wins for long-form. The hub tab "Long-form podcast breakdowns" holds the same rules with the chapter table. Shorts are unchanged.
+
+- **Topic:** one episode of an expert podcast (The Diary of a CEO, Raj Shamani's Figuring Out and shows like them), any subject from science to human behaviour. The creator sends the transcript, and that is the topic pick: no pitches.
+- **Script:** tells the episode in an interesting way that viewers relate to. Natural speech (repeats, a filler, emphasis, a laugh where it fits), modeled on how the host and guest talk in that transcript, with Eleven v4 tags wherever the mood changes. No hidden-word line and no loop-back ending; close on the credit and a subscribe call to action, never a question.
+  - Every idea lands in the viewer's life: a moment they have lived, what the guest says is really going on, what they can do about it.
+  - Every term that needs explaining gets a real-life example of the thing itself.
+  - Back what the guest says with evidence (a study, data, a real case) shown on screen as it is said. A claim with no evidence found is flagged to the creator, not presented as proven.
+  - Never invent an experience for the creator's voice.
+- **Structure:** cold open (0:00–0:30, the most surprising idea as a moment the viewer knows), setup (to 1:30: who the guest is, why their view counts), 5–7 chapters of 1:30–2:00 (the last line of each sets up the next), recap (each idea in one line, back to the opening moment), close. About 150 words a minute: 1,600–2,000 words, 11–13 minutes. Name the show, host and guest in the first minute and in the description, with a link to the episode.
+- **Media:** ElevenLabs makes only the voiceover (step 4's voice and take rules). Everything else Claude builds for free: motion graphics, animated slides, animated charts and effects (HyperFrames, code, Canva), real footage, pages and logos, music and sound effects from our synth tools and the CC0 library. The creator sends only what Claude can't get. Ask before the voiceover would go over the 25,000-credit budget.
+- **Rich in every chapter:** an explainer motion graphic, the evidence shown as its real page or an animated chart, and a real-life example scene for each term. A new visual for each point, each held long enough to take in; sound effects on reveals and a music change at each chapter. Slides are animated, never stills with a voice over them (the demonetisation rules still apply).
+- **On screen:** word captions, the show's logo whenever it is named, and a name card when the guest is quoted. No numbered boxes or chapter trackers; chapters go in the description as timestamps.
+- **Clips from the episode itself** can draw copyright claims and YouTube's reused-content flag: keep them short.
+- **Build and deliver:** 16:9, 1920×1080, 30 fps, −14 LUFS. Sources in `longform/<slug>/` (BRIEF.md, script, PICTURES.md, MATERIAL.md, BUILD.md, UPLOAD.md); the MP4, thumbnail, SRTs and upload pack go to the creator as files.
+
 ## Layout
 
 - `tools/`: voice alignment, captions, SRT, 3D art fetch/upscale, music, SFX, mix
@@ -58,7 +75,7 @@ Script standards, on top of the Rules below:
 - `library/3d/`: upscaled 1024 px 3D art. Reuse it before fetching or upscaling anything new
 - `brand/`: logo, profile image, cover template
 - `shorts/NN-slug/`: one folder per short (e.g. `shorts/02-…/`) holding script, `words.json`, `captions.js`, `index.html`, `sfx.json`, `music.json`, SRT and cover
-- `videos/NN-slug/`: one folder per full (long-form) video, same files plus `PICTURES.md` (the script with pictures). Episode numbers are shared with the shorts (#20 is the first full video)
+- `longform/<slug>/`: one folder per long-form video, same files plus `PICTURES.md` (the script with pictures)
 
 ## Rules
 
@@ -106,7 +123,7 @@ Script standards, on top of the Rules below:
   1. No on-screen numbered boxes, chapter trackers or pinned-fact columns that keep track of the narration.
   2. The script sounds like a real person talking from experience, not generated narration: feelings, reactions and thinking out loud ("I didn't believe it either.", "Honestly? This one got to me."), and real people's documented stories in their own words. Never invent an experience for the creator's voice: ask for theirs, or tell a documented person's story and say who they are.
   3. Explain the real thing itself, plainly, as it happens. No stand-in objects or metaphors (the coin, the training wheels, the hospital).
-- Full videos (YouTube long-form, from 16 Nov) follow the same steps and rules, at the length the creator picks. A Short is cut from one only when the creator asks.
+- Full videos (YouTube long-form) follow "Long-form podcast breakdowns" above from 8 Dec 2026. A Short is cut from one only when the creator asks.
 - From #20 (27 Nov 2026), the channel focuses on brands, so brands see the work and pay for videos like it:
   - each short is the true, sourced story of one brand's AI (what the brand did, who it happened to, the catch), pitched as three ideas for the creator's one tap; from #21 the topic rules in step 1 decide the story, and a brand leads it whenever the news is about one;
   - visuals look like UGC told as a whole story: phone-in-hand shots, a thumb scrolling real pages, phone-style captions, handheld sway, more sound effects and our own background score (never the brand's music);

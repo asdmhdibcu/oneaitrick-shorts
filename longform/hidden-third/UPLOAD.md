@@ -4,7 +4,7 @@
 
 **Status: v2 final built (the full asset pack, the FO591 episode cover, the Shorts visual system, the v2 sound pass). Waiting for Asad: his final check, then he posts it himself (Claude does not post).**
 
-Files (sent as files, not in git): `the-hidden-third.mp4` (1080p master), `the-hidden-third-phone.mp4` (720p review copy), `the-hidden-third-thumbnail.png`, `the-hidden-third.{en,es,pt,hi,id}.srt`.
+Files (sent as files, not in git): `the-hidden-third-1080p.mp4` (1080p master, 12:30, −14.0 LUFS, −2.2 dBTP), `the-hidden-third-phone.mp4` (720p review copy), `the-hidden-third-thumbnail.png`, `the-hidden-third.{en,es,pt,hi,id}.srt`.
 
 ## Title
 

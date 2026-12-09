@@ -75,7 +75,8 @@ python3 make_srt.py the-hidden-third.en.srt
 - Captions against the voice, three lines (3:00 "The United Nations says…", 6:11 "Mariana's team visited…", 11:01 "He
   said he had never thought about that."): each cue starts on the voice onset (silence before, speech after), and the
   frame shows the words being said.
-- Delivery copies: master re-encoded at CRF 18 (x264 veryfast, AAC copied), phone copy 1280×720 CRF 27.
+- Delivery copies: the 2.2 GB render is re-encoded to `the-hidden-third-1080p.mp4` (x264 veryfast, CRF 19 capped at
+  4.8 Mbit/s so it fits the 500 MiB chat limit, AAC copied; same −14.0 LUFS / −2.2 dBTP) and a 1280×720 CRF 27 phone copy.
 
 ## Sound (v2)
 

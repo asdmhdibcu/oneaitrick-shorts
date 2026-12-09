@@ -1,7 +1,7 @@
 /* Chapter 4 · Love, money and a fake general (romance scams, sextortion). */
 function buildChapter(E) {
   const tl = E.tl, W = E.W, P = E.P;
-  E.mood(0, [255, 176, 58], 0.1, 0.5);
+  E.mood(0, [255, 181, 71], 0.1, 0.5);
 
   // ===== A · "How could you fall for that?" (0 – 11) =====
   const tB = P("A fake nose") - 0.15;
@@ -10,7 +10,7 @@ function buildChapter(E) {
   const vt = E.tag(a, "ROMANCE SCAM VICTIMS", 960, 640, "var(--amber)", "opacity:0;font-size:34px"); E.popIn(W("victims,") - 0.1, vt);
   tl.to([bh, vt], { opacity: 0, scale: 0.8, duration: 0.3 }, P("How could you") - 0.3);
   const qs = [[520, 300, -4], [1380, 260, 3], [760, 560, 2], [1220, 600, -3], [430, 720, 4]].map(([x, y, r], i) => {
-    const b = E.div(a, "abs", `left:${x - 230}px;top:${y - 50}px;padding:22px 30px;border-radius:30px;border-bottom-left-radius:8px;background:#2c2a27;font-size:${i ? 32 : 40}px;font-weight:800;opacity:0;transform:rotate(${r}deg)`, "How could you fall for that?");
+    const b = E.div(a, "abs", `left:${x - 230}px;top:${y - 50}px;padding:22px 30px;border-radius:30px;border-bottom-left-radius:8px;background:#1E212B;font-size:${i ? 32 : 40}px;font-weight:800;opacity:0;transform:rotate(${r}deg)`, "How could you fall for that?");
     return b;
   });
   qs.forEach((b, i) => { tl.fromTo(b, { opacity: 0, scale: 0.6 }, { opacity: i ? 0.55 : 1, scale: 1, duration: 0.35, ease: "back.out(2)" }, P("How could you") - 0.1 + i * 0.18); E.sfx(P("How could you") - 0.1 + i * 0.18, "blip", { g: 0.2 }); });
@@ -30,9 +30,9 @@ function buildChapter(E) {
   // her dating profile
   const ph = E.phone(b, 1340, 470, 0.84, {});
   const prof = E.div(ph.scr, "abs", "left:24px;right:24px;top:90px;height:560px;border-radius:30px;background:linear-gradient(170deg,#3a3129,#1c1814);opacity:0");
-  E.ic(prof, "woman", 196, 190, 220);
+  E.photoIc(E.ic(prof, "woman", 196, 190, 220), "P010", { round: true, pos: "50% 22%" });
   E.div(prof, "abs", "left:30px;top:340px;font-size:44px;font-weight:900", "Mary Zelle");
-  E.div(prof, "abs", "left:30px;top:400px;font-size:22px;font-weight:600;color:rgba(243,238,230,0.75);line-height:1.4", "Divorced · grown-up kids");
+  E.div(prof, "abs", "left:30px;top:400px;font-size:22px;font-weight:600;color:rgba(245,245,242,0.75);line-height:1.4", "Divorced · grown-up kids");
   tl.fromTo(prof, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.45 }, W("Mary") - 0.2);
   E.sfx(W("Mary") - 0.2, "card", { g: 0.3 });
   const app = E.tag(b, "DATING APPS", 1340, 120, "var(--teal)", "opacity:0;font-size:28px");
@@ -43,13 +43,13 @@ function buildChapter(E) {
   const tD = P("With a white-hat") - 0.15;
   const c = E.beat(tC, tD, "whipL", "zoom");
   const prof2 = (x, y, name, sub, col, t, rot) => {
-    const k = E.div(c, "abs", `left:${x}px;top:${y}px;width:420px;padding:26px 28px;border-radius:26px;background:#211d19;border:2px solid ${col};opacity:0;transform:rotate(${rot}deg)`);
+    const k = E.div(c, "abs", `left:${x}px;top:${y}px;width:420px;padding:26px 28px;border-radius:26px;background:#14161D;border:2px solid ${col};opacity:0;transform:rotate(${rot}deg)`);
     E.ic(k, "bust", 60, 56, 90); E.div(k, "", "margin-left:110px;font-size:36px;font-weight:900;line-height:1.05", name); E.div(k, "", "margin-left:110px;margin-top:6px;font-family:Mono,monospace;font-size:20px;letter-spacing:0.1em;color:var(--muted)", sub);
     tl.fromTo(k, { opacity: 0, y: 60, scale: 0.85 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(1.8)" }, t); E.sfx(t, "pop", { g: 0.28 }); return k;
   };
-  const gen = prof2(140, 200, "General ★★★★", "DEPLOYED · SYRIA", "rgba(255,176,58,0.7)", W("four-star") - 0.1, -2);
-  const cl = [0, 1, 2].map((i) => prof2(700 + i * 40, 160 + i * 150, "George Clooney", "VERIFIED?", "rgba(243,238,230,0.25)", W("George") - 0.1 + i * 0.15, i * 2 - 2));
-  const bp = [0, 1].map((i) => prof2(1260 + i * 40, 300 + i * 150, "Brad Pitt", "VERIFIED?", "rgba(243,238,230,0.25)", W("Brad") - 0.05 + i * 0.15, 2 - i * 3));
+  const gen = prof2(140, 200, "General ★★★★", "DEPLOYED · SYRIA", "rgba(200,255,77,0.7)", W("four-star") - 0.1, -2);
+  const cl = [0, 1, 2].map((i) => prof2(700 + i * 40, 160 + i * 150, "George Clooney", "VERIFIED?", "rgba(245,245,242,0.25)", W("George") - 0.1 + i * 0.15, i * 2 - 2));
+  const bp = [0, 1].map((i) => prof2(1260 + i * 40, 300 + i * 150, "Brad Pitt", "VERIFIED?", "rgba(245,245,242,0.25)", W("Brad") - 0.05 + i * 0.15, 2 - i * 3));
   const x3 = E.big(c, "×3", 1100, 760, 150, "var(--amber)", "opacity:0");
   E.popIn(W("Three", 2) - 0.05, x3); E.sfx(W("Three", 2), "boing", { g: 0.35 });
   E.shake(cl[1], W("Three", 2), 0.4, 10);
@@ -60,15 +60,15 @@ function buildChapter(E) {
   const tE = W("Then") - 0.15;
   const d = E.beat(tD, tE, "zoom", "whipL");
   const mw = E.div(d, "abs", "left:0;top:0;width:1920px;height:1080px");
-  const M = E.map(mw, "world", 110, 60, 1, { fill: "rgba(243,238,230,0.07)" });
+  const M = E.map(mw, "world", 110, 60, 1, { fill: "rgba(245,245,242,0.07)" });
   const det = E.ic(d, "detective", 300, 760, 200, "opacity:0");
   E.popIn(W("hacker,") - 0.2, det);
   const hk = E.tag(d, "WHITE-HAT HACKER", 300, 600, "var(--teal)", "opacity:0;font-size:26px"); E.popIn(W("good-guy") - 0.1, hk);
-  M.pin("syria", "SYRIA?", W("traced") - 0.1, "#ffb03a", "r");
+  M.pin("syria", "SYRIA?", W("traced") - 0.1, "#C8FF4D", "r");
   E.stamp(d, "NOT A GENERAL", 1400, 170, W("Not") - 0.05, "var(--red)", 52);
-  M.arc("syria", "accra", W("trail") - 0.1, "#ff4f45", 1.1, 0.25);
-  M.pin("accra", "GHANA", W("Ghana,") - 0.1, "#ff4f45", "l");
-  M.hi("Ghana", "rgba(255,79,69,0.4)", W("Ghana,"));
+  M.arc("syria", "accra", W("trail") - 0.1, "#FF6B6B", 1.1, 0.25);
+  M.pin("accra", "GHANA", W("Ghana,") - 0.1, "#FF6B6B", "l");
+  M.hi("Ghana", "rgba(255,107,107,0.4)", W("Ghana,"));
   E.evidence(d, 1210, 610, { org: "Super Scam Me · Nat Geo, Oct 2026", line: "She traced her scammer to Ghana and confronted him.", hers: true, rot: 2, w: 600, size: 30 }, W("confront") - 0.4);
 
   // ===== E · Leslie (49.4 – 72.4) =====
@@ -106,7 +106,7 @@ function buildChapter(E) {
   E.popIn(W("billion") - 0.3, [rb, rl], 0.1);
   E.count(rb, W("billion") - 0.2, W("dollars") + 0.5, 0, 1.0, (v) => v >= 0.995 ? "$1B+" : "$" + Math.round(v * 1000) + "M");
   E.sfx(W("billion") - 0.2, "ticks", { g: 0.3, d: 1.0 });
-  E.evidence(f, 1080, 300, { org: "FTC Consumer Sentinel", line: "Americans reported $1.16 billion lost to romance scams in January to September 2025.", date: "Reported losses, not all losses", rot: 1.5, w: 640, size: 34 }, W("FTC") - 0.4);
+  const evF = E.evidence(f, 1080, 300, { org: "FTC Consumer Sentinel", line: "Americans reported $1.16 billion lost to romance scams in January to September 2025.", date: "Reported losses, not all losses", rot: 1.5, w: 640, size: 34 }, W("FTC") - 0.4);
 
   // ===== G · sextortion (79.2 – 93.7) =====
   const tH = W("If") - 0.15;
@@ -125,7 +125,7 @@ function buildChapter(E) {
 
   // ===== H · what to do (93.8 – end) =====
   const h = E.beat(tH, null, "fade");
-  E.mood(tH, [79, 209, 193], 1.0, 0.45);
+  E.mood(tH, [124, 196, 255], 1.0, 0.45);
   const hdr = E.lbl(h, "IF IT EVER HAPPENS TO YOU, OR YOUR KID", 960, 180, "opacity:0;font-size:30px;color:var(--teal)");
   E.fadeIn(W("If") , hdr);
   [["Don't pay", "don't"], ["Stop replying", "stop"], ["Tell someone you trust", "tell"], ["Report it", "report"]].forEach(([t, w], i) => {
@@ -135,4 +135,37 @@ function buildChapter(E) {
   });
   tl.to(h, { opacity: 0, duration: 0.3 }, W("You're", 2) - 0.3);
   E.statement(W("You're", 2) - 0.05, E.DUR - 0.2, "You're not in trouble.<br><span class='t'>You're the victim.</span>", { size: 110, scrim: 0.3, times: [W("You're", 2), W("not", 3), W("in", 4), W("trouble."), W("You're", 3), P("the victim"), W("victim.")], sfx: "swell" });
+
+  // ===== v2: real material carries the beats =====
+  const hide = (...els) => els.flat(4).forEach((e) => e && (e.style.display = "none"));
+  hide(bh, woman, gl, cl, bp, det, teen, les.querySelector(".ic"));
+  E.bg(a, [["P055", 0.05, P("How could you") - 0.3, { dim: 0.45, tag: "ILLUSTRATIVE · A DATING APP", tagc: "il" }], ["P056", P("How could you") - 0.3, tB, { dim: 0.72 }]], 0.05, tB);
+  // her disguise and the dating apps (a real photo of her, the disguise as a list)
+  E.inset(b, "P011", 200, 150, 480, 640, W("fake") - 0.2, tC, { tag: "MARIANA VAN ZELLER", pos: "50% 20%" });
+  parts.forEach((tg, i) => { tg.style.left = "930px"; tg.style.top = (300 + i * 110) + "px"; });
+  E.inset(b, "P054", 760, 12, 1000, 143, W("dating") - 0.15, tC, { fit: "cover", kb: [1.0, 1.0] }); hide(app); ph.style.top = (parseFloat(ph.style.top) + 70) + "px";
+  // three Clooneys, two Pitts: the real stars whose names the scammers used
+  const st = [["P073", 560], ["P074", 940], ["P068", 1320]];
+  st.forEach(([id, x], i) => E.inset(c, id, x, 120, 360, 440, W("George") - 0.12 + i * 0.16, W("Which") - 0.1, { tag: i ? "" : "GEORGE CLOONEY", pos: "50% 25%" }));
+  [["P071", 640], ["P072", 980]].forEach(([id, x], i) => E.inset(c, id, x, 590, 320, 320, W("Brad") - 0.08 + i * 0.16, W("Which") - 0.1, { tag: i ? "" : "BRAD PITT", pos: "50% 25%" }));
+  x3.style.left = "1560px"; x3.style.top = "760px";
+  const fk = E.tag(c, "REAL STARS · FAKE PROFILES", 1500, 640, "var(--red)", "opacity:0;font-size:26px"); E.popIn(W("George") + 0.6, fk);
+  E.bg(c, [["P069", W("Which") - 0.1, (W("Which") + tD) / 2, { dim: 0.45, tag: "THE REAL GEORGE CLOONEY", pos: "50% 30%" }], ["P070", (W("Which") + tD) / 2, tD, { dim: 0.45, pos: "50% 30%" }]], W("Which") - 0.1, tD);
+  tl.to(mw, { opacity: 0.12, duration: 0.4 }, W("Ghana,") + 0.6);
+  E.bg(d, [["P057", W("Ghana,") + 0.5, W("confront") - 0.2, { dim: 0.5, tag: "MAKOLA MARKET, ACCRA, GHANA" }], ["P053", W("confront") - 0.2, tE, { dim: 0.5, tag: "JAMESTOWN, ACCRA, GHANA" }]], W("Ghana,") + 0.5, tE);
+  E.inset(e, "P075", 760, 140, 330, 495, W("Jon") - 0.15, W("skip") - 0.2, { tag: "JON BON JOVI · IMPERSONATED", pos: "50% 20%" });
+  E.inset(e, "P076", 760, 140, 330, 495, W("skip") - 0.25, W("more.") - 0.4, { pos: "50% 20%", pop: false });
+  E.card(f, "P079", W("2025,") - 0.1, tG, { w: 1450 });
+  E.bg(g, [["P080", tG, tH, { dim: 0.5, tag: "FBI HEADQUARTERS, WASHINGTON, D.C." }]], W("FBI") - 0.25, tH);
+  hide([...h.children]);
+  E.card(h, "P082", tH + 0.05, W("You're", 2) - 0.25, { w: 1500 });
+  // v2.1: no clip-art as the main picture; the losses as words
+  hide(q, bills, house, der);
+  const mo1 = E.tag(e, "MORE", 430, 700, "var(--red)", "opacity:0;font-size:34px"), mo2 = E.tag(e, "AND MORE", 430, 790, "var(--red)", "opacity:0;font-size:34px");
+  E.popIn(W("more.") - 0.05, mo1); E.popIn(W("more.", 2) - 0.05, mo2);
+  E.hideAt(W("losing") - 0.4, [mo1, mo2]);
+  E.stamp(e, "LOSING HER HOUSE", 430, 520, W("losing") - 0.2, "var(--red)", 50);
+  E.backdrop([["P010", tB, tC + 0.3, { dim: 0.84, pos: "50% 22%" }], ["P055", tC, W("George") + 0.5], ["P075", tE, tF + 0.3, { dim: 0.86, pos: "50% 20%" }], ["P055", tF, tG + 0.3], ["P080", tH, E.DUR]]);
+  E.hideAt(W("losing") - 0.35, [les, yr, fan]);
+  E.hideAt(W("2025,") - 0.15, [rb, rl]); hide(evF);
 }

@@ -2,7 +2,7 @@
 
 8 Dec 2026 · Asad Mehdi · long-form podcast breakdown #1 (16:9, 12:30)
 
-**Status: v1 built (code-drawn visuals; the asset pack wasn't attached, so v2 adds it). Waiting for Asad: the episode link, then post (Claude does not post).**
+**Status: v2 final built (the full asset pack, the FO591 episode cover, the Shorts visual system, the v2 sound pass). Waiting for Asad: his final check, then he posts it himself (Claude does not post).**
 
 Files (sent as files, not in git): `the-hidden-third.mp4` (1080p master), `the-hidden-third-phone.mp4` (720p review copy), `the-hidden-third-thumbnail.png`, `the-hidden-third.{en,es,pt,hi,id}.srt`.
 
@@ -19,7 +19,9 @@ Other options (a different title shape from the last upload):
 
 Who is really typing that "Hi, is this Emma?" text? Investigative journalist Mariana van Zeller has spent 20+ years inside black markets, and the answer is darker than you think. Here is her conversation with Raj Shamani on Figuring Out, explained in 12 minutes: scam compounds, romance scams, fake medicine, fentanyl, guns, and the hitman who had never been asked about his life.
 
-Full episode: How Black Markets Secretly Run A Third Of The World | Mariana Van Zeller | FO591, Raj Shamani's Figuring Out: [PASTE THE YOUTUBE LINK]
+Full episode: How Black Markets Secretly Run A Third Of The World | Mariana Van Zeller | FO591, Raj Shamani's Figuring Out
+YouTube: https://www.youtube.com/watch?v=8C32XBcvfh8
+Figuring Out: https://figuringout.com/episodes/fo591-mariana-van-zeller
 Figuring Out on YouTube: https://youtube.com/playlist?list=PLE0Jo6NF_JYO5-phess8GKafKMtPv3tfZ
 
 0:00 The text you delete
@@ -58,7 +60,7 @@ Sources:
 
 Stories marked "her reporting" in the video (the rescued man, the amoxicillin lab, the $40,000 chemist, the Sinaloa lab, the $700 rifle, the hitman) are Mariana van Zeller's own accounts from the episode.
 
-Narration: my own voice, cloned with ElevenLabs. 3D art: Microsoft Fluent Emoji (MIT licence). Maps: Natural Earth (public domain). Music and sound: original, made for this video.
+Narration: my own voice, cloned with ElevenLabs. Five short clips are AI illustrations, labelled on screen. Photos and B-roll: Wikimedia Commons contributors, Pexels, US Customs and Border Protection (public domain); episode cover: Figuring Out (FO591); Trafficked posters: National Geographic. 3D art: Microsoft Fluent Emoji (MIT licence). Maps: Natural Earth (public domain). Music and sound: original, made for this video, plus CC0 sound effects.
 
 #BlackMarkets #Scams #MarianaVanZeller
 
@@ -66,7 +68,7 @@ Narration: my own voice, cloned with ElevenLabs. 3D art: Microsoft Fluent Emoji 
 
 | Platform | AI label | Category / type | Other |
 |---|---|---|---|
-| YouTube | "Altered or synthetic content": **Yes** (cloned narration voice; plus the generated illustration clips once v2 adds them) | Education | Not made for kids · English · chapters from the description |
+| YouTube | "Altered or synthetic content": **Yes** (cloned narration voice, and five generated illustration clips, each labelled AI ILLUSTRATION on screen) | **Science & Technology** | Not made for kids · English · chapters from the description |
 | TikTok | "AI-generated content" toggle: **On** | Education / Science & Tech | Upload the 16:9 file as is if your account allows 10+ minute uploads; add the EN captions |
 | Instagram / Facebook | "AI info" label: **On** | Video (16:9, over 3 min, so it posts as a regular video, not a Reel) | First line of the description as the caption, link in bio |
 

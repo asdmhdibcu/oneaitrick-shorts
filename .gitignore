@@ -40,3 +40,8 @@ longform/*/ch[0-9][0-9].html
 longform/*/dbg*.html
 longform/*/assets/words/
 longform/*/assets/caps/
+longform/*/assets/m/
+longform/*/assets/pack/
+longform/*/assets/media.js
+longform/*/vtest.html
+longform/*/.hyperframes/

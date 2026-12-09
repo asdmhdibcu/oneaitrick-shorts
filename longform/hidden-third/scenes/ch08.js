@@ -14,9 +14,9 @@ function buildChapter(E) {
   const tC = W("He", 2) - 0.15;
   const b = E.beat(tB, tC, "zoom", "whipL");
   const mw = E.div(b, "abs", "left:0;top:0;width:1920px;height:1080px");
-  const M = E.map(mw, "world", 110, 60, 1, { fill: "rgba(243,238,230,0.06)" });
-  M.hi("South Africa", "rgba(255,176,58,0.35)", W("Africa,") - 0.1);
-  M.pin("joburg", "SOUTH AFRICA", W("South"), "#ffb03a", "r");
+  const M = E.map(mw, "world", 110, 60, 1, { fill: "rgba(245,245,242,0.06)" });
+  M.hi("South Africa", "rgba(200,255,77,0.35)", W("Africa,") - 0.1);
+  M.pin("joburg", "SOUTH AFRICA", W("South"), "#C8FF4D", "r");
   tl.fromTo(mw, { scale: 1 }, { scale: 2.2, x: -135, y: -178, duration: 1.4, ease: "power2.inOut" }, W("interviewed") - 0.4);
   tl.to(mw, { opacity: 0.07, duration: 0.4 }, W("killed") - 0.4);
   const man = E.ic(b, "bust", 560, 430, 300, "opacity:0"); E.fadeIn(W("hitman.") - 0.2, man, 0.5);
@@ -47,7 +47,7 @@ function buildChapter(E) {
   const kid = E.ic(d, "bust", 960, 520, 120, "opacity:0"); E.popIn(W("parents") + 0.1, kid);
   tl.to([p1, p2], { filter: "grayscale(1) brightness(0.35)", opacity: 0.4, duration: 0.5 }, W("killed", 3) - 0.1);
   E.sfx(W("killed", 3), "thud", { g: 0.4 });
-  E.stamp(d, "BY HITMEN", 960, 700, W("hitmen.") - 0.05, "var(--red)", 80);
+  const byh = E.stamp(d, "BY HITMEN", 960, 790, W("hitmen.") - 0.05, "var(--red)", 58);
   tl.to([p1, p2], { opacity: 0, duration: 0.6 }, W("alone,") - 0.3);
   const city = E.ic(d, "nightcity", 960, 470, 520, "opacity:0"); tl.to(city, { opacity: 0.35, duration: 0.8 }, W("grew") - 0.2);
   tl.to(kid, { y: 140, scale: 1.4, duration: 0.8, ease: "power2.inOut" }, W("grew") - 0.2);
@@ -64,7 +64,7 @@ function buildChapter(E) {
   // ===== F · he came back (38.6 – 49.5) =====
   const tG = W("That's", 2) - 0.15;
   const f = E.beat(tF, tG, "fade", "whipL");
-  E.mood(tF, [255, 176, 58], 1.0, 0.35);
+  E.mood(tF, [255, 181, 71], 1.0, 0.35);
   const man3 = E.ic(f, "pensive", 960, 380, 240, "opacity:0"); E.popIn(W("came") - 0.2, man3);
   const em = E.tag(f, "HE CAME BACK, EMOTIONAL", 960, 580, "var(--amber)", "opacity:0;font-size:32px"); E.popIn(W("emotional.") - 0.2, em);
   tl.to([man3, em], { opacity: 0, duration: 0.25 }, W("You're", 2) - 0.3);
@@ -85,18 +85,32 @@ function buildChapter(E) {
   });
   const most = E.tag(g, "MOSTLY", 1500, 650, "var(--amber)", "opacity:0;font-size:30px"); E.popIn(W("mostly,") - 0.1, most);
   tl.to([rr[0], rr[1]], { opacity: 0.35, duration: 0.3 }, W("mostly,") - 0.1);
-  E.glow(rr[2], W("understood."), "rgba(255,176,58,0.5)");
+  E.glow(rr[2], W("understood."), "rgba(200,255,77,0.5)");
 
   // ===== H · broken systems make them (59.4 – end) =====
   const h = E.beat(tH, null, "fade");
   const wv = E.ic(h, "globe", 960, 420, 220, "opacity:0"); E.popIn(W("view") - 0.2, wv);
   const wl = E.hl(h, "HER WHOLE VIEW OF THE WORLD", 960, 640, 76, "opacity:0"); E.popIn(W("whole") - 0.2, wl);
   tl.to([wv, wl], { opacity: 0, duration: 0.3 }, P("People aren't born") - 0.4);
-  E.mood(tH, [79, 209, 193], 1.2, 0.35);
+  E.mood(tH, [124, 196, 255], 1.2, 0.35);
   E.statement(P("People aren't born") - 0.15, W("Fix") - 0.25, "People aren't born monsters.<br><span class='t'>Broken systems make them.</span>", { size: 104, times: [W("People", 2), W("aren't"), W("born"), W("monsters."), W("Broken"), W("systems"), W("make"), W("them.")], sfx: "thud" });
   const lnk = E.chain(h, [{ icon: "link", label: "FIX THE SYSTEMS" }, { icon: "chartdown", label: "LESS EVIL" }], 660, 470, 600);
   E.popIn(W("Fix") - 0.1, lnk[0]); E.popIn(W("less") - 0.1, lnk[1]);
-  const ar = E.svg(h, 380, 60, `<path d="M10 30 H340 M310 8 L344 30 L310 52" stroke="#4fd1c1" stroke-width="8" fill="none" stroke-linecap="round"/>`, "left:770px;top:440px");
+  const ar = E.svg(h, 380, 60, `<path d="M10 30 H340 M310 8 L344 30 L310 52" stroke="#7CC4FF" stroke-width="8" fill="none" stroke-linecap="round"/>`, "left:770px;top:440px");
   E.draw(W("and", 3) - 0.1, ar.querySelectorAll("path"), 0.5);
   const fin = E.lbl(h, "LESS EVIL IN THE WORLD", 960, 700, "opacity:0;font-size:34px;color:var(--teal)"); E.fadeIn(W("evil") - 0.1, fin);
+
+  // ===== v2: real material carries the beats =====
+  const hide = (...els) => els.flat(4).forEach((e) => e && (e.style.display = "none"));
+  hide(cdl, man, man2, p1, p2, kid, city, man3);
+  E.bg(a, [["P143", 0.05, tB, { dim: 0.5, tag: "ILLUSTRATIVE · NOT SOUTH AFRICA", tagc: "il" }]], 0.05, tB);
+  E.bg(b, [["P142", W("killed") - 0.4, W("life") - 0.2, { dim: 0.55, tag: "JOHANNESBURG, SOUTH AFRICA" }], ["P141", W("life") - 0.2, tC, { dim: 0.6, tag: "JOHANNESBURG, SOUTH AFRICA" }]], W("killed") - 0.4, tC);
+  E.bg(c, [["P140", tC, tD, { dim: 0.6, tag: "JOHANNESBURG, SOUTH AFRICA" }]], tC, tD);
+  E.card(d, "P146", W("childhood.") - 0.1, W("grew") - 0.3, { w: 1400 });
+  E.bg(d, [["P143", W("grew") - 0.3, tE, { dim: 0.55, ms: 4, tag: "ILLUSTRATIVE · NOT SOUTH AFRICA", tagc: "il" }]], W("grew") - 0.3, tE);
+  // v2.1: real places behind the quotes, no clip-art
+  hide(ch, th, wv);
+  E.backdrop([["P142", tD, W("grew") + 0.3, { dim: 0.82, tag: "JOHANNESBURG, SOUTH AFRICA" }], ["P141", tE, tF + 0.3, { dim: 0.8, tag: "JOHANNESBURG, SOUTH AFRICA" }], ["P140", tF, tG + 0.3, { dim: 0.8, tag: "JOHANNESBURG, SOUTH AFRICA" }],
+    ["P011", tG, tH + 0.3, { dim: 0.78, pos: "30% 30%" }], ["P010", tH, E.DUR, { dim: 0.8, pos: "50% 22%" }]]);
+  hide(byh); // the card already says it
 }

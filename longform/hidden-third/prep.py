@@ -29,12 +29,42 @@ for k in range(10):
     chs.append({"ch": k, "start": round(start, 3), "dur": d, "lead": LEAD})
     start += d
 json.dump(chs, open("work/chapters.json", "w"), indent=1)
+# media manifest (asset pack, flattened to assets/m/<ID>): window.MEDIA = {id: {src, v, d}}
+man = json.load(open("work/pack_manifest.json"))
+MED = {}
+for pid, v in man.items():
+    if v["f"].lower().endswith(".mp4"):
+        d = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f"assets/m/{pid}.mp4"]).decode())
+        MED[pid] = {"src": f"assets/m/{pid}.mp4", "v": 1, "d": round(d, 2)}
+    else:
+        ext = ".png" if v["f"].lower().endswith(".png") else ".jpg"
+        MED[pid] = {"src": f"assets/m/{pid}{ext}"}
+        if v["kind"] == "card":
+            MED[pid + "_c"] = {"src": f"assets/m/{pid}_c.jpg"}
+open("assets/media.js", "w").write("window.MEDIA=" + json.dumps(MED) + ";")
+MOOD_TAGS = {"serious", "softly", "curious", "warmly", "amused", "concerned", "whispers"}
+
+
+def moods(k, words):
+    import re
+    txt = open(f"script/ch{k:02d}.txt").read()
+    out, n = [], 0
+    for tok in re.findall(r"\[[a-z ]+\]|\S+", txt):
+        if tok.startswith("["):
+            if tok[1:-1] in MOOD_TAGS and n < len(words):
+                out.append({"t": words[n]["start"], "tag": tok[1:-1]})
+            continue
+        n += 1
+    assert n == len(words), (k, n, len(words))
+    return out
+
+
 TPL = open("shared/_tpl.html").read()
 subprocess.run(["mkdir", "-p", "assets/words", "assets/caps"])
 for k in ks:
     kk = f"{k:02d}"
     w = json.load(open(f"words/ch{kk}.json"))
-    open(f"assets/words/ch{kk}.js", "w").write("window.WORDS=" + json.dumps(w) + ";")
+    open(f"assets/words/ch{kk}.js", "w").write("window.WORDS=" + json.dumps(w) + ";window.MOODS=" + json.dumps(moods(k, w)) + ";")
     subprocess.run(["python3", "../../tools/make_captions.py", f"words/ch{kk}.json", f"assets/caps/ch{kk}.js", EMPH.get(k, "")], check=True, capture_output=True)
     d = chs[k]["dur"]
     open(f"ch{kk}.html", "w").write(TPL.replace("{KK}", kk).replace("{DUR}", f"{d:.3f}").replace("{LEAD}", str(LEAD)))

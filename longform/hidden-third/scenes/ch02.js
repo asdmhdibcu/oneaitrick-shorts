@@ -1,7 +1,7 @@
 /* Chapter 2 · The hidden third: gray, black, and why it grows. */
 function buildChapter(E) {
   const tl = E.tl, W = E.W, P = E.P;
-  E.mood(0, [255, 176, 58], 0.1, 0.5);
+  E.mood(0, [255, 181, 71], 0.1, 0.5);
 
   // ===== A · the question =====
   const tQ = W("what");
@@ -28,7 +28,7 @@ function buildChapter(E) {
   // ===== C · black (14.7 – 21) =====
   const tPut = W("Put") - 0.15;
   const c = E.beat(tBlack, tPut, "whipL", "pull");
-  E.mood(tBlack, [255, 79, 69], 0.6, 0.55);
+  E.mood(tBlack, [255, 107, 107], 0.6, 0.55);
   const pills = E.ic(c, "pill", 520, 430, 230, "opacity:0");
   const people = E.ic(c, "busts", 820, 430, 230, "opacity:0;filter:brightness(0.75)");
   const chains = E.ic(c, "chains", 670, 640, 200, "opacity:0");
@@ -40,9 +40,9 @@ function buildChapter(E) {
   // ===== D · together: the hidden third, measured (21 – 35.5) =====
   const tWhy = W("So", 2) - 0.15;
   const d = E.beat(tPut, tWhy, "pull", "zoom");
-  E.mood(tPut, [255, 176, 58], 0.8, 0.5);
+  E.mood(tPut, [255, 181, 71], 0.8, 0.5);
   const g1 = E.div(d, "abs", "left:520px;top:300px;width:300px;height:300px;border-radius:50%;background:rgba(185,179,170,0.35);opacity:0");
-  const b1 = E.div(d, "abs", "left:1100px;top:300px;width:300px;height:300px;border-radius:50%;background:rgba(255,79,69,0.45);opacity:0");
+  const b1 = E.div(d, "abs", "left:1100px;top:300px;width:300px;height:300px;border-radius:50%;background:rgba(255,107,107,0.45);opacity:0");
   E.lbl(g1, "GRAY", 150, 150, "color:var(--ink)"); E.lbl(b1, "BLACK", 150, 150, "color:var(--ink)");
   E.popIn(W("gray", 2) - 0.1, g1); E.popIn(W("black", 3) - 0.1, b1);
   tl.to(g1, { x: 290, duration: 0.6, ease: "power3.inOut" }, W("together,") - 0.1);
@@ -56,7 +56,7 @@ function buildChapter(E) {
   E.count(pct, W("hidden") - 0.1, W("hidden") + 1.1, 0, 31.9, (v) => v.toFixed(1) + "%");
   const ttl = E.lbl(d, "THE HIDDEN THIRD", 700, 760, "opacity:0;font-size:32px;color:var(--ink)");
   E.fadeIn(W("third.") , ttl);
-  E.evidence(d, 1110, 280, { org: "IMF Working Paper 18/17", line: "Shadow economies of 158 countries averaged 31.9% of GDP, 1991–2015.", date: "Medina & Schneider, 2018", rot: 2 }, W("IMF") - 0.15);
+  const evD = E.evidence(d, 1110, 280, { org: "IMF Working Paper 18/17", line: "Shadow economies of 158 countries averaged 31.9% of GDP, 1991–2015.", date: "Medina & Schneider, 2018", rot: 2 }, W("IMF") - 0.15);
   const n158 = E.big(d, "158", 1420, 700, 90, "var(--cream)", "opacity:0;text-shadow:none");
   const n158l = E.lbl(d, "COUNTRIES", 1420, 770, "opacity:0;font-size:24px");
   E.popIn(W("hundred") - 0.1, [n158, n158l], 0.1);
@@ -84,13 +84,13 @@ function buildChapter(E) {
   // the price of the legal route stacks up; small sellers can't get through the gate
   const stack = E.div(f, "abs", "left:860px;top:190px;width:300px;height:560px");
   const seg = (label, h, col, y) => { const s = E.div(stack, "abs", `left:0;bottom:${y}px;width:300px;height:${h}px;border-radius:10px;background:${col};opacity:0;transform-origin:50% 100%`); E.lbl(s, label, 150, h / 2, "font-size:22px;color:#0d0c0b"); return s; };
-  const s1 = seg("PRODUCT", 140, "#b9b3aa", 0), s2 = seg("TAXES", 170, "#ffb03a", 146), s3 = seg("LICENSES", 170, "#ff7a52", 322);
+  const s1 = seg("PRODUCT", 140, "#b9b3aa", 0), s2 = seg("TAXES", 170, "#C8FF4D", 146), s3 = seg("LICENSES", 170, "#ff7a52", 322);
   E.lbl(f, "LEGAL PRICE", 1010, 800, "font-size:24px;color:var(--ink)");
   tl.fromTo(s1, { opacity: 0, scaleY: 0 }, { opacity: 1, scaleY: 1, duration: 0.4 }, W("taxes", 2) - 0.4);
   tl.fromTo(s2, { opacity: 0, scaleY: 0 }, { opacity: 1, scaleY: 1, duration: 0.4, ease: "back.out(1.6)" }, W("taxes", 2));
   tl.fromTo(s3, { opacity: 0, scaleY: 0 }, { opacity: 1, scaleY: 1, duration: 0.4, ease: "back.out(1.6)" }, W("license", 2));
   E.sfx(W("taxes", 2), "thud", { g: 0.3 }); E.sfx(W("license", 2), "thud", { g: 0.3 });
-  const gate = E.svg(f, 120, 420, `<rect x="10" y="0" width="16" height="420" fill="#8f8a82"/><rect x="94" y="0" width="16" height="420" fill="#8f8a82"/><rect class="bar1" x="10" y="140" width="100" height="18" fill="#ff4f45"/>`, "left:1330px;top:330px;opacity:0");
+  const gate = E.svg(f, 120, 420, `<rect x="10" y="0" width="16" height="420" fill="#8f8a82"/><rect x="94" y="0" width="16" height="420" fill="#8f8a82"/><rect class="bar1" x="10" y="140" width="100" height="18" fill="#FF6B6B"/>`, "left:1330px;top:330px;opacity:0");
   E.fadeIn(W("small") - 0.3, gate);
   const sellers = [0, 1, 2].map((i) => E.ic(f, "bust", 1560 + i * 90, 640, 110, "opacity:0"));
   E.slideIn(W("small") - 0.1, sellers, { x: 200 }, 0.1);
@@ -100,7 +100,7 @@ function buildChapter(E) {
   // and today: the illegal market is still bigger
   tl.to([stack, gate, sellers], { opacity: 0.12, duration: 0.4 }, W("today,") - 0.2);
   tl.to([leaf, ca, legal, fin], { opacity: 0.12, duration: 0.4 }, W("today,") - 0.2);
-  E.evidence(f, 660, 180, { org: "NPR · April 2024", line: "California's cannabis enforcement chief: the black market is “definitely larger than the legal market.”", rot: -1.5, w: 720, size: 32 }, W("enforcement") - 0.4);
+  const evF = E.evidence(f, 660, 180, { org: "NPR · April 2024", line: "California's cannabis enforcement chief: the black market is “definitely larger than the legal market.”", rot: -1.5, w: 720, size: 32 }, W("enforcement") - 0.4);
   const bars = E.bars(f, 660, 640, 620, [{ label: "ILLEGAL", value: 1.0, color: "var(--red)", val: "BIGGER" }, { label: "LEGAL", value: 0.62, color: "var(--teal)", val: "" }], W("bigger") - 0.4, 0.35, { gap: 105 });
   const ill = E.lbl(f, "ILLUSTRATIVE · NO OFFICIAL SPLIT", 970, 880, "opacity:0;font-size:20px"); E.fadeIn(W("bigger"), ill);
 
@@ -111,4 +111,18 @@ function buildChapter(E) {
   tl.fromTo(card, { opacity: 0, y: 80, rotation: -4 }, { opacity: 1, y: 0, rotation: -1.5, duration: 0.55, ease: "back.out(1.5)" }, tKeep + 0.1);
   E.sfx(tKeep + 0.1, "card", { g: 0.3 });
   E.camPush(card, tKeep + 0.7, E.DUR, 1.0, 1.08);
+
+  // ===== v2: real material carries the beats =====
+  const hide = (...els) => els.flat(4).forEach((e) => e && (e.style.display = "none"));
+  hide(cart, apples, pills, people, chains, leaf, sellers, bars.map((x) => [x.L, x.b, x.v]));
+  const tb0 = W("Picture") - 0.2;
+  E.bg(b, ["P021", "P019", "P018"], tb0, tBlack, { dim: 0.5 });
+  E.card(c, "P024", tBlack + 0.15, tPut, { x: 70, w: 1040 }); blk.style.left = "1500px";
+  E.card(d, "P026", W("IMF") + 2.4, tWhy, { w: 1500 });
+  E.hideAt(W("IMF") + 2.25, [dn, pct, ttl, evD, n158, n158l]);
+  E.bg(f, ["P027", "P029", "P028", "P030"], tCal, W("today,") - 0.2, { dim: 0.62 });
+  E.card(f, "P033", W("bigger") - 0.7, tKeep, { w: 1300, y: 150 });
+  E.hideAt(W("bigger") - 0.8, [evF, stack, gate, leaf, ca, legal, fin]);
+  E.backdrop([["P019", 0, tb0 + 0.4], ["P018", tBlack, tPut + 0.3], ["P057", tPut, tWhy + 0.3], ["P020", tWhy, tCal + 0.3, { pos: "50% 60%" }], ["P029", W("today,") - 0.4, tKeep + 0.3, { dim: 0.8 }]]);
+  E.bg(g, ["P020"], tKeep, E.DUR, { dim: 0.72 });
 }

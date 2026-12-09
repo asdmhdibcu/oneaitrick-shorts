@@ -2,6 +2,8 @@
 
 One row per beat. Every picture is keyed to the word that starts it (`scenes/chNN.js`); karaoke captions run under all of it.
 
+**v2 (8 Dec 2026):** the code-drawn scenes below now sit over the asset pack's real material, which carries every evidence beat: the photos, B-roll, cards and the FO591 episode cover listed with their timestamps in `MATERIAL.md`. Drawn phones, emoji props and the studio stills with another guest are gone; each chapter's `v2` block in `scenes/chNN.js` says what replaced what.
+
 | Time | Spoken (start of the beat) | On screen and sound |
 |---|---|---|
 | **0:00** | You know those texts from a number you don't recognize? | Lock screen 9:41, the "Hi, is this Emma?" notification, the message large on the right; eye-roll, swipe into the bin (sub hit, buzz, swipe) |

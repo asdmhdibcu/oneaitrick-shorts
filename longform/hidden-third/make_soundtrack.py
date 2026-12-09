@@ -4,7 +4,8 @@
 2. score: score.py with a plan that changes at every chapter (and inside 4, 6 and 8)  -> work/music.wav
 3. SFX:   the cues each scene recorded (work/sfx_chNN.json, from dump_sfx.py), mapped to CC0 samples
           (.claude/skills/sound-effects/sfx) and a few synthesised sounds                -> work/sfx.wav
-4. mix:   ../../tools/mix.py (voice -16 LUFS, music ducked under it, final -14 LUFS, -1.5 dBTP) -> work/mix.wav
+4. mix:   ../../tools/mix.py (voice -16 LUFS, music ducked under it, final -14 LUFS) -> work/mix.wav,
+          then a 4x-oversampled limiter at -2.5 dB -> work/mix_tp.wav (true peak <= -1.5 dBTP after AAC)
 Usage: python3 make_soundtrack.py
 """
 import json
@@ -196,4 +197,11 @@ wavfile.write("work/sfx.wav", SR, (L / (np.max(np.abs(L)) + 1e-9) * 0.9).astype(
 print("sfx", sum(used.values()), "cues", used)
 
 # ---------- 4. mix ----------
-subprocess.run(["python3", "../../tools/mix.py", "work/voice.wav", "work/music.wav", "work/sfx.wav", "work/mix.wav", str(round(TOTAL, 3)), "0.5", "0.55", "deep"], check=True)
+# v2 levels (LONGFORM-INSTRUCTIONS-V2): score 18-20 dB under speech, flaring in pauses; SFX 12-14 dB under the voice.
+# Gains set from measure_levels.py on these stems (see BUILD.md); then a true-peak limiter (4x oversampled) so the
+# delivered AAC stays at or below -1.5 dBTP.
+MG, SG = os.environ.get("HT_MG", "0.86"), os.environ.get("HT_SG", "0.28")
+subprocess.run(["python3", "../../tools/mix.py", "work/voice.wav", "work/music.wav", "work/sfx.wav", "work/mix.wav", str(round(TOTAL, 3)), MG, SG, "deep"], check=True)
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", "work/mix.wav", "-af",
+                "aresample=192000,alimiter=limit=0.75:attack=0.5:release=40:level=false,aresample=48000", "-c:a", "pcm_s24le", "work/mix_tp.wav"], check=True)
+print("wrote work/mix_tp.wav")

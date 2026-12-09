@@ -30,7 +30,7 @@
 
     /* ---------- building blocks ---------- */
     const CEN = { lbl: [-50, -50], hl: [-50, -50], tag: [-50, -50], big: [-50, -50], sub: [-50, 0], stampx: [-50, -50, -8], node: [-50, -50], stmt: [-50, -50], qt: [-50, -50], qmark: [-50, -50] };
-    function div(p, c, css, html) { const d = document.createElement("div"); if (c) d.className = c; if (css) d.style.cssText = css; if (html != null) d.innerHTML = html; if (c && CEN[c.split(" ")[0]]) { const k = CEN[c.split(" ")[0]]; d.style.transform = "none"; gsap.set(d, { xPercent: k[0], yPercent: k[1], rotation: k[2] || 0 }); } (p || root).appendChild(d); return d; }
+    function div(p, c, css, html) { const d = document.createElement("div"); if (c) d.className = c; if (css) d.style.cssText = css; if (html != null) d.innerHTML = html; if (c && CEN[c.split(" ")[0]] && !(css && /transform:\s*none/.test(css))) { const k = CEN[c.split(" ")[0]]; d.style.transform = "none"; gsap.set(d, { xPercent: k[0], yPercent: k[1], rotation: k[2] || 0 }); } (p || root).appendChild(d); return d; }
     function svg(p, w, h, inner, css) { const s = document.createElementNS(NS, "svg"); s.setAttribute("width", w); s.setAttribute("height", h); s.setAttribute("viewBox", `0 0 ${w} ${h}`); s.style.cssText = "position:absolute;overflow:visible;" + (css || ""); s.innerHTML = inner; (p || root).appendChild(s); return s; }
     function ic(p, name, cx, cy, size, css) { const d = div(p, "ic", `left:${cx - size / 2}px;top:${cy - size / 2}px;width:${size}px;height:${size}px;${css || ""}`); const i = document.createElement("img"); i.src = A + name + ".png"; d.appendChild(i); d.i = i; return d; }
     function shadow(p, cx, cy, w, op) { return div(p, "shadow", `left:${cx - w / 2}px;top:${cy - w * 0.08}px;width:${w}px;height:${w * 0.16}px;opacity:${op == null ? 1 : op}`); }
@@ -57,7 +57,8 @@
       const list = typeof els === "string" ? root.querySelectorAll(els) : (els.length != null ? els : [els]);
       list.forEach((p) => { const L = p.getTotalLength ? p.getTotalLength() : 1000; p.style.strokeDasharray = L; tl.set(p, { opacity: 1, strokeDashoffset: L }, 0); tl.fromTo(p, { strokeDashoffset: L }, { strokeDashoffset: 0, duration: d || 0.8, ease: ease || "power2.inOut" }, t); });
     }
-    function flash(t, op, col) { tl.set("#flash", { background: col || "#fff", opacity: op || 0.7 }, t); tl.to("#flash", { opacity: 0, duration: 0.4, ease: "power2.out" }, t + 0.01); }
+    // a hit inside the stage (brightness punch), never a full-frame flash over the captions
+    function flash(t, op, col) { tl.fromTo(root, { filter: "brightness(1.45) saturate(1.15)" }, { filter: "brightness(1) saturate(1)", duration: 0.35, ease: "power2.out", immediateRender: false }, t); }
     function typeOn(el, str, t0, t1) { const n = str.length; tl.set(el, { textContent: "" }, Math.max(0, t0 - 0.01)); for (let i = 1; i <= n; i++) tl.set(el, { textContent: str.slice(0, i) }, t0 + (t1 - t0) * (i / n)); }
     function count(el, t0, t1, from, to, fmt) { const ob = { v: from }; const f = fmt || ((x) => Math.round(x).toLocaleString("en-US")); tl.set(el, { textContent: f(from) }, Math.max(0, t0 - 0.01)); tl.fromTo(ob, { v: from }, { v: to, duration: t1 - t0, ease: "power2.out", onUpdate() { el.textContent = f(ob.v); } }, t0); }
     function sfx(t, type, opts) { SFX.push(Object.assign({ t: +t.toFixed(3), type }, opts || {})); }
@@ -87,7 +88,7 @@
       else tl.to(el, { opacity: 0, duration: d }, t);
       tl.set(el, { opacity: 0, visibility: "hidden" }, t + d + 0.01);
     }
-    function beat(t0, t1, inT, outT, css) { if (!(t0 >= 0) || (t1 != null && !(t1 > t0 + 0.5))) throw new Error("beat order " + t0 + " -> " + t1); const el = div(root, "beat", css || ""); enter(el, inT || "fade", t0); if (t1 != null) exit(el, outT || "fade", t1); const sfxIn = { whipL: "whoosh", whipR: "whoosh", up: "whoosh", zoom: "whoosh", wipe: "whoosh", iris: "swell" }[inT]; if (sfxIn) sfx(t0, sfxIn, { g: 0.35 }); el.t0 = t0; el.t1 = t1; return el; }
+    function beat(t0, t1, inT, outT, css) { if (!(t0 >= 0) || (t1 != null && !(t1 > t0 + 0.5))) throw new Error("beat order " + t0 + " -> " + t1); const el = div(root, "beat", css || ""); enter(el, inT || "fade", t0); if (t1 != null) exit(el, outT || "fade", t1); const sfxIn = { whipL: "whoosh", whipR: "whoosh", up: "whoosh", zoom: "whoosh", wipe: "whoosh", iris: "swell" }[inT]; if (sfxIn) sfx(t0, sfxIn, { g: 0.35 }); el.t0 = t0; el.t1 = t1; (window.__CUTS = window.__CUTS || []).push(+t0.toFixed(2)); return el; }
     function camPush(el, t0, t1, s0, s1) { tl.fromTo(el, { scale: s0 || 1 }, { scale: s1 || 1.06, duration: Math.max(0.1, t1 - t0), ease: "none" }, t0); }
 
     /* ---------- background mood ---------- */
@@ -219,6 +220,79 @@
     function nameCard(t0, t1, name, role) { const c = div(document.getElementById("qlayer"), "nc", "opacity:0", `<div class="n">${name}</div><div class="r">${role}</div>`); tl.fromTo(c, { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.5, ease: EZ }, t0); tl.to(c, { opacity: 0, x: -30, duration: 0.4 }, t1); sfx(t0, "card", { g: 0.3 }); return c; }
 
     /* ---------- captions (hidden inside cover windows) ---------- */
+    // ---------- v2: real media ----------
+    let vidN = 0;
+    function media(p, id, t0, t1, o) {
+      o = o || {};
+      const M = (window.MEDIA || {})[id]; if (!M) throw new Error("no media " + id);
+      const x = o.x != null ? o.x : 0, y = o.y != null ? o.y : 0, w = o.w || 1920, h = o.h || 1080;
+      const box = div(p, "mbox" + (o.inset ? " inset" : "") + (o.full ? " full" : ""), `left:${x}px;top:${y}px;width:${w}px;height:${h}px;opacity:0;${o.css || ""}`);
+      let el;
+      if (M.v) {
+        el = document.createElement("video"); el.id = "v" + (++vidN) + "_" + id; el.className = "clip mfill";
+        el.setAttribute("data-start", t0.toFixed(3)); el.setAttribute("data-duration", Math.max(0.2, Math.min(t1 - t0, M.d - (o.ms || 0) - 0.05)).toFixed(3));
+        el.setAttribute("data-media-start", String(o.ms || 0)); el.muted = true; el.setAttribute("muted", ""); el.setAttribute("playsinline", ""); el.src = M.src;
+      } else { el = document.createElement("img"); el.className = "mfill"; el.src = M.src; }
+      el.style.objectFit = o.fit || "cover"; el.style.objectPosition = o.pos || "50% 50%"; if (o.fit === "contain") el.style.background = "#0B0C10";
+      box.appendChild(el);
+      if (o.dim != null) { const sc = document.createElement("div"); sc.className = "scrim"; sc.style.background = `linear-gradient(180deg, rgba(11,12,16,${o.dim * 0.75}) 0%, rgba(11,12,16,${o.dim * 0.55}) 45%, rgba(11,12,16,${Math.min(0.96, o.dim + 0.25)}) 100%)`; box.appendChild(sc); }
+      if (o.tag) { const c = document.createElement("div"); c.className = "mchip " + (o.tagc || "loc"); c.textContent = o.tag; box.appendChild(c); }
+      const fi = o.fi != null ? o.fi : 0.35, fo = o.fo != null ? o.fo : 0.35;
+      tl.fromTo(box, { opacity: 0 }, { opacity: 1, duration: fi, ease: "power1.out" }, t0);
+      if (t1 < DUR - 0.05) tl.to(box, { opacity: 0, duration: fo, ease: "power1.in" }, Math.max(t0 + fi, t1 - fo));
+      const k0 = o.kb ? o.kb[0] : 1.0, k1 = o.kb ? o.kb[1] : 1.08;
+      tl.fromTo(el, { scale: k0, xPercent: o.pan ? -o.pan : 0 }, { scale: k1, xPercent: o.pan ? o.pan : 0, duration: Math.max(0.5, t1 - t0), ease: "none" }, t0);
+      if (o.pop) { tl.fromTo(box, { scale: 0.86, y: 40 }, { scale: 1, y: 0, duration: 0.45, ease: "back.out(1.6)" }, t0); sfx(t0, "pop", { g: 0.3 }); }
+      (window.__MUSE = window.__MUSE || []).push({ id: id.replace(/_c$/, ""), t0: +t0.toFixed(2), t1: +Math.min(t1, DUR).toFixed(2) });
+      return box;
+    }
+    // full-bleed media behind a beat's graphics: items = [id, ...] or [[id, t0, t1, opts], ...]
+    function bg(p, items, t0, t1, o) {
+      o = o || {}; const n = items.length; const out = [];
+      items.forEach((it, i) => {
+        let id = it, a = t0 + (t1 - t0) * i / n, b = t0 + (t1 - t0) * (i + 1) / n, oo = {};
+        if (Array.isArray(it)) { id = it[0]; a = it[1]; b = it[2]; oo = it[3] || {}; }
+        const kbs = [[1.02, 1.12], [1.12, 1.02], [1.06, 1.06]];
+        const m = media(p, id, a, Math.min(b + 0.35, t1), Object.assign({ full: true, dim: o.dim != null ? o.dim : 0.55, kb: kbs[i % 2], pan: (i % 3 === 2) ? 3 : 0, fi: i ? 0.45 : 0.3 }, o, oo));
+        p.insertBefore(m, p.firstChild); out.push(m);
+        if (i) sfx(a, "swipe", { g: 0.12 });
+      });
+      return out;
+    }
+    function inset(p, id, x, y, w, h, t0, t1, o) { return media(p, id, t0, t1, Object.assign({ x, y, w, h, inset: true, pop: true, kb: [1.0, 1.06] }, o || {})); }
+    function card(p, id, t0, t1, o) { o = o || {}; const w = o.w || 1500, h = Math.round(w * 900 / 1920); return media(p, id + "_c", t0, t1, Object.assign({ x: o.x != null ? o.x : 960 - w / 2, y: o.y != null ? o.y : 470 - h / 2, w, h, inset: true, pop: true, kb: [1.0, 1.04], fit: "cover", pos: "50% 0%" }, o)); }
+
+    // ---------- v2.1: backdrop track, photo thumbs, timed hides ----------
+    // a dim photo track behind every beat, so no frame is ever empty: items [[id, t0, t1, opts], ...]
+    function backdrop(items, o) {
+      o = o || {}; const host = div(root, "bdrop", ""); root.insertBefore(host, root.firstChild);
+      items.forEach((it, i) => { const [id, a, b, oo] = it;
+        media(host, id, a, Math.min(DUR, b + 0.5), Object.assign({ full: true, dim: o.dim != null ? o.dim : 0.72, kb: i % 2 ? [1.1, 1.02] : [1.02, 1.1], pan: i % 3 === 2 ? 2 : 0, fi: i ? 0.6 : 0.4, fo: 0.6 }, oo || {})); });
+      return host;
+    }
+    function thumb(p, id, x, y, w, h, o) {
+      o = o || {}; const M = (window.MEDIA || {})[id]; if (!M || M.v) throw new Error("thumb needs a still: " + id);
+      const d = div(p, "thumb", `left:${x}px;top:${y}px;width:${w}px;height:${h}px;${o.css || ""}`);
+      const i = document.createElement("img"); i.src = M.src; i.style.objectPosition = o.pos || "50% 50%"; d.appendChild(i);
+      if (o.t0 != null) tl.fromTo(i, { scale: 1.0 }, { scale: 1.08, duration: Math.max(0.5, (o.t1 || DUR) - o.t0), ease: "none" }, o.t0);
+      { const bt = d.closest ? d.closest(".beat") : null; (window.__MUSE = window.__MUSE || []).push({ id: id.replace(/_c$/, ""), t0: +((o.t0 != null ? o.t0 : (bt && bt.t0) || 0)).toFixed(2), t1: +((bt && bt.t1) || DUR).toFixed(2), k: "thumb" }); }
+      return d;
+    }
+    // swap a 3D-art icon for a real photo in the same spot
+    function photoIc(icEl, id, o) {
+      o = o || {}; const M = (window.MEDIA || {})[id]; if (!M || M.v) throw new Error("photoIc needs a still: " + id);
+      icEl.i.src = M.src; icEl.i.style.objectFit = "cover"; icEl.i.style.objectPosition = o.pos || "50% 50%"; if (o.box) icEl.i.style.objectViewBox = o.box;
+      icEl.i.style.borderRadius = o.round ? "50%" : "18px"; icEl.i.style.border = "3px solid " + (o.col || "rgba(245,245,242,0.85)"); icEl.i.style.boxShadow = "0 16px 40px rgba(0,0,0,0.6)"; icEl.i.style.filter = "none";
+      { const bt = icEl.closest ? icEl.closest(".beat") : null; (window.__MUSE = window.__MUSE || []).push({ id: id.replace(/_c$/, ""), t0: +((o.t0 != null ? o.t0 : (bt && bt.t0) || 0)).toFixed(2), t1: +((bt && bt.t1) || DUR).toFixed(2), k: "thumb" }); }
+      return icEl;
+    }
+    function hideAt(t, els, d) { const L = [els].flat(4).filter(Boolean); if (L.length) tl.to(L, { opacity: 0, duration: d || 0.25, ease: "power1.in" }, t); }
+    // mood changes from the voice tags: grade/accent + a hit on the change
+    function moods(list) {
+      const M = { serious: [124, 196, 255], softly: [90, 110, 160], curious: [200, 255, 77], warmly: [255, 181, 71], amused: [255, 122, 198], concerned: [255, 107, 107], whispers: [150, 30, 30] };
+      (list || []).forEach((m) => { const t = m.t + LEAD; const c = M[m.tag]; if (!c || t < 0.3) return; mood(t, c, 0.6, 0.45);
+        tl.fromTo(root, { scale: 1.025 }, { scale: 1, duration: 0.35, ease: "power2.out" }, t); sfx(t, "hit", { g: 0.16 }); });
+    }
     function captions(CAPS) {
       const capsRoot = document.getElementById("caps");
       (CAPS || []).forEach((cc0) => {
@@ -230,7 +304,9 @@
         const sp = keep.map((w) => { const s = document.createElement("span"); s.className = "cw"; s.textContent = w.d; c.appendChild(s); return { s, w }; });
         tl.fromTo(c, { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.12 }, Math.max(cc.t0, keep[0].s - 0.06));
         tl.set(c, { opacity: 0 }, t1);
-        sp.forEach(({ s, w }, k) => { const end = k + 1 < sp.length ? sp[k + 1].w.s : t1; tl.set(s, { color: "#ffb03a" }, w.s); tl.set(s, { color: "#ffffff" }, end); });
+        sp.forEach(({ s, w }, k) => { const end = k + 1 < sp.length ? sp[k + 1].w.s : t1;
+          if (w.emph) { tl.set(s, { color: "#0B0C10", backgroundColor: "#C8FF4D", borderRadius: "10px", WebkitTextStrokeWidth: "0px", padding: "0 0.14em" }, w.s); tl.fromTo(s, { scale: 1.25 }, { scale: 1, duration: 0.18, ease: "back.out(2)" }, w.s); sfx(w.s, "pop", { g: 0.12 }); }
+          else { tl.set(s, { color: "#C8FF4D" }, w.s); tl.set(s, { color: "#F5F5F2" }, end); } });
       });
     }
 
@@ -239,10 +315,10 @@
       tl.fromTo(gp, { f: 0 }, { f: DUR * 24, duration: DUR, ease: "none", onUpdate() { const f = Math.floor(gp.f); gEl.style.backgroundPosition = `${(f * 137) % 512}px ${(f * 271) % 512}px`; } }, 0);
       const mp = { t: 0 }; tl.fromTo(mp, { t: 0 }, { t: DUR, duration: DUR, ease: "none", onUpdate() { BG.t = mp.t; bgDraw(); } }, 0);
       tl.set({}, {}, DUR);
-      window.__timelines = window.__timelines || {}; window.__timelines["main"] = tl; tl.seek(0); bgDraw();
+      window.__timelines = window.__timelines || {}; window.__timelines["main"] = tl; tl.seek(0); bgDraw(); document.body.setAttribute("data-cuts", JSON.stringify(window.__CUTS || [])); document.body.setAttribute("data-muse", JSON.stringify(window.__MUSE || []));
     }
 
-    return { tl, root, A, DUR, LEAD, END, W, P, rnd, div, svg, ic, shadow, lbl, hl, tag, big, sub, popIn, popOut, slideIn, fadeIn, fadeOut, bob, sway, drift, shake, pulse, glow, dim, draw, flash,
+    return { media, bg, inset, card, moods, backdrop, thumb, photoIc, hideAt, tl, root, A, DUR, LEAD, END, W, P, rnd, div, svg, ic, shadow, lbl, hl, tag, big, sub, popIn, popOut, slideIn, fadeIn, fadeOut, bob, sway, drift, shake, pulse, glow, dim, draw, flash,
       typeOn, count, sfx, beat, enter, exit, camPush, mood, evidence, stamp, phone, notif, bubble, bars, donut, dots, map, chain, cover, scrimOn, statement, quote, nameCard, captions, finalize, BG };
   };
 })();

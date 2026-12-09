@@ -1,0 +1,53 @@
+/* How to Succeed in Relationships · the Shorts system at 16:9 (brand kit unchanged). Dark stage, real footage, one text element. */
+@font-face { font-family: "InterV"; src: url("fonts/inter.woff2") format("woff2"); font-weight: 100 900; }
+@font-face { font-family: "Mono"; src: url("fonts/mono-500.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "Mono"; src: url("fonts/mono-700.woff2") format("woff2"); font-weight: 700; }
+:root { --bg:#0B0C10; --card:#14161D; --ink:#F5F5F2; --muted:#9A9DA6; --lime:#C8FF4D; --blue:#7CC4FF; --amber:#FFB547; --pink:#FF7AC6; --red:#FF6B6B; }
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1920px; height:1080px; overflow:hidden; background:var(--bg); }
+#root { position:relative; width:1920px; height:1080px; overflow:hidden; background:var(--bg); font-family:"InterV",sans-serif; color:var(--ink); }
+.clip { position:absolute; inset:0; }
+.scene { position:absolute; inset:0; overflow:hidden; }
+.cam { position:absolute; inset:0; transform-origin:50% 50%; }
+#bgc { position:absolute; left:0; top:0; width:1920px; height:1080px; }
+.vign { position:absolute; inset:0; background:radial-gradient(ellipse at 50% 46%, rgba(11,12,16,0) 50%, rgba(4,5,7,0.85) 100%); }
+#tint { position:absolute; inset:0; mix-blend-mode:soft-light; background:rgba(124,196,255,0.10); pointer-events:none; }
+/* shots */
+.shot { position:absolute; inset:0; overflow:hidden; transform-origin:50% 50%; }
+.shot .mfill { position:absolute; left:0; top:0; width:100%; height:100%; object-fit:cover; transform-origin:50% 50%; }
+.mscrim { position:absolute; inset:0; background:linear-gradient(180deg, rgba(11,12,16,0.35) 0%, rgba(11,12,16,0.05) 35%, rgba(11,12,16,0.25) 70%, rgba(11,12,16,0.85) 100%); }
+.mtag { position:absolute; left:56px; top:52px; font-family:"Mono",monospace; font-weight:700; font-size:20px; letter-spacing:0.16em; padding:7px 14px; border-radius:8px;
+  background:rgba(11,12,16,0.72); color:var(--blue); border:1.5px solid rgba(124,196,255,0.55); white-space:nowrap; }
+.mtag.src { top:140px; color:var(--lime); border-color:rgba(200,255,77,0.55); }
+.gdim { position:absolute; inset:0; background:radial-gradient(ellipse at 50% 45%, rgba(11,12,16,0) 30%, rgba(11,12,16,0.55) 100%); }
+/* the one text element */
+.chip { position:absolute; white-space:nowrap; font-family:"Mono",monospace; font-weight:700; font-size:30px; letter-spacing:0.14em;
+  padding:12px 24px; border-radius:12px; background:rgba(11,12,16,0.88); border:2px solid currentColor; }
+.ttl { position:absolute; white-space:nowrap; font-weight:900; letter-spacing:-0.02em; line-height:1; text-transform:uppercase; text-shadow:0 6px 40px rgba(0,0,0,0.6); }
+.nc { position:absolute; left:110px; top:640px; padding:24px 40px 24px 32px; border-left:8px solid var(--lime); background:rgba(11,12,16,0.9); }
+.nc .n { font-weight:900; font-size:58px; letter-spacing:-0.02em; text-transform:uppercase; }
+.nc .r { font-family:"Mono",monospace; font-weight:700; font-size:22px; letter-spacing:0.14em; color:var(--muted); margin-top:8px; }
+/* chapter card */
+.chap { position:absolute; inset:0; }
+.chapbg { position:absolute; inset:0; background:radial-gradient(ellipse at 50% 50%, rgba(11,12,16,0.78) 0%, rgba(11,12,16,0.94) 70%); }
+.chapt { position:absolute; left:50%; top:47%; white-space:nowrap; font-weight:900; font-size:116px; letter-spacing:-0.03em; text-transform:uppercase; color:var(--ink); }
+.chapul { position:absolute; left:50%; top:58%; width:340px; height:8px; margin-left:-170px; border-radius:4px; background:var(--lime); transform-origin:0 50%; }
+/* proof card */
+.pcard { position:absolute; padding:30px 34px 22px; border-radius:20px; background:rgba(20,22,29,0.94); border:1px solid rgba(245,245,242,0.14); box-shadow:0 40px 110px rgba(0,0,0,0.7); transform-origin:50% 50%; }
+.pimg { position:relative; border-radius:8px; overflow:hidden; background:#fff; }
+.pimg img { position:absolute; left:0; top:0; width:100%; height:100%; }
+.phl { position:absolute; background:rgba(200,255,77,0.55); mix-blend-mode:multiply; transform-origin:0 50%; border-radius:3px; }
+.psrc { margin-top:18px; font-family:"Mono",monospace; font-weight:700; font-size:21px; letter-spacing:0.14em; color:var(--muted); }
+/* number card */
+.ncard { position:absolute; text-align:center; padding:40px 70px 34px; border-radius:24px; background:rgba(20,22,29,0.9); border:1px solid rgba(245,245,242,0.12); box-shadow:0 30px 90px rgba(0,0,0,0.6); min-width:900px; }
+.nbig { font-weight:900; font-size:170px; letter-spacing:-0.04em; line-height:0.95; font-variant-numeric:tabular-nums; white-space:nowrap; }
+.nscope { margin-top:18px; font-weight:800; font-size:40px; letter-spacing:-0.01em; text-transform:uppercase; white-space:nowrap; }
+.nsrc { margin-top:16px; font-family:"Mono",monospace; font-weight:700; font-size:21px; letter-spacing:0.14em; color:var(--muted); white-space:nowrap; }
+.anchor { position:absolute; }
+/* captions */
+#caps { position:absolute; inset:0; }
+.cap { position:absolute; left:330px; width:1260px; top:924px; text-align:center; font-weight:900; font-size:54px; line-height:1.06; text-transform:uppercase;
+  letter-spacing:-0.005em; color:#F5F5F2; -webkit-text-stroke:12px #0B0C10; paint-order:stroke fill; opacity:0; }
+.cap .cw { display:inline-block; margin:0 0.2em; }
+.grain { position:absolute; inset:0; background-image:url("grain.png"); opacity:0.06; mix-blend-mode:overlay; }
+.scrim { position:absolute; inset:0; background:rgba(8,7,6,0.82); opacity:0; }

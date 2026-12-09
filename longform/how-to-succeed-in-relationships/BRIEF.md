@@ -2,7 +2,7 @@
 
 9 Dec 2026 · Asad Mehdi
 
-**Status: script v1, expression map, trial compliance table and voice quote are waiting for Asad's approval. Nothing has been generated in ElevenLabs. Next after approval: price the approved text with `estimate_only`, generate 7 chapter takes (one take each), then the material list.**
+**Status: draft built from Asad's seven takes (script v2, used exactly as supplied). Waiting for Asad: his check of the finished draft (files sent with `MATERIAL.md` and `UPLOAD.md`). Nothing posts without his approval.**
 
 Long-form #2, the trial video. A content breakdown and evidence check in the Himeesh Madaan style. Source episode: *كيف تنجح العلاقات مع ياسر الحزيمي | بودكاست فنجان* ("How to Succeed in Relationships with Yasser Alhozaiemy", Fnjan podcast), channel إذاعة ثمانية (Thmanyah), published 16 Nov 2022, 3:03:09, https://www.youtube.com/watch?v=pJ0auP7dbcY. Host Abdulrahman Abumalih; guest Yasser Alhozaiemy (Guinness spelling; also written Al-Huzaimi, Al-Hazimi).
 
@@ -34,9 +34,9 @@ Long-form #2, the trial video. A content breakdown and evidence check in the Him
 
 The outline's Ch.1 and Ch.2 are merged into one chapter: apart, each ran about 1:10, under the 90-second card spacing. At your clone's measured pace on Hidden Third (about 163 wpm) the raw speech is about 11:00; breath room after claims brings it to 12:15–13:15 (question 3).
 
-## Script v1 (1,782 words, 10,684 characters, about 13 min)
+## Script v2 (1,793 words, 10,743 characters; 10:53 with the chapter cards)
 
-Tags are the only direction: one entry tag per take that repeats the previous take's exit, and gradual tags on the transition lines. No whisper, no excitement spikes, one soft chuckle (ch04), `[pause]` once before the twist (ch02). Natural-speech habits are kept light so the flow comes first: one "um", two small-word repeats ("that's, that's", "the the"), one "you know", one doubled word ("very, very"), one acted-out thought, one "honestly". "Finjan" and "Al-Huzaimi" are spelled for the voice; captions and cards show "Fnjan" and "Alhozaiemy".
+v1 with Asad's three fixes (9 Dec): (1) the training line now cites the same 1999 paper's training study (people trained in logic judged their own scores better), placed before the 2012 review, which stays a link, not a cause; (2) the 1:27 line is the verbatim caption, "Divorce and remarriage are easier than fixing the current relationship."; (3) on screen the names are Fnjan and Yasser Alhozaiemy (Finjan / Al-Huzaimi in the script are pronunciation only). The fifth kind of relationship is said as his warning ("And the fifth is a warning: …"), with no unverified label. v1 stays in git history (commit 8c0749d).
 
 ```
 ## ch00 · Cold open
@@ -99,11 +99,11 @@ Here's what Kruger and Dunning actually found in 1999. In one of their tests, a 
 
 So yes, the lowest scorers overestimated themselves the most. That part holds up. But the study never measured a crash at all, and the tests covered specific skills, not general intelligence. Researchers still argue about how much of the effect is self-awareness and how much is just statistics.
 
+That same 1999 study has one more finding. When people were trained in logic, they got better at judging their own scores. Which fits his advice. The more skills you have, he says, the more you're needed... and the more independent you are.
+
 [sober but fair] So his three lines still work as a check on yourself. Just without the dramatic curve.
 
 And on self-contempt, the evidence leans his way. A 2012 review of 14 studies found that people who are kinder to themselves tend to report less depression, anxiety and stress. It's a strong link. But it's a link. It doesn't show which one causes the other.
-
-And when people in that study were trained in the skill, they got better at judging themselves. Which fits his advice. The more skills you have, he says, the more you're needed... and the more independent you are.
 
 ## ch03 · Sword and sheath
 
@@ -129,7 +129,7 @@ And that word, contractually, is where he thinks modern life starts to go wrong.
 
 The first trap he names is relationships turning into contracts. I did this, so you owe me that. He describes it as a legal agreement... with no humanity in it.
 
-The second is replacing people instead of repairing things with them. Someone lets you down once, and you just, you know, mute them and move on. In his words: "Replacing relationships is quicker than repairing them."
+The second is replacing people instead of repairing things with them. Someone lets you down once, and you just, you know, mute them and move on. His example is marriage: "Divorce and remarriage are easier than fixing the current relationship."
 
 [a little rueful] And the third one is, honestly, a bit uncomfortable. He says the modern person is like a balloon. To stay up, you need air from outside. Likes, praise, people telling you you're doing fine. And those balloons, he says, drift toward a needle factory. [chuckles softly] Because whoever can blow you up... can also pop you.
 
@@ -151,7 +151,7 @@ A sickening one, where you're asked to give much more than you get.
 
 A dead one. He calls it the tree relationship. Two people side by side, no fights, no demands, and no warmth. His example is a married couple, each busy with their own career, living like it's a rental house they expect to leave.
 
-And the fifth, deadly: any relationship that doesn't please Allah. In his view, that kind can ruin a life.
+And the fifth is a warning: any relationship that doesn't please Allah. In his view, that kind can ruin a life.
 
 That's his framework, not a medical diagnosis. But he adds three warning signs that you're not just close to someone, you're over-attached. You think about them all the time when they're gone. You're fixated on them when they're there. And you're possessive. If all three show up, he says, that's a problem. And he asks: are you giving because you love them... or to make them love you?
 
@@ -185,6 +185,12 @@ Comment the word SCORE with both numbers, before and after. Like, six, then seve
 
 Most of your suffering might come from people. [softly] So might most of your happiness.
 ```
+
+## Voice (generated 9 Dec 2026)
+
+Seven takes, one per chapter, one generation each (`generations_count: 1`), Eleven v4, the Instant clone "Asad Mehdi" (`GikVzLs4gqx07FuQ5OmI`; the Professional clone is not fine-tuned), no voice settings. Flow `UTzvxOIvG7uUBmouqRA9`; generations ch00 `qRGSXuxNaWooeuFxUywS`, ch01 `ErEZvF6agDgaaIy21bJE`, ch02 `H9xjqD2YRmq0TEQrvq6H`, ch03 `CyGl2MdAhycceUFIPttg`, ch04 `q8BBOwTIBcQpJPTnl4oW`, ch05 `KzLIvj6tyDq4lOeL9r2h`, ch06 `SM37raAjMQQi4TUwG4yA`. 10,743 credits (the quote was about 10,700; the stop line was 11,500). Asad downloaded the takes from the flow (the workspace can't reach elevenlabsusercontent.com), checked them (complete, the three fixes in the audio, the expression chain as mapped) and supplied them; the build uses those files unchanged.
+
+Pace: the takes run 160–185 wpm, so the video is 10:53, not about 13 min. Asad's call (9 Dec): keep the takes as they are, add the breath room only at the chapter joins, hold shots at 4 s+.
 
 ## Expression map (filled, per VOICE-FLOW-DIRECTION.md)
 
@@ -245,16 +251,16 @@ No conflict below has been resolved by editing a permanent file. Where the trial
 
 ## Fact check
 
-Episode lines were checked against the English subtitle transcript (youtube2text.diguardia.org/v/pJ0auP7dbcY, auto-generated; the ledger's reference). YouTube's own caption track could not be opened from here (bot check). **V** = said word for word in the voice; **P** = paraphrase, said as "he says" / "he describes".
+Episode lines were first checked against an auto-generated transcript (youtube2text.diguardia.org); Asad's stage-2 pack then checked every quoted line against the episode's own human-translated English captions ("Translated by Latifa Alharbi") and the episode page (`youtube-episode-page.pdf`), and the rows below carry those results. **V** = said word for word in the voice; **P** = paraphrase, said as "he says" / "he describes".
 
 | Script says | The source says | Source | Type |
 |---|---|---|---|
 | "one of the first things a relationship coach says" | 6:29 "Most people's suffering is caused by other people." Host intro: a certified relationship coach | Episode 6:29, 0:40–1:20 | P |
 | "a Saudi podcast hosted by Abdulrahman Abumalih" | Thmanyah, Abdulrahman Abumalih, Yasser Alhozaiemy (all Saudi Arabia), Riyadh | [Guinness](https://guinnessworldrecords.com/world-records/763042-most-viewed-podcast-episode-on-youtube) | |
-| "more than 160 million views on YouTube" | 167,634,561 views as displayed 9 Dec 2026 ~03:34 GMT (Muse check); Guinness verified 110,789,073 on 20 Aug 2024 | Ledger; Guinness | Card shows the dated count |
+| "more than 160 million views on YouTube" | 167,636,575 views on the episode page, 9 Dec 2026 ~04:18 GMT (stage-2 capture; 167,634,561 at 03:34); Guinness verified 110,789,073 on 20 Aug 2024 | Episode page; Guinness | Card counts to 167,636,575, "CHECKED 9 DEC 2026" |
 | "every relationship, he says, is driven by need. It's a rule." | 0:00 "All relationships are driven by need; it is a rule" | Episode 0:00 | P |
 | "Most people's suffering is caused by other people." | Same words | Episode 6:29 | V |
-| "He says the pillars are four… first two… other two run through the rest" | 9:06 "The pillars are four: First, the relationship with Allah SWT"; 9:59 "The next pillar is the relationship with oneself." Pillars 3–4 aren't named in the English subtitles; the host's intro lists relationships with others, and the intro previews relations between men and women | Episode 0:40–1:20, 9:06, 9:59 | P · **gap** (question 5) |
+| "He says the pillars are four… first two… other two run through the rest" | 9:06 "The pillars are four: First, the relationship with Allah SWT"; 9:59 "The next pillar is the relationship with oneself." Pillars 3–4 aren't named in the English subtitles; the host's intro lists relationships with others, and the intro previews relations between men and women | Episode 9:00, 9:30, 9:59, 26:21; host intro 2:12 ("…then the one between both genders") | P · confirmed (stage 2) |
 | "the first one affects all the others" | 9:24 "The relationship with Allah, the creator, affects the relationships with his creations." | Episode 9:24 | P |
 | "What would change if no one were watching?" … "in the presence of the watchful" | 10:16 "what if there was no god?"; 10:36 "the way I treat you will be different in the presence of the watchful." | Episode 10:16–10:36 | P, with the 5-word phrase V |
 | Patience, holding back anger, forgiving; the Hereafter and envy | 11:10 "being aware of this watchful presence will make us more forgiving"; 11:41 "I show patience, endure, repress my anger, forgive"; the Hereafter reduces envy and grudges | Episode 11:10–11:41 | P |
@@ -263,9 +269,10 @@ Episode lines were checked against the English subtitle transcript (youtube2text
 | Confidence / arrogance / self-contempt definitions | 33:33 "Confidence is believing in the ability while having it."; 34:22 "Arrogance is believing in a non-existing ability."; 34:54 "Not believing in the ability while having it." | Episode | P (plain-English) |
 | The famous curve isn't in the original study | The 1999 paper reports quartile comparisons of actual vs perceived percentile; no peak-and-valley curve | [Kruger & Dunning 1999](https://pubmed.ncbi.nlm.nih.gov/10626367/) | |
 | Logic test: bottom quarter 12th, guessed 62nd; top quarter 86th, guessed 68th | Study 2: bottom quartile "scored at the 12th percentile on average", score estimated "at the 62nd"; top quartile "86th percentile, they estimated it to be at the 68th" | [Kruger & Dunning 1999, Study 2](https://Www.Gwern.net/doc/psychology/1999-kruger.pdf) | |
+| On-screen chart: the two middle quarters (not said in the voice) | Figure 2, Study 2: actual ≈ 33rd and 56th, perceived test score ≈ 64th and 53rd, measured from the figure's pixels at 432 dpi (stage 2 read them by eye as ≈ 32/57 and ≈ 63/55); the ends are the paper's text | [Kruger & Dunning 1999, Figure 2](https://pubmed.ncbi.nlm.nih.gov/10626367/) | chart labelled "REDRAWN FROM FIGURE 2" |
 | Tests were specific skills | "tests of humor, grammar, and logic" | Abstract | |
 | Researchers still argue: self-awareness vs statistics | e.g. Krajc & Ortmann 2008, "Are the unskilled really that unaware? An alternative explanation" | [Dunning lab's own list](https://sites.lsa.umich.edu/sasi/dunning-kruger-university/for-researchers/) | |
-| Trained people got better at judging themselves | "improving the skills of participants… helped them recognize the limitations of their abilities" | Abstract | |
+| "That same 1999 study… When people were trained in logic, they got better at judging their own scores." | Study 4: training in logical reasoning improved participants' self-assessment; abstract: "improving the skills of participants… helped them recognize the limitations of their abilities" | [Kruger & Dunning 1999](https://pubmed.ncbi.nlm.nih.gov/10626367/) | fix 1 |
 | 2012 review of 14 studies: kinder to themselves, less depression, anxiety and stress; a link, not a cause | 20 samples from 14 studies; r = −0.54 (95% CI −0.57 to −0.51) between self-compassion and psychopathology; correlational | [MacBeth & Gumley 2012](https://pubmed.ncbi.nlm.nih.gov/22796446/) | |
 | "The more skills you have… the more you're needed… and the more independent you are." | 21:49 "the more skills you have, the more you'll be needed. Also, the more independent you are." | Episode 21:49 | P |
 | Sword and sheath: strength draws the line; a sword with no sheath is violence; a sheath with no sword is weakness | 5:37 sword, scabbard and shield; 6:14 "deal with using your sword to draw a line they won't cross"; 6:18 "having a sword without a scabbard is violence" | Episode 5:37–6:18 | P (subtitles say "scabbard") |
@@ -275,12 +282,12 @@ Episode lines were checked against the English subtitle transcript (youtube2text
 | A space between what someone does and your reaction: interpretation | 1:54:46 "There is a space between actions and reactions called interpretation" | Episode | P |
 | "You treat me contractually, but I treat you with goodwill." | Same words | Episode 1:46:21 | V |
 | Relationships turning into contracts; a legal agreement with no humanity | 1:12:13–1:12:21 (subtitle wording "a terrific legal agreement that lacks humanity", likely a translation slip, so not quoted) | Episode | P |
-| "Replacing relationships is quicker than repairing them." | Same words | Episode 1:27:17 | V |
+| "Divorce and remarriage are easier than fixing the current relationship." | Same words (human-translated caption; 1:27:05 contrasts repairing with replacing) | Episode 1:27:15–1:27:17 | V · fix 2 |
 | The balloon and the needle factory | 47:22 | Episode | P |
 | The more we live as separate individuals, the less safe we feel (his cultural argument) | 1:01:47 "Freedom and relativism made the way for individualism"; 1:02:46 "Freedom and safety are opposites." | Episode | P |
-| Five kinds: living, sick, sickening, dead (tree), deadly | 2:05:24 living, "nurtured by commitment, obligations, kindness, justice, and forgiveness"; 2:05:46 sick, "about avoiding blame"; 2:06:09 sickening, "demanded to give more than what you receive"; 2:06:56–2:07:43 dead, "the tree relationship", spouses each busy with a career, "like living in a rental house"; 2:09:23–2:09:42 "any relationship that doesn't please Allah… a dead relationship" (subtitles use "dead" for both) | Episode | P · **gap** on the label "deadly" (question 5) |
+| Five kinds: living, sick, sickening, dead (tree), and the fifth said as "a warning" | 2:05:24 living, "nurtured by commitment, obligations, kindness, justice, and forgiveness"; 2:05:46 sick, "about avoiding blame"; 2:06:09 sickening, "demanded to give more than what you receive"; 2:06:56–2:07:43 dead, "the tree relationship", spouses each busy with a career, "like living in a rental house"; 2:09:23–2:09:42 "any relationship that doesn't please Allah… a dead relationship" (subtitles use "dead" for both) | Episode 2:05:17 (five types), 2:05:24–2:09:42 | P · no label for the fifth (the English captions give none) |
 | Three signs of over-attachment; giving to love or to be loved | 2:32:07; 2:32:29 "Thinking of them in their absence"; 2:32:34 "Focusing on them in their presence"; 2:32:37 "Being possessive of them" | Episode | P |
-| Host cites a health ministry: long-term solitude, a main reason for depression | "The ministry of health stated that one of the main reasons for depression is long-term solitude." | Episode 0:40–1:20 | P |
+| Host cites a health ministry: long-term solitude, a main reason for depression | "The ministry of health stated that one of the main reasons for depression is long-term solitude." | Episode 0:48 (stage 2) | P |
 | Often-lonely adults: 2.33 times the odds of later depression; association; either direction | Pooled adjusted OR 2.33 (95% CI 1.62–3.34) for new-onset depression, often lonely vs not often lonely, general population; heterogeneity; "causality… could be in either direction or both" | [Mann et al. 2022](https://pubmed.ncbi.nlm.nih.gov/35583561/) | |
 | 2010: 148 studies, more than 300,000 people, 7.5 years on average; 50% higher odds of survival; observational | 148 studies, 308,849 participants; OR 1.50 (95% CI 1.42–1.59), "a 50% increased likelihood of survival"; mean follow-up 7.5 years | [Holt-Lunstad, Smith & Layton 2010](https://pmc.ncbi.nlm.nih.gov/articles/PMC2910600/) | |
 | "Retain with honor, or separate with grace." | 2:01:33 "Retain with honor or separate with grace" | Episode | V |

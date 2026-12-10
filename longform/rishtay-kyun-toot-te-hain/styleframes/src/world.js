@@ -100,7 +100,7 @@ export const CRACKS = [
   { seed: 53, th: 1.45, len: 0.20, dir: -0.9, y0: 0.18 },  // khamoshi: low hairline
 ];
 // state: cracks = how many cracks show; gold = how many are repaired with gold; travel = 0..1 gold light along the first raw crack
-export function buildCup(scene, { cracks = 1, gold = 0, travel = 0, steam = true, chai = true } = {}) {
+export function buildCup(scene, { cracks = 1, gold = 0, travel = 0, steam = true, chai = true, grow = 1 } = {}) {
   const g = new THREE.Group();
   const porcelain = new THREE.MeshPhysicalMaterial({ color: "#f3eee6", roughness: 0.22, clearcoat: 0.9, clearcoatRoughness: 0.12, sheen: 0.2, sheenColor: new THREE.Color("#fff6ea") });
   const goldMat = new THREE.MeshStandardMaterial({ color: GOLD, metalness: 1, roughness: 0.22, emissive: GOLD, emissiveIntensity: 0.55 });
@@ -137,7 +137,12 @@ export function buildCup(scene, { cracks = 1, gold = 0, travel = 0, steam = true
     if (i < gold) {
       g.add(tubeAlong(p3, 0.0042, goldMat)); g.add(tubeAlong(branch, 0.003, goldMat));
     } else {
-      g.add(tubeAlong(p3, 0.0016, crackMat)); g.add(tubeAlong(branch, 0.0012, crackMat));
+      const last = i === cracks - 1 && grow < 1;
+      if (!last) { g.add(tubeAlong(p3, 0.0016, crackMat)); g.add(tubeAlong(branch, 0.0012, crackMat)); }
+      else {
+        if (grow > 0.02) g.add(tubeAlong(p3, 0.0016, crackMat, Math.min(1, grow / 0.75)));
+        if (grow > 0.5) g.add(tubeAlong(branch, 0.0012, crackMat, Math.min(1, (grow - 0.5) / 0.5)));
+      }
       if (i === gold && travel > 0) {
         g.add(tubeAlong(p3, 0.0036, goldMat, travel));
         const head = p3[Math.max(1, Math.round(p3.length * travel)) - 1];
@@ -151,7 +156,7 @@ export function buildCup(scene, { cracks = 1, gold = 0, travel = 0, steam = true
   saucer.position.y = -0.02; g.add(saucer);
   const srim = new THREE.Mesh(new THREE.TorusGeometry(0.822, 0.006, 10, 200), goldDim); srim.rotation.x = Math.PI / 2; srim.position.y = 0.128; g.add(srim);
   g.children.forEach(m => { if (m !== saucer && m !== srim) m.position.y += 0.035; });
-  if (steam) g.add(makeSteam(CUP.h + 0.1));
+  if (steam) { const sg = makeSteam(CUP.h + 0.1); g.add(sg); g.userData.steam = sg; }
   scene.add(g);
   return g;
 }
@@ -166,10 +171,15 @@ function makeSteam(y0) {
       c.strokeStyle = gr; c.lineWidth = 26 - k * 6; c.filter = "blur(10px)"; c.stroke();
     }
   });
+  tex.wrapT = THREE.RepeatWrapping; tex.wrapS = THREE.ClampToEdgeWrapping;
+  const ms = [];
   for (let i = 0; i < 3; i++) {
-    const m = new THREE.Mesh(new THREE.PlaneGeometry(0.5, 0.62), new THREE.MeshBasicMaterial({ map: tex, transparent: true, opacity: 0.13 - i * 0.03, depthWrite: false, blending: THREE.AdditiveBlending, fog: false }));
-    m.position.set(-0.08 + i * 0.08, y0 + 0.28 + i * 0.04, 0.05 - i * 0.04); m.rotation.z = (i - 1) * 0.16; grp.add(m);
+    const mt = tex.clone(); mt.wrapT = THREE.RepeatWrapping; mt.needsUpdate = true;
+    const m = new THREE.Mesh(new THREE.PlaneGeometry(0.5, 0.62), new THREE.MeshBasicMaterial({ map: mt, transparent: true, opacity: 0.13 - i * 0.03, depthWrite: false, blending: THREE.AdditiveBlending, fog: false }));
+    m.position.set(-0.08 + i * 0.08, y0 + 0.28 + i * 0.04, 0.05 - i * 0.04); m.rotation.z = (i - 1) * 0.16; grp.add(m); ms.push([m, mt, m.position.x, 0.13 - i * 0.03]);
   }
+  // st (seconds): the wisps scroll upward and sway, so steam moves in every frame of a sequence
+  grp.userData.tick = (st, amt = 1) => ms.forEach(([m, mt, x0, o0], i) => { mt.offset.y = -st * (0.10 + i * 0.03); m.position.x = x0 + Math.sin(st * 0.7 + i * 2.1) * 0.03; m.material.opacity = amt * o0 * (0.8 + 0.2 * Math.sin(st * 1.3 + i)); });
   return grp;
 }
 export function woodTable(scene, size = 40, tone = "#2a1a10") {

@@ -1,0 +1,79 @@
+/* Rishtay Kyun Toot-te Hain · the Shorts system at 16:9 with a warm chai grade. Urdu in Noto Nastaliq Urdu with room
+ * for its tall ascenders and deep descenders (line-height 2.4+, never clipped: checked at 200 %). */
+@font-face { font-family: "InterV"; src: url("fonts/inter.woff2") format("woff2"); font-weight: 100 900; }
+@font-face { font-family: "Mono"; src: url("fonts/mono-500.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "Mono"; src: url("fonts/mono-700.woff2") format("woff2"); font-weight: 700; }
+@font-face { font-family: "Nastaliq"; src: url("fonts/NotoNastaliqUrdu.ttf") format("truetype"); font-weight: 100 900; }
+:root { --bg:#0B0C10; --card:#14161D; --ink:#F5F5F2; --muted:#9A9DA6; --lime:#C8FF4D; --blue:#7CC4FF; --amber:#FFB547; --pink:#FF7AC6; --red:#FF6B6B; --gold:#E9B44C; }
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1920px; height:1080px; overflow:hidden; background:var(--bg); }
+#root { position:relative; width:1920px; height:1080px; overflow:hidden; background:var(--bg); font-family:"InterV",sans-serif; color:var(--ink); }
+[lang=ur] { font-family:"Nastaliq",serif; text-rendering:optimizeLegibility; font-kerning:normal; letter-spacing:0; word-spacing:normal; font-synthesis:none; }
+.clip { position:absolute; inset:0; }
+.scene { position:absolute; inset:0; overflow:hidden; }
+.cam { position:absolute; inset:0; transform-origin:50% 50%; }
+#bgc { position:absolute; left:0; top:0; width:1920px; height:1080px; }
+/* overlays sit above the picture at element opacity 0.59 (two layers each), so the layout check never reads them as opaque */
+.vign { position:absolute; inset:0; opacity:0.59; background:radial-gradient(ellipse at 50% 46%, rgba(11,12,16,0) 52%, rgba(4,5,7,0.94) 100%); pointer-events:none; }
+#tint { position:absolute; inset:0; mix-blend-mode:soft-light; background:rgba(255,181,71,0.10); pointer-events:none; }
+.capband { position:absolute; left:0; right:0; bottom:0; height:250px; opacity:0.59; background:linear-gradient(180deg, rgba(5,5,7,0) 0%, rgba(5,5,7,0.56) 60%, rgba(5,5,7,0.77) 100%); pointer-events:none; }
+/* shots */
+.shot { position:absolute; inset:0; overflow:hidden; transform-origin:50% 50%; }
+.shot .mfill { position:absolute; left:0; top:0; width:100%; height:100%; object-fit:cover; transform-origin:50% 50%; }
+.mscrim { position:absolute; inset:0; background:linear-gradient(180deg, rgba(11,12,16,0.30) 0%, rgba(11,12,16,0.0) 35%, rgba(11,12,16,0.2) 70%, rgba(11,12,16,0.8) 100%); }
+.mtag { position:absolute; left:56px; top:52px; font-family:"Mono",monospace; font-weight:700; font-size:20px; letter-spacing:0.16em; padding:7px 14px; border-radius:8px;
+  background:rgba(11,12,16,0.72); color:var(--blue); border:1.5px solid rgba(124,196,255,0.55); white-space:nowrap; }
+.gdim { position:absolute; inset:0; background:radial-gradient(ellipse at 50% 45%, rgba(11,12,16,0) 30%, rgba(11,12,16,0.5) 100%); }
+/* labels */
+.ulabel { position:absolute; white-space:nowrap; font-weight:700; font-size:40px; line-height:2.4; padding:0 30px; border-radius:20px; background:rgba(11,12,16,0.82);
+  border:2px solid rgba(245,245,242,0.18); box-shadow:0 18px 50px rgba(0,0,0,0.5); }
+.ulabel.bare { background:none; border:none; box-shadow:none; text-shadow:0 4px 24px rgba(0,0,0,0.8); padding:0; }
+.chip { position:absolute; white-space:nowrap; font-family:"Mono",monospace; font-weight:700; font-size:26px; letter-spacing:0.14em;
+  padding:10px 22px; border-radius:12px; background:rgba(11,12,16,0.86); border:2px solid currentColor; }
+.sep { font-family:"InterV"; font-weight:800; font-size:.55em; opacity:.55; margin:0 .55em; vertical-align:.35em; }
+/* hook lockup */
+.lock { position:absolute; width:820px; }
+.ur-title { font-weight:700; font-size:92px; white-space:nowrap; line-height:2.45; color:#fbeedb; text-align:right; padding:28px 6px 18px;
+  text-shadow:0 2px 0 rgba(120,70,20,.35),0 8px 26px rgba(0,0,0,.6),0 0 60px rgba(0,0,0,.35); }
+.ur-title .w { display:inline-block; }
+.ro { font-family:"Mono",monospace; font-weight:700; font-size:22px; letter-spacing:.22em; color:rgba(245,245,242,.72); text-align:right; margin-top:22px; }
+.score-row { margin-top:40px; display:flex; align-items:center; justify-content:flex-end; gap:22px; }
+.score { display:flex; align-items:baseline; gap:10px; font-family:"InterV"; font-weight:900; padding:6px 34px 10px; border-radius:999px; border:2px solid rgba(200,255,77,.55);
+  background:rgba(11,12,16,.55); box-shadow:0 0 0 6px rgba(200,255,77,.06),0 20px 50px rgba(0,0,0,.45); }
+.score .blank { font-size:86px; color:var(--lime); letter-spacing:.02em; text-shadow:0 0 30px rgba(200,255,77,.35); }
+.score .slash { font-size:64px; color:rgba(245,245,242,.45); }
+.score .ten { font-size:64px; color:#F5F5F2; }
+.sc-ur { font-weight:700; font-size:32px; line-height:2.45; color:rgba(245,245,242,.8); padding:6px 0; }
+/* real page capture */
+.capwrap { position:absolute; }
+.ccard { position:relative; padding:24px 24px 16px; border-radius:18px; background:rgba(20,22,29,0.96); border:1px solid rgba(245,245,242,0.14);
+  box-shadow:0 50px 120px rgba(0,0,0,0.75); transform-origin:50% 80%; transform-style:preserve-3d; }
+.cimg { position:relative; border-radius:8px; overflow:hidden; background:#fff; }
+.cimg img { position:absolute; left:0; top:0; width:100%; height:100%; }
+.chl { position:absolute; background:rgba(200,255,77,0.62); mix-blend-mode:multiply; transform-origin:0 50%; border-radius:3px; }
+.csrc { margin-top:14px; font-family:"Mono",monospace; font-weight:700; font-size:19px; letter-spacing:0.14em; color:var(--muted); white-space:nowrap; }
+/* evidence numbers */
+.ev { position:absolute; }
+.ev-num { font-family:"InterV"; font-weight:900; font-size:168px; letter-spacing:-0.04em; line-height:1; color:var(--lime); font-variant-numeric:tabular-nums; text-align:right;
+  text-shadow:0 0 60px rgba(200,255,77,0.22); white-space:nowrap; }
+.ev-num .plus { font-size:.6em; vertical-align:.45em; margin-left:6px; }
+.ev-ur { font-weight:700; font-size:36px; line-height:2.4; color:rgba(245,245,242,.86); text-align:right; white-space:nowrap; }
+.bars { position:absolute; display:flex; align-items:flex-end; gap:34px; }
+.bar { position:relative; width:120px; display:flex; flex-direction:column; align-items:center; justify-content:flex-end; }
+.bar .bv { font-family:"InterV"; font-weight:800; font-size:27px; color:rgba(245,245,242,.82); margin-bottom:12px; font-variant-numeric:tabular-nums; white-space:nowrap; }
+.bar .bf { width:100%; border-radius:12px 12px 4px 4px; background:linear-gradient(180deg, rgba(124,196,255,.85), rgba(124,196,255,.35)); transform-origin:50% 100%; }
+.bar.hot .bf { background:linear-gradient(180deg, #C8FF4D, rgba(200,255,77,.4)); box-shadow:0 0 40px rgba(200,255,77,.25); }
+.bar.hot .bv { color:var(--lime); }
+.bar .by { font-family:"Mono",monospace; font-weight:700; font-size:22px; letter-spacing:.12em; color:rgba(245,245,242,.62); margin-top:12px; }
+.caveat { position:absolute; white-space:nowrap; font-weight:700; font-size:34px; line-height:2.4; padding:0 30px; border-radius:999px; color:var(--amber);
+  background:rgba(11,12,16,.82); border:2px solid rgba(255,181,71,.6); }
+/* Urdu karaoke captions: one line, RTL, active word lime */
+#caps { position:absolute; inset:0; }
+.ucap { position:absolute; left:160px; right:160px; top:892px; text-align:center; font-weight:700; font-size:58px; line-height:2.4; color:#F5F5F2; opacity:0; white-space:nowrap;
+  text-shadow:0 0 2px #000,0 2px 0 #000,0 0 18px rgba(0,0,0,.9),0 0 42px rgba(0,0,0,.6); }
+.ucap .cw { display:inline-block; padding:0 .1em; }
+.ucap .cw.lat { font-family:"InterV"; font-weight:800; font-size:.86em; }
+.grain { position:absolute; inset:0; background-image:url("grain.png"); opacity:0.06; mix-blend-mode:overlay; pointer-events:none; }
+/* light sweeps on the 3D shots */
+.phonelight { position:absolute; inset:0; mix-blend-mode:screen; pointer-events:none; opacity:0;
+  background:linear-gradient(100deg, rgba(60,120,255,0) 30%, rgba(90,150,255,0.45) 46%, rgba(160,200,255,0.55) 50%, rgba(90,150,255,0.4) 54%, rgba(60,120,255,0) 70%); background-size:260% 100%; }

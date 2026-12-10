@@ -107,7 +107,7 @@ function split() {
   const cam = new THREE.PerspectiveCamera(34, W / H, 0.1, 60); cam.position.set(0.15, 1.75, 4.9); cam.lookAt(0.05, 0.62, 0);
   cam.setViewOffset(W * 2, H, W, 0, W, H); // right half of a double-wide frame
   // shift so the room centres in the right half
-  cam.setViewOffset(W, H, -W * 0.25, 0, W, H);
+  if (!window.__ROOM_ONLY) cam.setViewOffset(W, H, -W * 0.25, 0, W, H);
   const floor = woodTable(scene, 14, "#2a2420");
   const wallM = new THREE.MeshStandardMaterial({ color: "#2b3138", roughness: 0.95 });
   const back = new THREE.Mesh(new THREE.PlaneGeometry(14, 6), wallM); back.position.set(0, 3, -1.6); back.receiveShadow = true; scene.add(back);
@@ -130,6 +130,7 @@ function split() {
   scene.add(new THREE.HemisphereLight("#a9bad2", "#120e0a", 0.42));
   const key = new THREE.SpotLight("#ffe7c9", 14, 0, 0.5, 0.8, 1.6); key.position.set(-1.5, 3.4, 2.6); key.target.position.set(0, 0.5, 0); key.castShadow = true; key.shadow.mapSize.set(2048, 2048); scene.add(key, key.target);
   const c = compose(r, scene, cam, W, H, { s: 0.32, r: 0.4, t: 0.97 }); c.render();
+  if (window.__ROOM_ONLY) { done(); return; }
   overlay(`
     <div class="reel-side">
       <div class="reel-amb"></div>
@@ -161,4 +162,46 @@ function split() {
 }
 
 const F = { hook, evidence, house, split, recap };
+
+// ---------- plates for the build: 3D stills with no overlay, animated in HyperFrames with camera moves ----------
+// #plate?k=cup&c=1&g=0&tr=0&cam=hero|center|close|left|top&warm=1   ·   k=room (the real room)   ·   k=evblur (evidence backdrop)
+const CAMS = {
+  hero: [[-0.55, 1.22, 3.55], [-0.62, 0.5, 0], 28],
+  center: [[0.05, 1.08, 3.05], [0.05, 0.47, 0.1], 28],
+  close: [[0.22, 0.86, 1.72], [0.05, 0.44, 0.1], 30],
+  left: [[0.72, 1.22, 3.55], [0.8, 0.5, 0], 28],
+  low: [[-0.2, 0.62, 2.4], [0.02, 0.5, 0.1], 30],
+};
+function plate() {
+  const q = new URLSearchParams(location.search); const k = q.get("k") || "cup";
+  if (k === "room") return plateRoom(k, q);
+  const num = (n, d) => (q.get(n) == null ? d : +q.get(n));
+  const scene = new THREE.Scene(); scene.background = new THREE.Color("#080605");
+  const r = makeRenderer(W, H); r.toneMappingExposure = num("exp", 1.1); envFor(r, scene, 0.34);
+  const C = CAMS[q.get("cam") || "hero"];
+  const cam = new THREE.PerspectiveCamera(C[2], W / H, 0.1, 60); scene.fog = new THREE.Fog("#080605", 5.5, 13);
+  woodTable(scene);
+  const warm = num("warm", 1);
+  bokeh(scene, 30, 3 + num("seed", 0), { x: [-6, 4], y: [0.8, 3.4], z: [-9, -5], s: [0.25, 0.9] }, warm > 1.05 ? ["#ffb35c", "#ffd48f", "#ffc070", "#fff0cc"] : ["#ffb35c", "#ffcf8a", "#ff9a4a", "#ffe2b5"]);
+  cupLights(scene, warm);
+  const c = compose(r, scene, cam, W, H, { s: num("bl", 0.42), r: 0.45, t: 0.9 });
+  let cup = null, key = "";
+  // one frame from explicit params: c cracks, g gold, grow (last raw crack 0..1), tr (gold travel), orb (deg), dz (dolly), st (steam seconds), sa (steam amount), exp
+  window.SETP = (o) => {
+    const P = Object.assign({ c: num("c", 0), g: num("g", 0), grow: num("grow", 1), tr: num("tr", 0), orb: num("orb", 0), dz: num("dz", 1), st: 0, sa: num("sa", 1), exp: num("exp", 1.1) }, o || {});
+    const kk = [P.c, P.g, (+P.grow).toFixed(3), (+P.tr).toFixed(3)].join("/");
+    if (kk !== key) { if (cup) scene.remove(cup); cup = buildCup(scene, { cracks: P.c, gold: P.g, travel: P.tr, steam: P.sa > 0, grow: P.grow }); cup.position.set(0.05, 0, 0.1); cup.rotation.y = 0.05; key = kk; }
+    if (cup.userData.steam) cup.userData.steam.userData.tick(P.st, P.sa);
+    r.toneMappingExposure = P.exp;
+    const orb = P.orb * Math.PI / 180, L = new THREE.Vector3(...C[1]), P0 = new THREE.Vector3(...C[0]).sub(L);
+    const pos = new THREE.Vector3(P0.x * Math.cos(orb) + P0.z * Math.sin(orb), P0.y, -P0.x * Math.sin(orb) + P0.z * Math.cos(orb)).multiplyScalar(P.dz).add(L);
+    cam.position.copy(pos); cam.lookAt(L); c.render();
+  };
+  window.SETP({});
+  done();
+}
+function plateRoom(k, q) {
+  window.__ROOM_ONLY = true; split();
+}
+F.plate = plate;
 window.addEventListener("load", () => { const k = (location.hash || "#hook").slice(1); try { F[k](); } catch (e) { document.title = "ERR " + e.message; console.error(e); window.READY = "error:" + e.message; } });

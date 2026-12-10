@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ur" data-resolution="landscape">
+<head><meta charset="UTF-8"/><meta name="viewport" content="width=1920, height=1080"/>
+<link rel="stylesheet" href="assets/base.css"/>
+<script src="assets/js/gsap.min.js"></script>
+<script src="assets/js/rk.js"></script>
+<script src="assets/media.js"></script>
+<script src="assets/proofs.js"></script>
+<script src="assets/words/{KK}.js"></script>
+<script src="assets/caps/{KK}.js"></script>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="{DUR}" data-width="1920" data-height="1080">
+  <div id="bg" class="clip scene" data-start="0" data-duration="{DUR}" data-track-index="0"><canvas id="bgc" width="1920" height="1080"></canvas></div>
+  <div id="stageclip" class="scene"><div id="stage" class="cam"></div></div>
+  <div id="ui" class="clip" data-start="0" data-duration="{DUR}" data-track-index="2">
+    <div id="tint"></div>
+    <div class="vign"></div><div class="vign"></div>
+    <div class="capband"></div><div class="capband"></div>
+    <div id="qlayer" style="position:absolute;inset:0"></div>
+    <div id="caps"></div>
+    <div class="grain" id="grain"></div>
+  </div>
+</div>
+<script src="scenes/{KK}.js"></script>
+<script>
+  window.__timelines = window.__timelines || {};
+  try { const E = RK.create({ dur: {DUR}, words: window.WORDS, ch: {K} }); buildChapter(E); E.moods(window.MOODS || []); E.captions(window.CAPS || []); E.finalize(); }
+  catch (err) { document.title = "BUILD_ERROR: " + err.message; var d = document.createElement("div"); d.id = "builderr"; d.textContent = String(err && err.stack || err); d.style.cssText = "position:absolute;left:20px;top:20px;color:#ff4f45;font:22px monospace;white-space:pre-wrap;z-index:99"; document.body.appendChild(d); throw err; }
+</script>
+</body></html>

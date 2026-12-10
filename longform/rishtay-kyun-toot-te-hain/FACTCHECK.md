@@ -39,3 +39,10 @@ Checked 9–10 Dec 2026 against the pages linked below (each opened, not a searc
 ## Claims that are the narration's view (said as view, no number)
 
 T06 "sawal yeh ban jata hai ke jeetega kaun"; T07 ana and mohabbat's ledgers; T13 the reel comparison; T17 "jawab ghar ki deewaron mein nahi"; T21 "Mera khayal hai, aksar larai rishta nahi torti. Larai ke baad ki khamoshi torti hai" (hedged); T22–T24 the three habits (practical advice; only the soft-start link to L5 is research).
+
+## Stage-2 build notes (10 Dec, overnight)
+
+- **L1 card date:** the capture in the stage-2 pack shows the byline date **June 18, 2025** (Khalid Rasheed). The evidence card uses 18 JUN 2025; the capture's masthead date line (the day it was captured, 10 Dec 2026) is cropped out so it can't be read as the story date.
+- **L7 (T12) on screen:** the real page shown is Express Tribune, Qaiser Shirazi, **5 Apr 2025** (Rawalpindi family courts): "Family law advocates cited the rise in social media use Facebook, Instagram, TikTok, Messenger, and YouTube as a major contributing factor…". It supports the platforms being named as reasons in Rawalpindi court reporting. "Raat bhar ki chatting" rests on the 1 Oct 2026 report (P6), which is not captured yet; the two reports together are why the script says "baar baar" (again and again). The Urdu chips keep the guardrail: «عدالتوں میں بتائی گئی وجہیں» and «ثابت شدہ اکیلی وجہ نہیں».
+- **L(T25) 55 couples:** the real page is the same 5 Apr 2025 report: "The courts also helped reconcile 55 couples, resulting in case dismissals." (January 1 to March 31, 2025). No ratio to the 1,451 new cases is drawn.
+- **Still to capture before the final render** (red "CAPTURE NEEDED" slots in the draft, never stand-ins): P3 (PSSR khula study), P4 (PubMed 10526767), P5 (Arshad & Imran 2022), P7 (Umm-e-Habiba & Kamal 2026), P8 (Ashfaq 2024), P9 (The News, 16 May 2026), P10 (MFLO s.7). The T25 law beat is also drawn as a designed timeline (notice → Union Council → arbitration council → 90 days → family court reconciliation step), which restates the statute without quoting it.

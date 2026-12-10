@@ -29,7 +29,7 @@ function buildChapter(E) {
   const tM = at("T07", "اور محبت"); tl.fromTo(Bm, { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.6, ease: E.EZ }, tM); E.txt(tM, gL.t1, "ledger love"); E.appear(tM, "ledger");
   tl.fromTo(Bm.querySelector(".l1"), { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.4 }, at("T07", "ہم دونوں")); tl.to(A, { opacity: 0.4, duration: 0.6 }, at("T07", "ہم دونوں"));
   sfx(at("T07", "ہم دونوں"), "shimmer", { g: 0.2 });
-  const S2 = KIT.scale(E, gL, 960, 760); gsap.set(S2.host, { scale: 0.42, transformOrigin: "50% 50%" }); tl.fromTo(S2.host, { opacity: 0 }, { opacity: 1, duration: 0.5 }, tA + 0.2);
+  const S2 = KIT.scale(E, gL, 960, 720); gsap.set(S2.host, { scale: 0.42, transformOrigin: "50% 50%" }); gsap.set([S2.la, S2.lb], { display: "none" }); tl.fromTo(S2.host, { opacity: 0 }, { opacity: 1, duration: 0.5 }, tA + 0.2);
   [1, 2, 3, 4].forEach((k) => { try { S2.tilt(6 + k * 3, at("T07", "میں", k), 0.6); } catch (e) {} });
   S2.tilt(0, at("T07", "ہم دونوں"), 1.4, "elastic.out(1,0.4)");
   // T08: 124 couples, three minutes, six years

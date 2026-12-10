@@ -113,7 +113,7 @@
     const im = document.createElement("img"); im.src = "assets/illus/house.svg"; im.className = "illus-full"; sh.appendChild(im);
     E.tl.fromTo(im, { scale: 1.0 }, { scale: 1.06, duration: t1 - t0 + 0.5, ease: "none", transformOrigin: "50% 60%" }, t0);
     const tag = (txt, x, y, t, cls) => { const c = E.div(sh, "tag2" + (cls ? " " + cls : ""), `left:${x}px;top:${y}px;opacity:0`, txt); ur(c); gsap.set(c, { xPercent: -50, yPercent: -100 });
-      E.tl.fromTo(c, { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.5, ease: E.EZ }, t); E.txt(t, t1, "tag:" + txt); E.appear(t, "tag"); E.sfx(t, "weight", { g: 0.16 }); return c; };
+      E.tl.fromTo(c, { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.5, ease: E.EZ }, t); E.txt(t, t1 + 0.5, "tag:" + txt); E.appear(t, "tag"); E.sfx(t, "weight", { g: 0.16 }); return c; };
     return { sh, im, tag };
   };
 })();

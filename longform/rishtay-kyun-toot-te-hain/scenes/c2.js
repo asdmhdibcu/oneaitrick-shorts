@@ -22,8 +22,8 @@ function buildChapter(E) {
   tl.fromTo(glow, { opacity: 0.2 }, { opacity: 1, duration: 0.25, repeat: 5, yoyo: true, ease: "sine.inOut" }, at("T10", "اسکرول")); sfx(at("T10", "اسکرول"), "flick", { g: 0.14 });
   // "phubbing", named
   const gP = E.gshot(at("T10", "اس عادت") - 0.1, b10.t1, "phubbing", { enter: "zoom" });
-  E.kin(gP, "اس عادت کا ایک نام", 960, 220, 52, at("T10", "اس عادت"), null, { color: "#9A9DA6" });
-  E.kin(gP, "فَبنگ", 960, 420, 190, at("T10", "فبنگ"), null, { color: COL.lime, sfx: false }); sfx(at("T10", "فبنگ"), "pop", { g: 0.22 });
+  E.kin(gP, "اس عادت کا ایک نام", 960, 150, 52, at("T10", "اس عادت"), null, { color: "#9A9DA6" });
+  E.kin(gP, "فَبنگ", 960, 420, 160, at("T10", "فبنگ"), null, { color: COL.lime, sfx: false }); sfx(at("T10", "فبنگ"), "pop", { g: 0.22 });
   E.chip(gP, "PHONE + SNUBBING", 960, 610, at("T10", "فبنگ") + 0.4, null, { color: COL.blue });
   E.ur(gP, "فون کی خاطر، سامنے والے کو نظرانداز کرنا", 960, 760, at("T10", "یعنی"), null, { size: 42, cls: "bare", color: "#F5F5F2" });
   // T11 · 300 people, three cities; a correlation drawn as a concept, then the arrow that might run the other way

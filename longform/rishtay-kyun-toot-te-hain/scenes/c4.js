@@ -6,8 +6,8 @@ function buildChapter(E) {
   const b18 = blk("T18"), b19 = blk("T19"), b20 = blk("T20"), b21 = blk("T21");
   const g0 = E.gshot(0, at("T18", "جب مہینے") - 0.1, "title", { enter: "zoom" });
   E.kin(g0, "چوتھا دباؤ", 960, 250, 54, 0.15, null, { color: "#9A9DA6" });
-  E.kin(g0, "پیسے", 960, 450, 170, at("T18", "پیسے"), null, { sfx: false, color: COL.amber }); sfx(at("T18", "پیسے"), "thud", { g: 0.28 });
-  E.kin(g0, "اور تھکن", 960, 680, 70, at("T18", "تھکن"), null, { color: "#9A9DA6" });
+  E.kin(g0, "پیسے", 960, 420, 160, at("T18", "پیسے"), null, { sfx: false, color: COL.amber }); sfx(at("T18", "پیسے"), "thud", { g: 0.28 });
+  E.kin(g0, "اور تھکن", 960, 740, 66, at("T18", "تھکن"), null, { color: "#9A9DA6" });
   // the month runs out: the pocket drains while the days fill
   const gM = E.gshot(at("T18", "جب مہینے") - 0.1, at("T18", "اسلام آباد") - 0.1, "month", { enter: "push" });
   const tm = at("T18", "جب مہینے"), te = at("T18", "چبھتی", 1, "e");

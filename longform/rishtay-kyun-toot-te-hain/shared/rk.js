@@ -118,7 +118,7 @@
       gsap.set(c, { xPercent: o.anchor === "r" ? -100 : o.anchor === "l" ? 0 : -50, yPercent: -50 });
       tl.fromTo(c, { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.5, ease: EZ }, t0);
       if (t1 != null) tl.to(c, { opacity: 0, duration: 0.35 }, t1);
-      txt(t0, (t1 == null ? DUR : t1 + 0.35), "ur:" + text); appear(t0, "ur:" + text); if (o.sfx !== false) sfx(t0, o.sfx || "pop", { g: 0.1 });
+      txt(t0, (t1 == null ? (p && p.t1 != null ? p.t1 + 0.5 : DUR) : t1 + 0.35), "ur:" + text); appear(t0, "ur:" + text); if (o.sfx !== false) sfx(t0, o.sfx || "pop", { g: 0.1 });
       return c;
     }
     function chip(p, text, x, y, t0, t1, o) {
@@ -126,7 +126,7 @@
       const c = div(p, "chip", `left:${x}px;top:${y}px;color:${o.color || COL.lime};${o.size ? "font-size:" + o.size + "px;" : ""}opacity:0`, text); gsap.set(c, { xPercent: o.anchor === "l" ? 0 : -50, yPercent: -50 });
       tl.fromTo(c, { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.45, ease: EZ }, t0);
       if (t1 != null) tl.to(c, { opacity: 0, duration: 0.35 }, t1);
-      txt(t0, (t1 == null ? DUR : t1 + 0.35), "chip:" + text); appear(t0, "chip:" + text); sfx(t0, "pop", { g: 0.1 });
+      txt(t0, (t1 == null ? (p && p.t1 != null ? p.t1 + 0.5 : DUR) : t1 + 0.35), "chip:" + text); appear(t0, "chip:" + text); sfx(t0, "pop", { g: 0.1 });
       return c;
     }
     function cover(a, b) { covers.push([a, b]); }
@@ -169,7 +169,7 @@
       ws.forEach((s, i) => tl.fromTo(s, { opacity: 0, y: 26, filter: "blur(6px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: EZ }, times[i]));
       (o.hot || []).forEach((i) => tl.to(ws[i], { color: o.hotColor || COL.lime, duration: 0.3 }, times[i] + 0.1));
       if (t1 != null) tl.to(c, { opacity: 0, y: -14, duration: 0.4, ease: "power1.in" }, t1);
-      txt(t0, t1 == null ? DUR : t1 + 0.4, "kin:" + text); appear(t0, "kin"); if (o.sfx !== false) sfx(t0, "whoosh", { g: 0.08 });
+      txt(t0, t1 == null ? (p && p.t1 != null ? p.t1 + 0.5 : DUR) : t1 + 0.4, "kin:" + text); appear(t0, "kin"); if (o.sfx !== false) sfx(t0, "whoosh", { g: 0.08 });
       c.ws = ws; return c;
     }
     // a designed card (one element): dark glass, an accent rule, Urdu text; o.icon = inline svg markup
@@ -179,7 +179,7 @@
       gsap.set(c, { xPercent: -50, yPercent: -50 });
       tl.fromTo(c, { opacity: 0, y: 40, scale: 0.96 }, { opacity: 1, y: 0, scale: 1, duration: 0.6, ease: EZ }, t0);
       if (t1 != null) tl.to(c, { opacity: 0, y: -20, duration: 0.4 }, t1);
-      txt(t0, t1 == null ? DUR : t1 + 0.4, "card"); appear(t0, "card"); sfx(t0, o.sfx || "card", { g: 0.2 });
+      txt(t0, t1 == null ? (p && p.t1 != null ? p.t1 + 0.5 : DUR) : t1 + 0.4, "card"); appear(t0, "card"); sfx(t0, o.sfx || "card", { g: 0.2 });
       return c;
     }
     // chapter reset: the cup take (its crack lands about 0.6 s in), then the next chapter's name over it, music phrase

@@ -6,13 +6,13 @@ function buildChapter(E) {
   const b22 = blk("T22"), b23 = blk("T23"), b24 = blk("T24"), b25 = blk("T25"), b26 = blk("T26");
   const habit = (p, n, t, x, y, t0, t1) => { const c = div(p, "habit", `left:${x}px;top:${y}px;opacity:0`, `<div class="n">${n}</div><div class="t">${t}</div>`); U(c); gsap.set(c, { xPercent: -50, yPercent: -50 });
     tl.fromTo(c, { opacity: 0, scale: 0.8, rotationX: 40 }, { opacity: 1, scale: 1, rotationX: 0, duration: 0.8, ease: "back.out(1.5)" }, t0); if (t1 != null) tl.to(c, { opacity: 0, duration: 0.4 }, t1);
-    E.txt(t0, t1 == null ? DUR : t1 + 0.4, "habit:" + t); E.appear(t0, "habit"); sfx(t0, "shimmer", { g: 0.26 }); return c; };
+    E.txt(t0, t1 == null ? (p.t1 != null ? p.t1 + 0.5 : DUR) : t1 + 0.4, "habit:" + t); E.appear(t0, "habit"); sfx(t0, "shimmer", { g: 0.26 }); return c; };
   // T22 · a crack is not the end
   const g0 = E.gshot(0, at("T22", "پہلی عادت") - 0.1, "not the end", { enter: "zoom" });
   E.kin(g0, "کیا ہر دراڑ کا مطلب: رشتہ ختم؟", 960, 300, 72, at("T22", "تو کیا"), at("T22", "نہیں") - 0.05, {});
-  const no = E.kin(g0, "نہیں", 960, 470, 200, at("T22", "نہیں"), null, { color: COL.lime, sfx: false }); sfx(at("T22", "نہیں"), "impact", { g: 0.26 });
-  E.ur(g0, "دراڑ کا مطلب: دھیان چاہیے", 960, 680, at("T22", "دراڑ کا"), null, { color: COL.gold, size: 46, cls: "bare" });
-  const dots = div(g0, "dots", "left:960px;top:770px"); gsap.set(dots, { xPercent: -50 });
+  const no = E.kin(g0, "نہیں", 960, 440, 170, at("T22", "نہیں"), null, { color: COL.lime, sfx: false }); sfx(at("T22", "نہیں"), "impact", { g: 0.26 });
+  E.ur(g0, "دراڑ کا مطلب: دھیان چاہیے", 960, 705, at("T22", "دراڑ کا"), null, { color: COL.gold, size: 46, cls: "bare" });
+  const dots = div(g0, "dots", "left:960px;top:790px"); gsap.set(dots, { xPercent: -50 });
   [0, 1, 2].forEach((i) => { const d = div(dots, "", "", ""); tl.fromTo(d, { scale: 0.3, opacity: 0 }, { scale: 1, opacity: 1, backgroundColor: "#E9B44C", borderColor: "#E9B44C", duration: 0.4, ease: "back.out(2)" }, at("T22", "تین عادتیں") + i * 0.15); });
   tl.to(no, { opacity: 0.35, duration: 0.6 }, at("T22", "دراڑ کا"));
   // habit 1: listen without interrupting, ten minutes
@@ -24,13 +24,14 @@ function buildChapter(E) {
   [["نہ جواب", 1440, "جواب"], ["نہ صفائی", 960, "صفائی"], ["نہ ”لیکن تم نے بھی تو…“", 400, "لیکن"]].forEach(([w, x, k]) => { const t = at("T22", k); const c = div(g1b, "xchip", `left:${x}px;top:230px;opacity:0;font-size:46px`, `${w}<span class="x"></span>`); U(c); gsap.set(c, { xPercent: -50, yPercent: -50 });
     tl.fromTo(c, { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.35 }, t - 0.2); tl.fromTo(c.querySelector(".x"), { scaleX: 0 }, { scaleX: 1, duration: 0.3 }, t + 0.3); E.txt(t - 0.2, g1b.t1, "chip"); E.appear(t - 0.2, "chip"); sfx(t + 0.3, "swipe", { g: 0.08 }); });
   E.kin(g1b, "”تمہیں اکیلا محسوس ہوا۔ میں نے ٹھیک سمجھا؟“", 960, 560, 66, at("T22", "تم کہہ"), null, { color: COL.lime, cls: "q" });
-  const g1c = E.gshot(at("T22", "پھر باری") - 0.1, pause("T22", "land").a, "swap", { enter: "zoom" });
+  const tSw = at("T22", "پھر باری") - 0.1, tG1 = Math.max(pause("T22", "land").a, tSw + 2.3);
+  const g1c = E.gshot(tSw, tG1, "swap", { enter: "zoom" });
   const A = div(g1c, "who", "left:640px;top:450px;background:#C8FF4D;color:#0B0C10", "بولے"), B = div(g1c, "who", "left:1100px;top:450px;background:#7CC4FF;color:#0B0C10", "سنے"); U(A); U(B);
   tl.fromTo([A, B], { scale: 0 }, { scale: 1, duration: 0.4, ease: "back.out(2)", stagger: 0.1 }, g1c.t0 + 0.1); E.txt(g1c.t0, g1c.t1, "who"); E.appear(g1c.t0 + 0.1, "who");
   tl.to(A, { x: 460, duration: 0.8, ease: "power2.inOut" }, at("T22", "باری")); tl.to(B, { x: -460, duration: 0.8, ease: "power2.inOut" }, at("T22", "باری")); sfx(at("T22", "باری"), "swipe", { g: 0.16 });
-  E.media(pause("T22", "land").a - 0.05, b22.t1, "CUP_G1", { kb: [1, 1], dim: 0, sfx: "shimmer" });
+  E.media(tG1 - 0.05, Math.max(b22.t1, tG1 + 2.2), "CUP_G1", { kb: [1, 1], dim: 0, sfx: "shimmer" });
   // T23 · habit 2: "mujhe aisa laga" instead of blame
-  const g2 = E.gshot(b22.t1 - 0.05, at("T23", "دوسری عادت") - 0.1, "hard", { enter: "push" });
+  const g2 = E.gshot(Math.max(b22.t1, tG1 + 2.2) - 0.05, at("T23", "دوسری عادت") - 0.1, "hard", { enter: "push" });
   E.kin(g2, "سننے میں آسان", 960, 360, 80, b22.t1 + 0.1, null, {});
   const hk = E.kin(g2, "کرنے میں… بہت، بہت مشکل", 960, 560, 92, at("T23", "کرنے"), null, { hot: [4], hotColor: COL.red });
   const g2b = E.gshot(at("T23", "دوسری عادت") - 0.1, at("T23", "”تم کبھی") - 0.1, "habit2", { enter: "rise" });

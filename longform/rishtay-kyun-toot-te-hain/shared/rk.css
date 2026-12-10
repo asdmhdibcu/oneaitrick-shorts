@@ -173,8 +173,8 @@ html, body { width:1920px; height:1080px; overflow:hidden; background:var(--bg);
 .safe .num { font-family:"InterV"; font-weight:900; font-size:120px; line-height:1; color:var(--lime); letter-spacing:-.02em; }
 .safe .lab { font-family:"Nastaliq"; font-weight:700; font-size:36px; line-height:2.4; color:rgba(245,245,242,.85); white-space:nowrap; }
 .lawn { position:absolute; text-align:center; padding:0 30px; border-radius:20px; background:rgba(20,22,29,.92); border:2px solid rgba(124,196,255,.6); font-family:"Nastaliq"; font-weight:700; font-size:38px; line-height:2.4; white-space:nowrap; }
-.rlist { position:absolute; left:110px; top:120px; width:700px; }
-.rlist .r { font-family:"Nastaliq"; font-weight:700; font-size:46px; line-height:2.3; color:#F5F5F2; text-align:right; white-space:nowrap; display:flex; justify-content:flex-end; align-items:center; gap:22px; }
+.rlist { position:absolute; left:110px; top:70px; width:700px; }
+.rlist .r { font-family:"Nastaliq"; font-weight:700; font-size:40px; line-height:2.15; color:#F5F5F2; text-align:right; white-space:nowrap; display:flex; justify-content:flex-end; align-items:center; gap:22px; }
 .rlist .r i { display:inline-block; width:60px; height:6px; border-radius:3px; background:#3a2b20; }
 .rlist .r.g i { background:var(--gold); box-shadow:0 0 14px rgba(233,180,76,.8); } .rlist .r.g { color:#ffe2a8; }
 .rlist .hd { font-family:"Nastaliq"; font-weight:700; font-size:36px; line-height:2.3; color:var(--muted); text-align:right; }

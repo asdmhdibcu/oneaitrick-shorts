@@ -18,8 +18,8 @@ function buildChapter(E) {
     tl.fromTo(r, { opacity: 0, x: 30 }, { opacity: 1, x: 0, duration: 0.4 }, ti); sfx(ti, "shimmer", { g: 0.16 }); });
   E.txt(at("T27", "پانچ دراڑیں"), at("T27", "دراڑیں غائب") + 0.4, "recap list"); E.appear(at("T27", "پانچ دراڑیں"), "list");
   tl.to(L, { opacity: 0, x: -30, duration: 0.5 }, at("T27", "دراڑیں غائب"));
-  E.kin(cupS, "دراڑیں نظر آتی ہیں", 470, 360, 66, at("T27", "وہ نظر"), null, { color: "#F5F5F2" });
-  E.kin(cupS, "کہانی کا حصہ… انجام نہیں", 470, 560, 70, at("T27", "کہانی"), null, { color: COL.gold, hot: [3, 4], hotColor: COL.lime });
+  E.kin(cupS, "دراڑیں نظر آتی ہیں", 400, 360, 60, at("T27", "وہ نظر"), null, { color: "#F5F5F2" });
+  E.kin(cupS, "کہانی کا حصہ… انجام نہیں", 400, 540, 62, at("T27", "کہانی"), null, { color: COL.gold, hot: [3, 4], hotColor: COL.lime });
   // T28 · the same three questions, one line each; the score; SULAH
   const g8 = E.gshot(b27.t1 - 0.05, at("T28", "اپنے رشتے") - 0.1, "questions again", { enter: "zoom" });
   E.kin(g8, "وہی تین سوال، دوبارہ", 960, 170, 54, b27.t1 + 0.1, null, { color: "#9A9DA6" });

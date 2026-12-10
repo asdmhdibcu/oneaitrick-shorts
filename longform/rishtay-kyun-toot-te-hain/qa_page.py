@@ -16,11 +16,20 @@ bad = 0
 for a, z, what in A["holds"]:
     inside = [x for x in A["appear"] if a <= x[0] < z]
     print(f"hold {what} {a:.2f}-{z:.2f}: {'clean' if not inside else 'NEW: ' + str(inside)}"); bad += bool(inside)
-mx, at = 0, None
-for t in [i / 10 for i in range(int(max([x[1] for x in A["txt"]] + [1]) * 10))]:
-    on = [x[2] for x in A["txt"] if x[0] <= t < x[1]]
-    if len(on) > mx: mx, at = len(on), (t, on)
-print("max text elements at once (besides captions):", mx, at)
+# stage 3: captions + at most ONE other text element (ILLUSTRATIVE tags exempt; the last 0.5 s of a fade-out is ignored)
+TX = [x for x in A["txt"] if not str(x[2]).startswith("tag:")]
+over, mx = [], 0
+for t in [i / 10 for i in range(int(max([x[1] for x in TX] + [1]) * 10))]:
+    on = [x[2] for x in TX if x[0] <= t < x[1] - 0.5]
+    mx = max(mx, len(on))
+    if len(on) > 1 and (not over or over[-1][1] < t - 0.11 or over[-1][2] != on): over.append([t, t, on])
+    elif len(on) > 1: over[-1][1] = t
+print("max text elements at once (besides captions):", mx)
+for a, z, on in over: print(f"  TWO TEXTS {a:.1f}-{z:.1f}: {on}")
+bad += bool(over)
 short = [s for s in A["shots"] if s["t1"] - s["t0"] < 2.0]
 print("shots:", len(A["shots"]), "under 2 s:", short or "none")
+kinds = {}
+for sh in A["shots"]: kinds[sh["kind"]] = kinds.get(sh["kind"], 0) + sh["t1"] - sh["t0"]
+print("screen time by kind:", {k: round(v, 1) for k, v in sorted(kinds.items())})
 sys.exit(1 if bad or short else 0)

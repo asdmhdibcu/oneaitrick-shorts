@@ -81,7 +81,7 @@
     function media(t0, t1, id, o) {
       o = o || {};
       const M = (window.MEDIA || {})[id]; if (!M) throw new Error("no media " + id);
-      const el = shot(t0, t1, id, Object.assign({ kind: M.kind || (M.v ? "video" : "still") }, o));
+      const el = shot(t0, t1, id, Object.assign({ kind: o.kind || (id.startsWith("V_") ? "video" : id.startsWith("RM_") || id === "S_ROOM" ? "room3d" : id.startsWith("CUP_") ? "cup3d" : (M.v ? "video" : "still")) }, o));
       let m;
       if (M.v) {
         const ms = o.ms || 0, len = Math.min(t1 - t0 + (o.fo != null ? o.fo : 0.5) + 0.1, DUR - t0);

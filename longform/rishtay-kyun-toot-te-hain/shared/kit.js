@@ -117,3 +117,102 @@
     return { sh, im, tag };
   };
 })();
+
+/* ---------- stage 3: cinematic beats (one text element at a time over real or rendered pictures) ---------- */
+(function () {
+  const K = window.KIT, ur = K.ur;
+  // real B-roll beat (always tagged ILLUSTRATIVE; a warm, slightly filmic grade; slow push)
+  K.vid = (E, id, t0, t1, o) => E.media(t0, t1, id, Object.assign({ tag: "ILLUSTRATIVE", kb: [1.03, 1.11], dim: 0.18, grade: "saturate(.9) contrast(1.06) sepia(.1) brightness(.97)" }, o || {}));
+  // a rendered 3D take (cup or room) as the picture
+  K.take = (E, id, t0, t1, o) => E.media(t0, t1, id, Object.assign({ kb: [1, 1.025], dim: 0.05 }, id.startsWith("CUP_") ? { dim: 0.22, grade: "brightness(.74)" } : {}, o || {}));
+  // a designed beat over a blurred, darkened moving picture (never a flat background)
+  K.back = (E, id, t0, t1, o) => {
+    o = o || {};
+    const sh = E.media(t0, t1, id, Object.assign({ kb: [1.08, 1.16], dim: 0.15, kind: o.kind || "graphic", sfx: o.sfx }, o));
+    sh.m.style.filter = `blur(${o.blur == null ? 16 : o.blur}px) brightness(${o.br == null ? 0.42 : o.br}) saturate(.85)`;
+    return sh;
+  };
+  // evidence scene: the real page, large and centred over a blurred take, pushing in on each highlight as it is said
+  K.ev = (E, capId, t0, t1, o) => {
+    o = o || {};
+    const sh = K.back(E, o.bg || "CUP_CM0", t0, t1, { kind: "evidence", blur: 22, br: 0.3, sfx: "paper" });
+    const PR = (window.PROOFS || {})[capId];
+    const w = PR ? Math.min(o.w || 1060, (o.hmax || 620) * PR.w / PR.h) : (o.w || 900), h = PR ? w * PR.h / PR.w : 500;
+    const cap = E.capture(sh, t0 + 0.05, t1, capId, { x: 960 - (w + 48) / 2, y: Math.max(60, 440 - (h + 90) / 2), w, src: o.src, sweeps: (o.sweeps || []).map(([k, t, d]) => [k, t, d || 0.9]), tilt0: 14, tilt1: 4, need: o.need });
+    // push in on each highlight as it is said (the origin glides from one line to the next)
+    (o.sweeps || []).forEach(([k, t], i) => { const r = PR && PR.hl[k]; if (!r) return;
+      const ox = (24 + (r[0] + r[2]) / 2 * w) / (w + 48) * 100, oy = (24 + (r[1] + r[3]) / 2 * h) / (h + 90) * 100;
+      E.tl.to(cap.wrap, { scale: o.zoom || 1.2, transformOrigin: `${ox.toFixed(1)}% ${oy.toFixed(1)}%`, duration: i ? 1.1 : 1.3, ease: "power2.inOut" }, t - 0.5); });
+    if (o.out) E.tl.to(cap.wrap, { scale: 1, duration: 1.0, ease: "power2.inOut" }, o.out);
+    return { sh, cap };
+  };
+  // one centred line of kinetic Urdu over a shot (the beat's only text element)
+  K.line = (E, sh, text, t0, t1, o) => E.kin(sh, text, (o && o.x) || 960, (o && o.y) || 500, (o && o.size) || 88, t0, t1, Object.assign({ cls: "q" }, o || {}));
+  // a counter card (number + unit in one element), easing to the exact value at t1
+  K.counter = (E, sh, to, unit, t0, t1, o) => {
+    o = o || {};
+    const c = E.card(sh, `<div class="big" style="font-size:${o.size || 190}px;color:${o.color || "#C8FF4D"}"><span class="cv">0</span>${o.plus ? '<span style="font-size:.55em;vertical-align:.5em">+</span>' : ""}</div><div class="u" style="font-size:44px">${unit}</div>${o.k ? `<div class="k">${o.k}</div>` : ""}`, o.x || 960, o.y || 470, t0, o.t1, { color: o.color || E.COL.lime });
+    E.count(c.querySelector(".cv"), o.from == null ? t0 + 0.2 : o.from, t1, 0, to);
+    E.sfx(t1 - 0.6, "ticks", { g: 0.2, d: 0.6 }); E.sfx(t1, "impact", { g: 0.24 });
+    return c;
+  };
+  // the pressure house, layered: the couple at the table; sahara, the wall crack, Ammi at the door, the sister's phone and
+  // the in-laws' scroll build on their words; push in on the couple at the end
+  K.house2 = (E, t0, t1, cues) => {
+    const sh = E.shot(t0, t1, "house", { kind: "illus" });
+    // every instance gets its own ids (two copies in one page would otherwise share clip paths and gradients)
+    const sx = "_h" + Math.round(t0 * 100);
+    const host = E.div(sh, "", "position:absolute;inset:0"); host.innerHTML = window.HOUSE_SVG.replace(/id="([^"]+)"/g, `id="$1${sx}"`).replace(/url\(#([^)]+)\)/g, `url(#$1${sx})`).replace(/href="#([^"]+)"/g, `href="#$1${sx}"`);
+    const svg = host.querySelector("svg"); svg.setAttribute("width", "1920"); svg.setAttribute("height", "1080");
+    const g = (id) => svg.querySelector("#" + id + sx);
+    const all = ["L_sahara", "L_crack", "L_ammi", "L_bubble", "L_behen", "L_susraal", "A_ammi", "A_behen", "A_susraal"];
+    all.forEach((id) => E.tl.set(g(id), { opacity: 0 }, 0));
+    E.tl.fromTo(host, { scale: 1.08 }, { scale: 1.0, duration: 1.6, ease: "power2.out", transformOrigin: "50% 55%" }, t0);
+    const on = (ids, t, from) => { ids.forEach((id, k) => E.tl.fromTo(g(id), Object.assign({ opacity: 0 }, from || {}), { opacity: 1, x: 0, y: 0, scale: 1, duration: 0.6, ease: "back.out(1.4)", svgOrigin: "960 540" }, t + k * 0.12)); E.appear(t, ids[0]); E.sfx(t, "weight", { g: 0.16 }); };
+    const lab = (txt, x, y, t, tEnd, cls) => { const c = E.div(sh, "tag2" + (cls ? " " + cls : ""), `left:${x}px;top:${y}px;opacity:0`, txt); ur(c); gsap.set(c, { xPercent: -50, yPercent: -100 });
+      E.tl.fromTo(c, { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.45 }, t); if (tEnd != null) E.tl.to(c, { opacity: 0, duration: 0.3 }, tEnd); E.txt(t, (tEnd != null ? tEnd : t1) + 0.3, "house label"); E.appear(t, "house label"); return c; };
+    const api = { sh, svg, g, on, lab, host };
+    if (cues.sahara != null) { on(["L_sahara"], cues.sahara, { y: 30 }); ["M_kid", "M_care", "M_roof"].forEach((m, i) => { if (cues.med && cues.med[i] != null) { E.tl.set(g(m), { opacity: 0 }, 0); E.tl.fromTo(g(m), { opacity: 0, scale: 0.4, svgOrigin: [760, 960, 1160][i] + " 811" }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(2.4)" }, cues.med[i]); E.sfx(cues.med[i], "pop", { g: 0.14 }); } }); }
+    if (cues.crack != null) { const p = g("L_crack").querySelector("path"); E.tl.set(g("L_crack"), { opacity: 1 }, cues.crack); if (p) E.draw(cues.crack, p, 0.7, "power2.in"); E.sfx(cues.crack, "crack", { g: 0.3 }); }
+    if (cues.ammi != null) { on(["L_ammi"], cues.ammi, { x: 60 }); on(["A_ammi", "L_bubble"], cues.ammi + 0.3, { scale: 0.6 }); }
+    if (cues.behen != null) on(["L_behen", "A_behen"], cues.behen, { scale: 0.6 });
+    if (cues.susraal != null) on(["L_susraal", "A_susraal"], cues.susraal, { y: -40 });
+    if (cues.push != null) { E.tl.to(host, { scale: 1.32, transformOrigin: "50% 58%", duration: 2.2, ease: "power2.inOut" }, cues.push); }
+    return api;
+  };
+  // reel life vs the real room, glossy: the reel side scrolls continuously through the rich-lifestyle posts with hearts
+  // rising and a gold shimmer; the real room is a rendered take. One label at a time (reel, then real life).
+  K.split2 = (E, t0, t1, room, cues) => {
+    const sh = E.shot(t0, t1, "split", { kind: "illus" });
+    const M = window.MEDIA[room]; const rAt = cues && cues.real != null ? cues.real - 0.6 : t0; const rLen = Math.min(t1 - rAt + 0.6, M.d);
+    const rw = E.div(sh, "", "position:absolute;left:960px;top:0;width:960px;height:1080px;overflow:hidden");
+    const ri = document.createElement("img"); ri.src = window.MEDIA.S_ROOM.src; ri.style.cssText = "position:absolute;left:-560px;top:0;width:1920px;height:1080px;object-fit:cover;filter:brightness(.55) saturate(.7)"; rw.appendChild(ri);
+    E.tl.fromTo(ri, { scale: 1.02 }, { scale: 1.08, duration: rAt - t0 + 0.6, ease: "none" }, t0);
+    const vid = "v_" + room + "_split_" + Math.round(rAt * 100); let vv = document.getElementById(vid);
+    if (!vv) { vv = document.createElement("video"); vv.id = vid; vv.muted = true; vv.setAttribute("muted", ""); vv.src = M.src; vv.setAttribute("data-start", rAt.toFixed(3)); vv.setAttribute("data-duration", rLen.toFixed(3)); vv.setAttribute("data-media-start", "0"); }
+    vv.className = "clip"; vv.style.cssText = "position:absolute;left:-560px;top:0;width:1920px;height:1080px;object-fit:cover"; rw.appendChild(vv);
+    E.tl.fromTo(vv, { opacity: 0 }, { opacity: 1, duration: 0.6 }, rAt);
+    (window.__VIDS = window.__VIDS || []).push({ id: vid, src: M.src, start: +rAt.toFixed(3), dur: +rLen.toFixed(3), ms: 0 });
+    (window.__MUSE = window.__MUSE || []).push({ id: room, t0: +rAt.toFixed(2), t1: +t1.toFixed(2), ms: 0 });
+    const rs = E.div(sh, "reel-side", ""); const amb = E.div(rs, "", "position:absolute;inset:-40px;background:url(assets/illus/reel_main.svg) center/cover;filter:blur(26px) brightness(.55) saturate(1.3)");
+    E.tl.fromTo(amb, { scale: 1.1 }, { scale: 1.25, duration: t1 - t0, ease: "none" }, t0);
+    const c1 = E.div(rs, "feed-card c1", "", `<img src="assets/illus/card_car.svg">`), c2 = E.div(rs, "feed-card c2", "", `<img src="assets/illus/card_lux.svg">`);
+    E.tl.fromTo(c1, { y: 80, rotation: -8 }, { y: -60, rotation: -4, duration: t1 - t0, ease: "none" }, t0); E.tl.fromTo(c2, { y: -40, rotation: 7 }, { y: 70, rotation: 4, duration: t1 - t0, ease: "none" }, t0);
+    const ph = E.div(rs, "phone", "", `<div class="ph-scr"><div class="strip"><img src="assets/illus/reel_main.svg"><img src="assets/illus/card_lux.svg"><img src="assets/illus/card_car.svg"></div><div class="ph-grad"></div></div>`);
+    const strip = ph.querySelector(".strip"); const steps = Math.max(1, Math.floor((t1 - t0) / 2.6));
+    for (let i = 1; i <= steps; i++) { E.tl.to(strip, { yPercent: -33.33 * (i % 3), duration: 0.5, ease: "power3.inOut" }, t0 + i * 2.6); E.sfx(t0 + i * 2.6, "flick", { g: 0.1 }); }
+    E.tl.fromTo(ph, { rotation: -3, y: 10 }, { rotation: 2, y: -14, duration: t1 - t0, ease: "sine.inOut" }, t0);
+    const hs = E.svg(rs, 960, 1080, Array.from({ length: 14 }, (_, i) => `<path class="ht" d="M0 6 C0 -2 12 -2 12 6 C12 -2 24 -2 24 6 C24 14 12 20 12 24 C12 20 0 14 0 6 Z" fill="${i % 3 ? "#FF7AC6" : "#ffd36e"}" transform="translate(${560 + (i * 37) % 160} 900)"/>`).join(""), "left:0;top:0");
+    [...hs.querySelectorAll(".ht")].forEach((h, i) => { const d = 2.4 + (i % 4) * 0.4, st = t0 + 0.3 + i * ((t1 - t0 - 2.5) / 14); E.tl.fromTo(h, { opacity: 0, y: 0, x: 0, scale: 0.8 }, { opacity: 0.9, y: -520 - (i % 5) * 40, x: ((i % 2) ? 1 : -1) * (30 + i * 3), scale: 1.5, duration: d, ease: "power1.out" }, st); E.tl.to(h, { opacity: 0, duration: 0.5 }, st + d - 0.5); });
+    E.div(rs, "illus", "", "ILLUSTRATION"); E.txt(t0, t1, "tag:illustration");
+    const seam = E.div(sh, "seam", ""); E.tl.fromTo(seam, { scaleY: 0 }, { scaleY: 1, duration: 0.8, ease: "power2.out", transformOrigin: "50% 0" }, t0);
+    if (cues && cues.reel != null) { const l = E.div(rs, "lbl pink", "opacity:0", "ریل لائف"); ur(l); E.tl.to(l, { opacity: 1, duration: 0.4 }, cues.reel); E.tl.to(l, { opacity: 0, duration: 0.3 }, cues.real); E.txt(cues.reel, cues.real + 0.3, "reel label"); }
+    if (cues && cues.real != null) { const l = E.div(sh, "lbl blue", "opacity:0", "اصل زندگی"); ur(l); E.tl.to(l, { opacity: 1, duration: 0.4 }, cues.real + 0.2); E.tl.to(rs, { opacity: 0.45, filter: "saturate(.5)", duration: 0.8 }, cues.real); E.txt(cues.real + 0.2, t1 + 0.4, "real label"); }
+    return { sh, rs, ph };
+  };
+  // beat list: [[t, fn(t0, t1)], ...] laid end to end; the last runs to `end`
+  K.seq = (beats, end) => beats.forEach(([t, fn], i) => fn(t, i + 1 < beats.length ? beats[i + 1][0] : end));
+})();
+// a designed beat over the picture itself (dimmed, not blurred): the picture still carries the frame
+(function () { const K = window.KIT; K.over = (E, id, t0, t1, o) => { o = Object.assign({ dim: 0.5 }, o || {}); delete o.blur; delete o.br; if (id.startsWith("CUP_")) { o.dim = Math.max(o.dim, 0.45); o.grade = o.grade || "brightness(.6) saturate(.9)"; }
+  return id.startsWith("V_") ? K.vid(E, id, t0, t1, o) : K.take(E, id, t0, t1, Object.assign({ kb: [1.02, 1.07] }, o)); }; })();

@@ -1,70 +1,84 @@
-/* Ch.2 · Mobile aur Muqabla (T10–T13): not the phone but the moment; phubbing; a study and its limit; what courts hear;
- * reel life vs the real room. */
+/* Ch.2 · Mobile (T10–T13), stage 3: the rendered room with the phone's glow; a real speaker; a thumb that keeps
+ * scrolling; the eye-line that a phone cuts (phubbing); three cities and 300 people; the real study page; the arrow that
+ * may point the other way; real footage for "a place to hide"; the Tribune page; the reel split against the real room. */
 function buildChapter(E) {
   const { tl, at, pause, blk, div, sfx, COL, DUR } = E;
-  const U = KIT.ur;
-  const b10 = blk("T10"), b11 = blk("T11"), b12 = blk("T12"), b13 = blk("T13");
-  // T10 · title, then the joke: nobody will throw the phone away
-  const g0 = E.gshot(0, at("T10", "مسئلہ فون") - 0.1, "mobile title", { enter: "zoom" });
-  E.kin(g0, "دوسرا دباؤ", 960, 250, 54, 0.15, null, { color: "#9A9DA6" });
-  E.kin(g0, "موبائل", 960, 430, 170, at("T10", "موبائل"), at("T10", "اور نہیں") - 0.1, { sfx: false }); sfx(at("T10", "موبائل"), "thud", { g: 0.28 });
-  const ph = div(g0, "cphone", "left:835px;top:300px;opacity:0", `<div class="scr"></div>`);
-  const tPh = at("T10", "پھینک");
-  tl.fromTo(ph, { opacity: 0, y: 80, rotation: -8 }, { opacity: 1, y: 0, rotation: 0, duration: 0.6, ease: E.EZ }, at("T10", "اور نہیں"));
-  tl.to(ph, { y: 360, rotation: 28, duration: 0.5, ease: "power2.in" }, tPh); sfx(tPh, "whoosh", { g: 0.14 });
-  tl.to(ph, { y: 0, rotation: -4, duration: 0.9, ease: "elastic.out(1,0.45)" }, at("T10", "مشورہ")); sfx(at("T10", "مشورہ"), "boing", { g: 0.16 });
-  E.txt(at("T10", "اور نہیں"), g0.t1, "phone"); E.appear(at("T10", "اور نہیں"), "phone");
-  // the moment: someone talks, the other scrolls (the room; illustrative footage of a man talking)
-  const tM = at("T10", "مسئلہ فون");
-  E.media(tM - 0.1, at("T10", "اور ہم") - 0.1, "V_TALK", { ms: 6, tag: "ILLUSTRATIVE", kb: [1.02, 1.1] });
-  const room = KIT.room(E, at("T10", "اور ہم") - 0.1, at("T10", "اس عادت") - 0.1, { kb: [1.06, 1.16], pos: "60% 55%" });
-  const glow = div(room, "", "position:absolute;left:1440px;top:560px;width:220px;height:140px;border-radius:50%;background:radial-gradient(rgba(110,150,255,.75),rgba(110,150,255,0) 70%);mix-blend-mode:screen;opacity:0");
-  tl.fromTo(glow, { opacity: 0.2 }, { opacity: 1, duration: 0.25, repeat: 5, yoyo: true, ease: "sine.inOut" }, at("T10", "اسکرول")); sfx(at("T10", "اسکرول"), "flick", { g: 0.14 });
-  // "phubbing", named
-  const gP = E.gshot(at("T10", "اس عادت") - 0.1, b10.t1, "phubbing", { enter: "zoom" });
-  E.kin(gP, "اس عادت کا ایک نام", 960, 150, 52, at("T10", "اس عادت"), null, { color: "#9A9DA6" });
-  E.kin(gP, "فَبنگ", 960, 420, 160, at("T10", "فبنگ"), null, { color: COL.lime, sfx: false }); sfx(at("T10", "فبنگ"), "pop", { g: 0.22 });
-  E.chip(gP, "PHONE + SNUBBING", 960, 610, at("T10", "فبنگ") + 0.4, null, { color: COL.blue });
-  E.ur(gP, "فون کی خاطر، سامنے والے کو نظرانداز کرنا", 960, 760, at("T10", "یعنی"), null, { size: 42, cls: "bare", color: "#F5F5F2" });
-  // T11 · 300 people, three cities; a correlation drawn as a concept, then the arrow that might run the other way
-  const g11 = E.gshot(b10.t1 - 0.05, at("T11", "جن کو") - 0.1, "300", { enter: "rise" });
-  const c3 = E.card(g11, `<div class="big" style="font-size:180px;color:#C8FF4D"><span class="cv">0</span></div><div class="u" style="font-size:44px">شادی شدہ لوگ<span class="sep">•</span>کراچی، لاہور، اسلام آباد</div><div class="k">ARSHAD &amp; IMRAN 2022</div>`, 960, 470, at("T11", "کراچی"), null, { color: COL.lime });
-  E.count(c3.querySelector(".cv"), at("T11", "تین سو"), at("T11", "تین سو", 1, "e"), 0, 300); sfx(at("T11", "تین سو"), "ticks", { g: 0.2, d: 0.5 });
-  const g11b = E.gshot(at("T11", "جن کو") - 0.1, at("T11", "لیکن دھیان") - 0.1, "correlation", { enter: "zoom" });
-  E.capture(g11b, at("T11", "جن کو"), g11b.t1, "P5_UMT", { x: 90, y: 160, w: 760, need: "Arshad &amp; Imran 2022, PDF p.1: phubbing negatively correlated with marital satisfaction" });
-  const ox = 1080, oy = 760;
-  const ax = div(g11b, "axis", `left:${ox}px;top:${oy}px;width:700px;height:4px`), ay = div(g11b, "axis", `left:${ox}px;top:${oy - 520}px;width:4px;height:520px`);
-  tl.fromTo([ax, ay], { opacity: 0 }, { opacity: 1, duration: 0.5 }, at("T11", "جن کو"));
-  const lx = div(g11b, "axl", `left:${ox + 350}px;top:${oy + 40}px;opacity:0`, "ہمسفر فون میں گم"), ly = div(g11b, "axl", `left:${ox - 30}px;top:${oy - 560}px;opacity:0`, "شادی سے اطمینان"); U(lx); U(ly); gsap.set(lx, { xPercent: -50 }); gsap.set(ly, { xPercent: -15 });
-  tl.to([lx, ly], { opacity: 1, duration: 0.4 }, at("T11", "جن کو") + 0.3); E.txt(at("T11", "جن کو"), g11b.t1, "axes");
-  const tr = E.svg(g11b, 1920, 1080, `<path d="M${ox + 40} ${oy - 440} L${ox + 660} ${oy - 90}" stroke="#FFB547" stroke-width="10" stroke-linecap="round" fill="none"/><path class="hd" d="M${ox + 660} ${oy - 90} l-46 -6 l22 -40 z" fill="#FFB547" opacity="0"/>`, "left:0;top:0");
-  tl.to(tr.querySelector(".hd"), { opacity: 1, duration: 0.2 }, at("T11", "کم تھا") + 0.35);
-  E.draw(at("T11", "کم تھا") - 0.6, tr.querySelector("path"), 1.0); sfx(at("T11", "کم تھا"), "drop", { g: 0.2 });
-  E.chip(g11b, "CONCEPT · NO DATA POINTS", ox + 350, oy - 600, at("T11", "کم تھا") + 0.2, null, { color: "#9A9DA6", size: 18 });
-  const g11c = E.gshot(at("T11", "لیکن دھیان") - 0.1, b11.t1, "which first", { enter: "push" });
-  E.ur(g11c, "تعلق، ثبوت نہیں", 960, 250, at("T11", "لیکن دھیان"), null, { color: COL.amber, size: 54, bc: "rgba(255,181,71,.6)" });
-  const nA = div(g11c, "node", "left:560px;top:560px;opacity:0", "فون"), nB = div(g11c, "node", "left:1360px;top:560px;opacity:0", "دوریاں"); U(nA); U(nB); gsap.set([nA, nB], { xPercent: -50, yPercent: -50 });
-  tl.to([nA, nB], { opacity: 1, duration: 0.5, stagger: 0.15 }, at("T11", "ہو سکتا")); E.txt(at("T11", "ہو سکتا"), g11c.t1, "nodes"); E.appear(at("T11", "ہو سکتا"), "nodes");
-  const arr = E.svg(g11c, 1920, 1080, `<g class="ar"><path d="M700 560 L1200 560" stroke="#7CC4FF" stroke-width="8"/><path d="M1200 560 l-34 -20 l0 40 z" fill="#7CC4FF"/></g>`, "left:0;top:0");
-  const ar = arr.querySelector(".ar"); tl.fromTo(ar, { opacity: 0 }, { opacity: 1, duration: 0.4 }, at("T11", "ہو سکتا") + 0.3);
-  tl.to(ar, { rotation: 180, svgOrigin: "950 560", duration: 0.8, ease: "back.inOut(1.4)" }, at("T11", "پہلے سے")); sfx(at("T11", "پہلے سے"), "swipe", { g: 0.14 });
-  E.ur(g11c, "چھپنے کی جگہ؟", 1360, 760, at("T11", "چھپنے"), null, { color: "#9A9DA6", size: 40, cls: "bare" });
-  // T12 · what the courts hear (the real Rawalpindi page), then "muqabla"
-  const g12 = E.gshot(b11.t1 - 0.05, at("T12", "اور پھر") - 0.1, "courts", { enter: "rise" });
-  E.capture(g12, b11.t1 + 0.1, g12.t1, "RWP_SOCIAL", { x: 140, y: 120, w: 900, src: "REAL PAGE · EXPRESS TRIBUNE · 5 APR 2025 · RAWALPINDI",
-    sweeps: [["fb", at("T12", "فیس بک"), 0.7], ["tt", at("T12", "ٹک ٹاک"), 0.5]] });
-  E.ur(g12, "عدالتوں میں بتائی گئی وجہیں", 1500, 380, at("T12", "یہ عدالتوں"), null, { color: "#F5F5F2", size: 40 });
-  E.ur(g12, "ثابت شدہ اکیلی وجہ نہیں", 1500, 560, at("T12", "اکیلی"), null, { color: COL.amber, size: 44, bc: "rgba(255,181,71,.6)" });
-  const gM = E.gshot(at("T12", "اور پھر") - 0.1, b12.t1, "muqabla", { enter: "zoom" });
-  const km = E.kin(gM, "مقابلہ", 960, 480, 200, at("T12", "مقابلہ"), null, { color: COL.pink, sfx: false }); sfx(at("T12", "مقابلہ"), "impact", { g: 0.24 });
-  tl.fromTo(km, { scale: 1.2 }, { scale: 1, duration: 1.2, ease: E.EZ }, at("T12", "مقابلہ"));
-  // T13 · reel life vs real life, then hold on the real room
-  const tK = at("T13", "اور پھر سوچتے");
-  const sp = KIT.split(E, b12.t1 - 0.05, tK - 0.1);
-  E.ur(sp.sh, "کچھ سیکنڈ", 480, 790, at("T13", "کچھ سیکنڈ"), null, { color: COL.pink, size: 40, cls: "bare" });
-  const tH = at("T13", "چوبیس گھنٹے"); E.ur(sp.sh, "24 گھنٹے: بل • بیماری • تھکن", 1440, 790, tH, null, { color: COL.blue, size: 40 });
-  const rm = KIT.room(E, tK - 0.1, pause("T13", "reset").a, { kb: [1.0, 1.1], pos: "70% 55%" });
-  E.kin(rm, "ہم میں کیا کمی ہے؟", 560, 470, 96, at("T13", "ہم میں"), null, { hot: [2, 3], hotColor: COL.pink });
-  E.cover(at("T13", "ہم میں") - 0.1, pause("T13", "reset").a);
-  E.reset(pause("T13", "reset").a, DUR, "CUP_R2", "گھر والوں کا دباؤ", "GHAR WALON KA PRESSURE");
+  const K = KIT, U = K.ur;
+  const b10 = blk("T10"), b11 = blk("T11"), b12 = blk("T12");
+
+  // T10 · title in the room; the phone you won't throw; the moment; the scroll; phubbing
+  const tProb = at("T10", "مسئلہ فون"), tUs = at("T10", "اور ہم"), tHab = at("T10", "اس عادت");
+  const r0 = K.take(E, "RM_PHONE", 0, tProb - 0.1, { sfx: false, fo: 0.3 });
+  E.kin(r0, "دوسرا دباؤ: موبائل", 960, 300, 120, at("T10", "دوسرا"), at("T10", "پھینک") - 0.6, { times: [at("T10", "دوسرا"), at("T10", "دباؤ"), at("T10", "موبائل")], hot: [2] });
+  sfx(at("T10", "موبائل"), "buzz", { g: 0.24 });
+  const ph = E.svg(r0, 1920, 1080, `<g class="ph"><rect x="900" y="430" width="120" height="230" rx="22" fill="#0c0c0f" stroke="#3a3d46" stroke-width="5"/><rect x="910" y="444" width="100" height="196" rx="14" fill="#5b7bff"/></g>`, "left:0;top:0");
+  const tTh = at("T10", "پھینک"), tBack = at("T10", "مانے");
+  tl.fromTo(ph.querySelector(".ph"), { opacity: 0, y: 80 }, { opacity: 1, y: 0, duration: 0.4 }, tTh - 0.5);
+  tl.to(ph.querySelector(".ph"), { x: 760, y: -420, rotation: 540, svgOrigin: "960 545", duration: 0.8, ease: "power2.in" }, tTh); sfx(tTh, "whoosh", { g: 0.2 });
+  tl.to(ph.querySelector(".ph"), { x: 0, y: 0, rotation: 720, duration: 0.9, ease: "back.out(1.2)" }, tBack); sfx(tBack, "boing", { g: 0.16 }); E.appear(tTh, "phone toss");
+  tl.to(ph.querySelector(".ph"), { opacity: 0, duration: 0.4 }, tProb - 0.6);
+  const vH = K.vid(E, "V_TALK_H", tProb - 0.1, tUs - 0.1);
+  E.kin(vH, "مسئلہ: وہ لمحہ", 960, 300, 100, at("T10", "مسئلہ وہ"), tUs - 0.5, { stagger: 0.16, hot: [1, 2] });
+  // the thumb that keeps scrolling (phone at night, drawn; no stock clip available)
+  const gS = K.back(E, "RM_PHONE", tUs - 0.1, tHab - 0.1, { blur: 14, br: 0.3 });
+  const pw = div(gS, "", "position:absolute;left:0;top:-60px;width:1920px;height:1080px;transform:scale(.86);transform-origin:50% 40%");
+  const phone = div(pw, "phone", "", `<div class="ph-scr"><div class="strip"><img src="assets/illus/reel_main.svg"><img src="assets/illus/card_lux.svg"><img src="assets/illus/card_car.svg"></div><div class="ph-grad"></div></div>`);
+  const strip = phone.querySelector(".strip");
+  const thumb = div(pw, "", "position:absolute;left:1010px;top:700px;width:120px;height:170px;border-radius:60px 60px 40px 40px;background:linear-gradient(180deg,#c99b78,#9c6f52);box-shadow:0 20px 50px rgba(0,0,0,.5);z-index:3");
+  tl.fromTo(pw, { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.5, ease: E.EZ }, tUs - 0.1); E.appear(tUs - 0.1, "scroll");
+  for (let t = tUs + 0.2, i = 1; t < tHab - 0.6; t += 0.75, i++) { tl.to(strip, { yPercent: -33.33 * (i % 3), duration: 0.35, ease: "power3.out" }, t); tl.fromTo(thumb, { y: 0 }, { y: -120, duration: 0.3, ease: "power2.out", yoyo: true, repeat: 1 }, t - 0.1); sfx(t, "flick", { g: 0.08 }); }
+  const gB = K.back(E, "V_TALK_W3", tHab - 0.1, b10.t1, { blur: 10, br: 0.36 });
+  const eye = E.svg(gB, 1920, 1080, `<circle cx="560" cy="620" r="80" fill="#FF7AC6"/><path d="M450 800 Q560 690 670 800 Z" fill="#FF7AC6"/>
+    <circle cx="1360" cy="620" r="80" fill="#7CC4FF"/><path d="M1250 800 Q1360 690 1470 800 Z" fill="#7CC4FF"/>
+    <path class="ey" d="M650 610 L1270 610" stroke="#F5F5F2" stroke-width="6" stroke-dasharray="18 14" stroke-linecap="round"/>
+    <g class="pp" opacity="0"><rect x="1120" y="540" width="80" height="150" rx="14" fill="#0c0c0f" stroke="#5b7bff" stroke-width="5"/><rect x="1128" y="552" width="64" height="126" rx="8" fill="#5b7bff"/></g>`, "left:0;top:0");
+  tl.fromTo(eye, { opacity: 0 }, { opacity: 1, duration: 0.5 }, tHab); E.draw(tHab + 0.2, eye.querySelector(".ey"), 0.8); E.appear(tHab, "eye line");
+  const tIg = at("T10", "نظرانداز");
+  tl.fromTo(eye.querySelector(".pp"), { opacity: 0, y: -200 }, { opacity: 1, y: 0, duration: 0.45, ease: "back.out(1.6)" }, tIg - 0.5);
+  tl.to(eye.querySelector(".ey"), { attr: { d: "M650 610 L1110 610" }, opacity: 0.35, duration: 0.4 }, tIg); sfx(tIg, "thud", { g: 0.2 });
+  E.card(gB, `<div class="u" style="font-size:96px;color:#C8FF4D">فَبنگ</div><div class="k">PHUBBING · PHONE + SNUBBING</div>`, 960, 270, at("T10", "فَبنگ"), null, { color: COL.lime });
+
+  // T11 · three cities, 300 people; the real study page; correlation, not proof; real footage for "a place to hide"
+  const tWho = at("T11", "جن کو"), tBut = at("T11", "لیکن دھیان"), tHide = at("T11", "فون صرف");
+  const gM = K.back(E, "CUP_CM2", b10.t1 - 0.05, tWho - 0.1, { blur: 14, br: 0.32 });
+  const map = div(gM, "", "position:absolute;left:0;top:0;width:1920px;height:1080px;opacity:0");
+  const pins = [["کراچی", 1180, 700, "کراچی"], ["لاہور", 1420, 400, "لاہور"], ["اسلام آباد", 1290, 240, "اسلام آباد"]].map(([n, x, y, k]) => {
+    const g = div(map, "", `position:absolute;left:${x}px;top:${y}px;opacity:0`);
+    E.svg(g, 80, 100, `<path d="M40 96 C14 60 6 44 6 32 A34 34 0 1 1 74 32 C74 44 66 60 40 96 Z" fill="#C8FF4D"/><circle cx="40" cy="32" r="13" fill="#0B0C10"/>`, "left:-40px;top:-100px");
+    const l = div(g, "slab", "left:0;top:46px;font-size:40px", n); U(l); gsap.set(l, { xPercent: -50, yPercent: -50 });
+    const t = at("T11", k); tl.fromTo(g, { opacity: 0, y: -80 }, { opacity: 1, y: 0, duration: 0.5, ease: "bounce.out" }, t); sfx(t, "pin", { g: 0.16 }); return g; });
+  const n300 = div(map, "", "position:absolute;left:600px;top:470px;text-align:center", `<div class="cv" style="font-family:InterV;font-weight:900;font-size:220px;color:#F5F5F2;line-height:1">0</div><div class="slab" style="position:relative;font-size:46px">شادی شدہ لوگ</div>`); gsap.set(n300, { xPercent: -50, yPercent: -50 });
+  tl.to(map, { opacity: 1, duration: 0.3 }, b10.t1); E.txt(b10.t1, gM.t1 + 0.5, "cities + 300"); E.appear(b10.t1, "map");
+  const t3 = at("T11", "تین سو"), l3 = at("T11", "تین سو", 1, "e"); E.count(n300.querySelector(".cv"), t3, l3 + 0.15, 0, 300); sfx(l3, "impact", { g: 0.22 });
+  K.ev(E, "P5", tWho - 0.1, tBut - 0.1, { bg: "CUP_RECAP", src: "REAL PAGE · UMT · ARSHAD &amp; IMRAN 2022 · N = 300",
+    sweeps: [["n300", tWho + 0.1], ["neg", at("T11", "فون میں گم")], ["sat", at("T11", "اطمینان")]] });
+  const gD = K.back(E, "V_TALK_W", tBut - 0.1, tHide - 0.1, { blur: 12, br: 0.32 });
+  const dg = div(gD, "", "position:absolute;left:0;top:0;width:1920px;height:1080px;opacity:0");
+  const nP = div(dg, "node", "left:620px;top:440px", "فون"), nD = div(dg, "node", "left:1300px;top:440px;border-color:#FFB547;color:#FFB547", "دوری"); U(nP); U(nD); gsap.set([nP, nD], { xPercent: -50, yPercent: -50 });
+  const ar = E.svg(dg, 1920, 1080, `<path class="a1" d="M760 440 L1150 440" stroke="#F5F5F2" stroke-width="8" stroke-linecap="round"/><path class="h1" d="M1120 412 L1156 440 L1120 468" fill="none" stroke="#F5F5F2" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path class="h2" d="M800 412 L764 440 L800 468" fill="none" stroke="#FFB547" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0"/>
+    <text class="qm" x="955" y="400" text-anchor="middle" font-family="InterV" font-weight="900" font-size="120" fill="#FFB547" opacity="0">?</text>`, "left:0;top:0");
+  tl.to(dg, { opacity: 1, duration: 0.4 }, tBut); E.txt(tBut, gD.t1 + 0.5, "cause diagram"); E.appear(tBut, "diagram");
+  const tPr = at("T11", "ثبوت"); tl.fromTo(ar.querySelector(".qm"), { opacity: 0, scale: 0.5, svgOrigin: "955 360" }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(2)" }, tPr); sfx(tPr, "pop", { g: 0.16 });
+  const tRev = at("T11", "دوریاں پہلے");
+  tl.to(ar.querySelector(".h1"), { opacity: 0, duration: 0.3 }, tRev); tl.to(ar.querySelector(".h2"), { opacity: 1, duration: 0.3 }, tRev); tl.to(ar.querySelector(".a1"), { stroke: "#FFB547", duration: 0.3 }, tRev); tl.to(ar.querySelector(".qm"), { opacity: 0, duration: 0.3 }, tRev); sfx(tRev, "swipe", { g: 0.16 });
+  tl.to(nD, { scale: 1.15, duration: 0.4, yoyo: true, repeat: 1 }, tRev);
+  K.vid(E, "V_ALONE_C", tHide - 0.1, b11.t1, { dim: 0.32 });
+
+  // T12 · the Rawalpindi courts (real page); reasons told in court, not proven alone; the comparison
+  const tCourt = at("T12", "یہ عدالتوں"), tMuq = at("T12", "اور پھر");
+  K.ev(E, "P6", b11.t1 - 0.05, tCourt - 0.1, { bg: "CUP_HOOK", src: "REAL PAGE · EXPRESS TRIBUNE · 1 OCT 2026 · RAWALPINDI",
+    sweeps: [["apps", at("T12", "فیس بک")], ["night", at("T12", "رات بھر")]] });
+  const gR = K.back(E, "V_TALK_H", tCourt - 0.1, tMuq - 0.1, { blur: 12, br: 0.34 });
+  const rc = E.card(gR, `<div class="u" style="font-size:56px">عدالت میں بتائی گئی وجہیں</div><div class="u r2" style="font-size:56px;color:#FFB547;margin-top:-24px">اکیلی ثابت شدہ وجہ نہیں</div>`, 960, 430, tCourt + 0.05, null, { color: COL.amber });
+  tl.fromTo(rc.querySelector(".r2"), { opacity: 0 }, { opacity: 1, duration: 0.4 }, at("T12", "اکیلی"));
+  const c2 = K.take(E, "CUP_CM2", tMuq - 0.1, b12.t1, {});
+  E.kin(c2, "مقابلہ", 960, 380, 170, at("T12", "مقابلہ"), null, { color: COL.amber }); sfx(at("T12", "مقابلہ"), "thud", { g: 0.28 });
+
+  // T13 · reel life against the real room (the rendered room take plays from "asal zindagi"); the question over real footage
+  const tThink = at("T13", "اور پھر سوچتے"), rs = pause("T13", "reset");
+  K.split2(E, b12.t1 - 0.05, tThink - 0.1, "RM_QUIET", { reel: at("T13", "ریل") + 0.1, real: at("T13", "اصل زندگی") });
+  const vA = K.vid(E, "V_ALONE_D", tThink - 0.1, rs.a, { dim: 0.3 });
+  E.kin(vA, "ہم میں کیا کمی ہے؟", 960, 330, 100, at("T13", "ہم میں"), null, { stagger: 0.16, hot: [3] });
+  E.reset(rs.a, DUR, "CUP_R2", "گھر والوں کا دباؤ", "GHAR WALON KA PRESSURE");
 }

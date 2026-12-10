@@ -180,3 +180,6 @@ html, body { width:1920px; height:1080px; overflow:hidden; background:var(--bg);
 .rlist .hd { font-family:"Nastaliq"; font-weight:700; font-size:36px; line-height:2.3; color:var(--muted); text-align:right; }
 .pill2 { position:absolute; display:flex; align-items:center; gap:22px; padding:14px 40px; border-radius:999px; background:rgba(11,12,16,.75); border:3px solid rgba(233,180,76,.8); box-shadow:0 0 40px rgba(233,180,76,.2); font-family:"InterV"; font-weight:900; }
 .pill2 .kw { font-size:64px; letter-spacing:.06em; color:var(--gold); } .pill2 .n { font-size:72px; color:#F5F5F2; } .pill2 .n.l { color:var(--lime); } .pill2 .a { font-size:56px; color:rgba(245,245,242,.6); }
+
+/* stage 3: words often sit on bright pictures (the white cup, daylight footage) */
+.kin { text-shadow: 0 4px 26px rgba(0,0,0,.9), 0 0 70px rgba(0,0,0,.7), 0 2px 4px rgba(0,0,0,.8); }

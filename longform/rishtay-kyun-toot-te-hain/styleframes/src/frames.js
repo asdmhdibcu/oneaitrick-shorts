@@ -130,7 +130,16 @@ function split() {
   scene.add(new THREE.HemisphereLight("#a9bad2", "#120e0a", 0.42));
   const key = new THREE.SpotLight("#ffe7c9", 14, 0, 0.5, 0.8, 1.6); key.position.set(-1.5, 3.4, 2.6); key.target.position.set(0, 0.5, 0); key.castShadow = true; key.shadow.mapSize.set(2048, 2048); scene.add(key, key.target);
   const c = compose(r, scene, cam, W, H, { s: 0.32, r: 0.4, t: 0.97 }); c.render();
-  if (window.__ROOM_ONLY) { done(); return; }
+  if (window.__ROOM_ONLY) {
+    // room takes: dolly toward the look point, a small pan, the lamp level and the phone's glow, per frame
+    const P0 = cam.position.clone(), LA = new THREE.Vector3(0.05, 0.62, 0); let phv = 0.75, phObj = ph;
+    window.SETP = (o) => { o = o || {};
+      const dz = o.dz == null ? 1 : o.dz, px = o.px || 0, py = o.py || 0;
+      cam.position.copy(P0.clone().sub(LA).multiplyScalar(dz).add(LA)).add(new THREE.Vector3(px, py, 0)); cam.lookAt(LA.x + px * 0.7, LA.y + py * 0.7, LA.z);
+      lampL.intensity = o.lamp == null ? 5.2 : o.lamp; moon.intensity = o.moon == null ? 10 : o.moon;
+      if (o.ph != null && Math.abs(o.ph - phv) > 0.01) { scene.remove(phObj); phObj = phone(o.ph); phObj.position.set(0.14, 0.576, 0.42); phObj.rotation.y = 0.5; scene.add(phObj); phv = o.ph; }
+      c.render(); };
+    done(); return; }
   overlay(`
     <div class="reel-side">
       <div class="reel-amb"></div>

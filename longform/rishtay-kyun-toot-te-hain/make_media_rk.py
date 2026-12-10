@@ -69,6 +69,17 @@ if os.path.exists("/home/claude/rk3d/mt_hook.mp4"):
     shutil.copy("/home/claude/rk3d/mt_hook.mp4", f"{OUT}/CUP_HOOK.mp4"); MED["CUP_HOOK"] = {"src": f"{OUT}/CUP_HOOK.mp4", "v": 1, "d": 32.5, "kind": "cup3d"}
 for f in sorted(os.listdir("assets/plates")) if os.path.isdir("assets/plates") else []:
     MED["S_" + f.split(".")[0].upper()] = {"src": "assets/plates/" + f}
+# blurred copies for the designed beats that sit on a blurred moving picture (K.back): blurring in the browser on every
+# frame tripled the render time; a pre-blurred clip costs nothing at render time
+BLUR = ["CUP_HOOK", "CUP_RECAP", "CUP_CM0", "CUP_CM1", "CUP_CM2", "CUP_CM3", "CUP_CM5", "CUP_CM6", "RM_PHONE", "RM_QUIET", "RM_HOME",
+        "V_TALK_W", "V_TALK_H", "V_TALK_H2", "V_TALK_W3", "V_HANDS_B"]
+for k in BLUR:
+    if k not in MED: continue
+    dst = f"{OUT}/{k}_BL.mp4"
+    if not os.path.exists(dst) or os.path.getmtime(dst) < os.path.getmtime(MED[k]["src"]):
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", MED[k]["src"], "-vf", "scale=640:360,gblur=sigma=5,scale=1920:1080:flags=bicubic,format=yuv420p",
+                        "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "26", "-r", "30", "-g", "15", "-movflags", "+faststart", dst], check=True)
+    MED[k + "_BL"] = dict(MED[k], src=dst, blurred=1)
 open("assets/media.js", "w").write("window.MEDIA=" + json.dumps(MED, indent=0) + ";\n")
 PR = {}
 SRC = {"P_LAHORE_KHULA": "LAHORE", "P_RWP_SULAH": "RWP_SULAH", "P_RWP_SOCIAL": "RWP_SOCIAL", "P3_PSSR": "P3", "P4_PUBMED": "P4", "P5_UMT": "P5",

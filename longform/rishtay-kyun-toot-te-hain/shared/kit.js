@@ -128,8 +128,10 @@
   // a designed beat over a blurred, darkened moving picture (never a flat background)
   K.back = (E, id, t0, t1, o) => {
     o = o || {};
-    const sh = E.media(t0, t1, id, Object.assign({ kb: [1.08, 1.16], dim: 0.15, kind: o.kind || "graphic", sfx: o.sfx }, o));
-    sh.m.style.filter = `blur(${o.blur == null ? 16 : o.blur}px) brightness(${o.br == null ? 0.42 : o.br}) saturate(.85)`;
+    const bl = (window.MEDIA || {})[id + "_BL"], use = bl ? id + "_BL" : id, br = o.br == null ? 0.42 : o.br;
+    const sh = E.media(t0, t1, use, Object.assign({ kb: [1.08, 1.16], dim: 0.15, kind: o.kind || "graphic", sfx: o.sfx }, id.startsWith("V_") ? { tag: "ILLUSTRATIVE" } : {}, o));
+    if (bl) sh.scrim.style.opacity = (1 - br).toFixed(2);   // pre-blurred clip: darken with the scrim (cheap), not a filter
+    else sh.m.style.filter = `blur(${o.blur == null ? 16 : o.blur}px) brightness(${br}) saturate(.85)`;
     return sh;
   };
   // evidence scene: the real page, large and centred over a blurred take, pushing in on each highlight as it is said
@@ -159,21 +161,27 @@
   // the pressure house, layered: the couple at the table; sahara, the wall crack, Ammi at the door, the sister's phone and
   // the in-laws' scroll build on their words; push in on the couple at the end
   K.house2 = (E, t0, t1, cues) => {
+    // the layered house as pre-rasterized images (styleframes/illus/house_raster.py): same layers, cheap to animate
     const sh = E.shot(t0, t1, "house", { kind: "illus" });
-    // every instance gets its own ids (two copies in one page would otherwise share clip paths and gradients)
-    const sx = "_h" + Math.round(t0 * 100);
-    const host = E.div(sh, "", "position:absolute;inset:0"); host.innerHTML = window.HOUSE_SVG.replace(/id="([^"]+)"/g, `id="$1${sx}"`).replace(/url\(#([^)]+)\)/g, `url(#$1${sx})`).replace(/href="#([^"]+)"/g, `href="#$1${sx}"`);
-    const svg = host.querySelector("svg"); svg.setAttribute("width", "1920"); svg.setAttribute("height", "1080");
-    const g = (id) => svg.querySelector("#" + id + sx);
-    const all = ["L_sahara", "L_crack", "L_ammi", "L_bubble", "L_behen", "L_susraal", "A_ammi", "A_behen", "A_susraal"];
-    all.forEach((id) => E.tl.set(g(id), { opacity: 0 }, 0));
+    const host = E.div(sh, "", "position:absolute;inset:0");
+    const img = (n) => { const im = document.createElement("img"); im.src = `assets/illus/house/${n}.png`; im.style.cssText = "position:absolute;left:0;top:0;width:1920px;height:1080px"; host.appendChild(im); return im; };
+    img("base");
+    const IDS = ["L_sahara", "M_kid", "M_care", "M_roof", "L_crack", "L_susraal", "L_behen", "A_susraal", "A_behen", "L_ammi", "A_ammi", "L_bubble"], G = {};
+    IDS.forEach((n) => { G[n] = img(n); E.tl.set(G[n], { opacity: 0 }, 0); });
+    const g = (id) => G[id];
+    const MO = { M_kid: "760px 811px", M_care: "960px 811px", M_roof: "1160px 811px", L_bubble: "1720px 425px", A_ammi: "1480px 480px", L_behen: "240px 510px", A_behen: "420px 520px" };
     E.tl.fromTo(host, { scale: 1.08 }, { scale: 1.0, duration: 1.6, ease: "power2.out", transformOrigin: "50% 55%" }, t0);
-    const on = (ids, t, from) => { ids.forEach((id, k) => E.tl.fromTo(g(id), Object.assign({ opacity: 0 }, from || {}), { opacity: 1, x: 0, y: 0, scale: 1, duration: 0.6, ease: "back.out(1.4)", svgOrigin: "960 540" }, t + k * 0.12)); E.appear(t, ids[0]); E.sfx(t, "weight", { g: 0.16 }); };
+    const medAuto = !cues.med;
+    const on = (ids, t, from) => { if (medAuto && ids.includes("L_sahara")) ids = ids.concat(["M_kid", "M_care", "M_roof"]);
+      ids.forEach((id, k) => E.tl.fromTo(g(id), Object.assign({ opacity: 0 }, from || {}), { opacity: 1, x: 0, y: 0, scale: 1, duration: 0.6, ease: "back.out(1.4)", transformOrigin: MO[id] || "960px 540px" }, t + k * 0.12));
+      E.appear(t, ids[0]); E.sfx(t, "weight", { g: 0.16 }); };
     const lab = (txt, x, y, t, tEnd, cls) => { const c = E.div(sh, "tag2" + (cls ? " " + cls : ""), `left:${x}px;top:${y}px;opacity:0`, txt); ur(c); gsap.set(c, { xPercent: -50, yPercent: -100 });
       E.tl.fromTo(c, { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.45 }, t); if (tEnd != null) E.tl.to(c, { opacity: 0, duration: 0.3 }, tEnd); E.txt(t, (tEnd != null ? tEnd : t1) + 0.3, "house label"); E.appear(t, "house label"); return c; };
-    const api = { sh, svg, g, on, lab, host };
-    if (cues.sahara != null) { on(["L_sahara"], cues.sahara, { y: 30 }); ["M_kid", "M_care", "M_roof"].forEach((m, i) => { if (cues.med && cues.med[i] != null) { E.tl.set(g(m), { opacity: 0 }, 0); E.tl.fromTo(g(m), { opacity: 0, scale: 0.4, svgOrigin: [760, 960, 1160][i] + " 811" }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(2.4)" }, cues.med[i]); E.sfx(cues.med[i], "pop", { g: 0.14 }); } }); }
-    if (cues.crack != null) { const p = g("L_crack").querySelector("path"); E.tl.set(g("L_crack"), { opacity: 1 }, cues.crack); if (p) E.draw(cues.crack, p, 0.7, "power2.in"); E.sfx(cues.crack, "crack", { g: 0.3 }); }
+    const api = { sh, g, on, lab, host };
+    if (cues.sahara != null) { E.tl.fromTo(g("L_sahara"), { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.6, ease: "back.out(1.4)" }, cues.sahara); E.appear(cues.sahara, "sahara"); E.sfx(cues.sahara, "weight", { g: 0.16 });
+      ["M_kid", "M_care", "M_roof"].forEach((m, i) => { const tm = cues.med && cues.med[i] != null ? cues.med[i] : cues.sahara + 0.2 * i;
+        E.tl.fromTo(g(m), { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(2.4)", transformOrigin: MO[m] }, tm); E.sfx(tm, "pop", { g: 0.14 }); }); }
+    if (cues.crack != null) { E.tl.set(g("L_crack"), { opacity: 1 }, cues.crack); E.tl.fromTo(g("L_crack"), { clipPath: "inset(0% 0% 100% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.7, ease: "power2.in" }, cues.crack); E.sfx(cues.crack, "crack", { g: 0.3 }); E.appear(cues.crack, "crack"); }
     if (cues.ammi != null) { on(["L_ammi"], cues.ammi, { x: 60 }); on(["A_ammi", "L_bubble"], cues.ammi + 0.3, { scale: 0.6 }); }
     if (cues.behen != null) on(["L_behen", "A_behen"], cues.behen, { scale: 0.6 });
     if (cues.susraal != null) on(["L_susraal", "A_susraal"], cues.susraal, { y: -40 });
@@ -203,7 +211,8 @@
     for (let i = 1; i <= steps; i++) { E.tl.to(strip, { yPercent: -33.33 * (i % 3), duration: 0.5, ease: "power3.inOut" }, t0 + i * 2.6); E.sfx(t0 + i * 2.6, "flick", { g: 0.1 }); }
     E.tl.fromTo(ph, { rotation: -3, y: 10 }, { rotation: 2, y: -14, duration: t1 - t0, ease: "sine.inOut" }, t0);
     const hs = E.svg(rs, 960, 1080, Array.from({ length: 14 }, (_, i) => `<path class="ht" d="M0 6 C0 -2 12 -2 12 6 C12 -2 24 -2 24 6 C24 14 12 20 12 24 C12 20 0 14 0 6 Z" fill="${i % 3 ? "#FF7AC6" : "#ffd36e"}" transform="translate(${560 + (i * 37) % 160} 900)"/>`).join(""), "left:0;top:0");
-    [...hs.querySelectorAll(".ht")].forEach((h, i) => { const d = 2.4 + (i % 4) * 0.4, st = t0 + 0.3 + i * ((t1 - t0 - 2.5) / 14); E.tl.fromTo(h, { opacity: 0, y: 0, x: 0, scale: 0.8 }, { opacity: 0.9, y: -520 - (i % 5) * 40, x: ((i % 2) ? 1 : -1) * (30 + i * 3), scale: 1.5, duration: d, ease: "power1.out" }, st); E.tl.to(h, { opacity: 0, duration: 0.5 }, st + d - 0.5); });
+    [...hs.querySelectorAll(".ht")].forEach((h, i) => { const d = 2.4 + (i % 4) * 0.4, st = t0 + 0.3 + i * ((t1 - t0 - 2.5) / 14); E.tl.set(h, { opacity: 0 }, 0); E.tl.fromTo(h, { y: 0, x: 0, scale: 0.8 }, { y: -520 - (i % 5) * 40, x: ((i % 2) ? 1 : -1) * (30 + i * 3), scale: 1.5, duration: d, ease: "power1.out" }, st);
+      E.tl.to(h, { opacity: 0.9, duration: 0.3 }, st); E.tl.to(h, { opacity: 0, duration: 0.45 }, st + d - 0.7); });
     E.div(rs, "illus", "", "ILLUSTRATION"); E.txt(t0, t1, "tag:illustration");
     const seam = E.div(sh, "seam", ""); E.tl.fromTo(seam, { scaleY: 0 }, { scaleY: 1, duration: 0.8, ease: "power2.out", transformOrigin: "50% 0" }, t0);
     if (cues && cues.reel != null) { const l = E.div(rs, "lbl pink", "opacity:0", "ریل لائف"); ur(l); E.tl.to(l, { opacity: 1, duration: 0.4 }, cues.reel); E.tl.to(l, { opacity: 0, duration: 0.3 }, cues.real); E.txt(cues.reel, cues.real + 0.3, "reel label"); }
@@ -214,5 +223,5 @@
   K.seq = (beats, end) => beats.forEach(([t, fn], i) => fn(t, i + 1 < beats.length ? beats[i + 1][0] : end));
 })();
 // a designed beat over the picture itself (dimmed, not blurred): the picture still carries the frame
-(function () { const K = window.KIT; K.over = (E, id, t0, t1, o) => { o = Object.assign({ dim: 0.5 }, o || {}); delete o.blur; delete o.br; if (id.startsWith("CUP_")) { o.dim = Math.max(o.dim, 0.45); o.grade = o.grade || "brightness(.6) saturate(.9)"; }
+(function () { const K = window.KIT; K.over = (E, id, t0, t1, o) => { o = Object.assign({ dim: 0.5 }, o || {}); delete o.blur; delete o.br; if (id.startsWith("CUP_")) { o.dim = Math.max(o.dim, 0.36); o.grade = o.grade || "brightness(.66) saturate(.92)"; }
   return id.startsWith("V_") ? K.vid(E, id, t0, t1, o) : K.take(E, id, t0, t1, Object.assign({ kb: [1.02, 1.07] }, o)); }; })();

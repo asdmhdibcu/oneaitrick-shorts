@@ -37,7 +37,7 @@ function buildChapter(E) {
   tl.fromTo(hc.querySelector(".r2"), { opacity: 0 }, { opacity: 1, duration: 0.4 }, at("T19", "خرچے"));
   const gO = K.back(E, "V_TALK_H2", tLaw - 0.1, tHome - 0.1, { blur: 12, br: 0.32 });
   const oc = E.card(gO, `<div class="u" style="font-size:46px;color:#9A9DA6">وکیلوں کی رائے</div><div class="u" style="font-size:66px;margin-top:-22px"><span class="o1">بے روزگاری</span> • <span class="o2">نشہ</span></div>
-    <div class="stp" style="position:absolute;right:-40px;top:-30px;padding:6px 22px;border:5px solid #FFB547;border-radius:12px;font-family:Mono;font-weight:700;font-size:30px;letter-spacing:.12em;color:#FFB547;transform:rotate(-10deg);opacity:0;background:rgba(11,12,16,.8)">OPINION · NOT RESEARCH</div>`, 960, 440, at("T19", "وکیل"), null, { color: COL.amber });
+    <div style="text-align:center;margin-top:6px"><span class="stp" style="display:inline-block;padding:6px 22px;border:5px solid #FFB547;border-radius:12px;font-family:Mono;font-weight:700;font-size:30px;letter-spacing:.12em;color:#FFB547;transform:rotate(-4deg);opacity:0">OPINION · NOT RESEARCH</span></div>`, 960, 440, at("T19", "وکیل"), null, { color: COL.amber });
   tl.fromTo(oc.querySelector(".o1"), { opacity: 0.15 }, { opacity: 1, duration: 0.3 }, at("T19", "بے روزگاری")); tl.fromTo(oc.querySelector(".o2"), { opacity: 0.15 }, { opacity: 1, duration: 0.3 }, at("T19", "نشے"));
   const tOp = at("T19", "رائے"); tl.fromTo(oc.querySelector(".stp"), { opacity: 0, scale: 1.8 }, { opacity: 1, scale: 1, duration: 0.35, ease: "power3.in" }, tOp); sfx(tOp + 0.3, "thud", { g: 0.26 });
   const vB = K.vid(E, "V_FAM_B", tHome - 0.1, b19.t1, { dim: 0.32 });

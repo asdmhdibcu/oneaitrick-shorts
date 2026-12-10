@@ -34,3 +34,31 @@
 - The NOWNESS clip has burned-in subtitles from about 14.5 s: only 0–14.2 s is used; short windows play at 0.8–0.85x to hold their shot.
 - `E.count` tweens use `immediateRender: false`, or a later counter on the same element shows its value early.
 - The room plate needs a view offset (`off=0.25`) to centre the two chairs.
+
+## Stage 3 visual rebuild (10 Dec 2026, Asad's draft review)
+
+- **Rule now enforced by `qa_page.py`:** captions plus at most ONE other text element at any moment (ILLUSTRATIVE tags
+  exempt, fade tails ignored); holds stay clean; every shot at least 2 s. It also prints screen time by kind.
+- **Beat helpers (`shared/kit.js`):** `K.vid` (real B-roll, ILLUSTRATIVE, filmic grade, slow push), `K.take` (3D cup or
+  room take), `K.over` (a designed beat over the picture itself, dimmed), `K.back` (a designed beat over a blurred moving
+  picture), `K.ev` (real page, large and centred, highlight sweeps with a push-in on each), `K.counter`, `K.house2`
+  (pressure house), `K.split2` (reel life vs the rendered room).
+- **B-roll windows:** `make_media_rk.py` cuts 6–12 s windows; second uses get their own moment and a mirrored or
+  re-cropped framing (V_TALK_W2/W3/F2/F3/H2, V_HANDS_D/E, V_WED_D, V_FAM_D, V_ALONE_C/D) so no shot repeats.
+- **3D takes:** `styleframes/takes2.py` (copied from the render box) renders CUP_CM0–CM6 (close/low cup takes, cracks,
+  gold) and RM_HOME/PHONE/QUIET/WARM (the room with dolly, lamp, moon and phone-glow animation; `window.SETP` room mode
+  in `styleframes/src/frames.js`). `make_media_rk.py` copies RM_* as `room3d`, the rest as `CUP_*`.
+- **Pressure house:** `styleframes/illus/house_layers.py` builds the layered SVG; `styleframes/illus/house_raster.py`
+  rasterizes each layer to `assets/illus/house/*.png`. The live SVG (about 80 filters, two copies on the T14/T17 page)
+  timed out HyperFrames' check; the images pass and render fast. Layers build on the claim words (sahara + medallions,
+  wall crack, Ammi + bubble, the sister's call, the in-laws' list, push into the couple).
+- **Stage-3 captures:** `make_captures3_rk.py /home/claude/s3ocr` stitches P3–P10 from the pack's PDFs (150 dpi PNG +
+  tesseract TSV per page) into one card each, highlight boxes found by OCR.
+- **Stock clips:** the free-licence hosts are blocked here, so the lifestyle reel, the phone at night and the chai close-ups
+  are code scenes or our 3D takes (see COVERAGE.md). No Lahore street beat.
+- **Coverage:** `make_coverage_rk.py` -> COVERAGE.md with real-video seconds per chapter. Contact sheet:
+  `python3 -I make_contact_rk.py VIDEO OUT.jpg 6 8`.
+- **Gotchas:** a beat longer than its clip freezes on the last frame (the engine warns "clip short": pick CUP_HOOK or
+  CUP_RECAP, 32–34 s, for long blurred backgrounds); clear `assets/vids/*.html` before `static_media_rk.py` or stale
+  video tags survive; with 2 CPUs, never run checks
+  while 3D takes render (checks time out).

@@ -36,7 +36,7 @@ Recommendation: send the **Urdu-script** text (`script-urdu.md`) to the voice, n
 | 17 | T02 | auraton | AU-ra-tõ | عورتوں | /ɔːrət̪õː/ | nasal end | |
 | 18 | T02 | ★ sulah | SU-lah | صلح | /sʊləɦ/ | *v2*: SU-lah, as in your v2 sheet (like subah) | |
 | 19 | T02 | nakaam | naa-KAAM | ناکام | /naːkaːm/ | | |
-| 20 | T03 | hamsafar yani wife | ham-sa-FAR YAA-nee WIFE | ہمسفر یعنی وائف | /ɦəmsəfər jaːniː waɪf/ | *v2*: English after yani | |
+| 20 | T03 | hamsafar yani apna jeevan saathi | ham-sa-FAR YAA-nee AP-naa JEE-van SAA-thee | ہمسفر یعنی اپنا جیون ساتھی | /ɦəmsəfər jaːniː əpnaː d͡ʒiːʋən saːt̪ʰiː/ | *v2 fix (10 Dec)*: replaces "wife"; aspirated th in saathi | |
 | 21 | T03 | qareeb | qa-REEB | قریب | /qəriːb/ | q | |
 | 22 | T04 | ★ larai | la-RAA-ee | لڑائی | /ləɽaːiː/ | ṛ flap, not r | |
 | 23 | T04 | jeetta | JEET-taa | جیتتا | /d͡ʒiːt̪t̪aː/ | held double t | |
@@ -145,12 +145,12 @@ Recommendation: send the **Urdu-script** text (`script-urdu.md`) to the voice, n
 | 126 | T02 | clear (also T09 "bht clear") | KLEER | کلیئر | /kliːr/ | *v2*: English | |
 | 127 | T03 | numbers | NUM-barz | نمبرز | /nʌmbərz/ | *v2*: you say "numbers", so the voice text says نمبرز (v1 had نمبروں) | |
 | 128 | T03 | ★ zehan | ZE-han | ذہن | /zɛɦən/ | *v2*: replaces dil; your sheet has ze-HAN, natural Urdu leans ZE-han, so listen for both | |
-| 129 | T03 | ★ rakhy | RAKH-ay | رکھے | /rəkʰeː/ | *v2*: spelled like your karny → کرنے; kh here is /kʰ/, not throat. If you meant rakh-EIN, the voice text becomes رکھیں | |
+| 129 | T03 | ★ rakhein | rakh-EIN | رکھیں | /rəkʰẽː/ | *v2 fix (10 Dec)*: was rakhy; kh is /kʰ/, not throat; nasal end | |
 | 130 | T04 | phr | PHIR | پھر | /pʰɪr/ | *v2*: aspirated ph, not f | |
 | 131 | T05 | pressure | PRE-shur | پریشر | /prɛʃər/ | *v2*: English after yani | |
 | 132 | T09 | bht | BO-hat | بہت | /bəɦʊt̪/ | *v2*: same word as #96 | |
 | 133 | T11 | sukoon | su-KOON | سکون | /sʊkuːn/ | *v2*: yani gloss for itminan | |
 | 134 | T14 | ik qism ke | ik QISM kay | اِک قسم کے | /ɪk qɪsm keː/ | *v2*: q is deep; kept as "ke" as you wrote it | |
 | 135 | T14 | saath dena | SAATH DE-naa | ساتھ دینا | /saːt̪ʰ d̪eːnaː/ | *v2*: aspirated th | |
-| 136 | T18 | ★ 2024 (said do hazaar chaubees) | do ha-ZAAR chau-BEES | دو ہزار چوبیس | /d̪oː ɦəzaːr t͡ʃɔːbiːs/ | *v2*: not in your change list; I used the Urdu form, as in T01. Mark it if you say "twenty twenty four" | |
+| 136 | T18 | ★ 2024 (said do hazaar chaubees) | do ha-ZAAR chau-BEES | دو ہزار چوبیس | /d̪oː ɦəzaːr t͡ʃɔːbiːs/ | *v2 fix (10 Dec)*: confirmed by Asad, said in Urdu as in T01 | |
 | 137 | T23 | lame excuses | LAME ex-KYOO-ziz | لیم ایکسکیوزز | /leːm ɪkskjuːzɪz/ | *v2*: English, as you say it | |

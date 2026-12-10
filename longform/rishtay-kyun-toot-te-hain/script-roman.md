@@ -1,6 +1,6 @@
 # Rishtay Kyun Toot-te Hain? · production script v2 (Roman Urdu, Asad-edited style applied)
 
-**LOCKED by Asad, 10 Dec 2026.** Words are his and stay exactly as written. Digits in this text are spoken as listed in PRONUNCIATION.md (v2 changes).
+**LOCKED by Asad, 10 Dec 2026** (three fixes from Asad the same night: T03 "hamsafar yani apna jeevan saathi", "rakhein", T18 2024 said "do hazaar chaubees"). Words are his and stay exactly as written. Digits in this text are spoken as listed in PRONUNCIATION.md (v2 changes).
 
 Marks (edit only, never sent to the voice): `⟨0.6⟩` micro-breath · `⟨D 1.5⟩` digest pause in seconds · `⟨LAND 3.0⟩` let-it-land beat, no narration · `⟨RESET 3.0⟩` chapter reset with music. `[tags]` are Eleven v4 tags and are sent. Each `T` block is one voice generation, written to run 20–35 s.
 V2 note: Asad's word edits applied (T01–T06, T09, T14, T18, T23, T25, T27 in his words; clear typos normalised: raat, chhat). His style rules applied to the rest: natural English code-switching, "yani" explainers, numbers as he speaks them (digits in text; spoken form in pronunciation notes), anaa/talaaq spellings. Islamabad numbers kept per Asad's edit, with "khabron ke mutabiq" guardrail.
@@ -17,8 +17,8 @@ V2 note: Asad's word edits applied (T01–T06, T09, T14, T18, T23, T25, T27 in h
 Aur khula ka matlab yeh nahi ke ghalti biwi ki thi. Lahore mein khula lene wali auraton par ek study ke mutabiq, aksar, umm, yeh aakhri rasta hota hai... jab sulah ki koshish pehle hi nakaam ho chuki ho. ⟨0.8⟩
 
 ### T03 · The test
-[curious] tu numbers ko yahin chhorte hain, aur apne ghar ki taraf chalte hain. Ek chhota sa test karte hain. Teen sawal. Jawab sirf aap apne zehan mein rakhy.
-Agar aap shaadi shuda hain, to ap apne hamsafar yani wife ke baare mein sochiye. Agar nahi, to us rishtay ke baare mein, jo aap ke sab se qareeb hai. ⟨0.8⟩
+[curious] tu numbers ko yahin chhorte hain, aur apne ghar ki taraf chalte hain. Ek chhota sa test karte hain. Teen sawal. Jawab sirf aap apne zehan mein rakhein.
+Agar aap shaadi shuda hain, to ap apne hamsafar yani apna jeevan saathi ke baare mein sochiye. Agar nahi, to us rishtay ke baare mein, jo aap ke sab se qareeb hai. ⟨0.8⟩
 
 ### T04 · Three questions
 [slowly] Pehla sawal. Larai mein pehle kaun jeetta hai... anaa, ya phr rishta? ⟨D 1.5⟩

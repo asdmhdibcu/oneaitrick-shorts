@@ -26,8 +26,8 @@
  {
   "block": "T03",
   "title": "T03 · The test",
-  "words": 58,
-  "speech": 26.4,
+  "words": 60,
+  "speech": 27.3,
   "pauses": 0.8,
   "start": 68.0,
   "tags": [
@@ -40,7 +40,7 @@
   "words": 62,
   "speech": 28.2,
   "pauses": 5.3,
-  "start": 95.2,
+  "start": 96.1,
   "tags": [
    "[slowly]",
    "[warmly]",
@@ -53,7 +53,7 @@
   "words": 66,
   "speech": 30.0,
   "pauses": 3.6,
-  "start": 128.7,
+  "start": 129.6,
   "tags": [
    "[calm]",
    "[serious]"
@@ -65,7 +65,7 @@
   "words": 48,
   "speech": 21.8,
   "pauses": 1.4,
-  "start": 162.3,
+  "start": 163.2,
   "tags": [
    "[curious]"
   ]
@@ -76,7 +76,7 @@
   "words": 48,
   "speech": 21.8,
   "pauses": 2.5,
-  "start": 185.5,
+  "start": 186.4,
   "tags": [
    "[thoughtful]",
    "[warmly]"
@@ -88,7 +88,7 @@
   "words": 45,
   "speech": 20.5,
   "pauses": 1.8,
-  "start": 209.8,
+  "start": 210.7,
   "tags": [
    "[curious]"
   ]
@@ -99,7 +99,7 @@
   "words": 67,
   "speech": 30.5,
   "pauses": 6.6,
-  "start": 232.1,
+  "start": 233.0,
   "tags": [
    "[calm]",
    "[warmly]"
@@ -111,7 +111,7 @@
   "words": 57,
   "speech": 25.9,
   "pauses": 2.6,
-  "start": 269.1,
+  "start": 270.0,
   "tags": [
    "[amused]",
    "[chuckles]",
@@ -124,7 +124,7 @@
   "words": 66,
   "speech": 30.0,
   "pauses": 3.5,
-  "start": 297.6,
+  "start": 298.5,
   "tags": [
    "[curious]",
    "[calm]"
@@ -136,7 +136,7 @@
   "words": 41,
   "speech": 18.6,
   "pauses": 1.8,
-  "start": 331.1,
+  "start": 332.0,
   "tags": [
    "[serious]",
    "[thoughtful]"
@@ -148,7 +148,7 @@
   "words": 47,
   "speech": 21.4,
   "pauses": 6.0,
-  "start": 351.6,
+  "start": 352.5,
   "tags": [
    "[thoughtful]",
    "[softly]"
@@ -160,7 +160,7 @@
   "words": 60,
   "speech": 27.3,
   "pauses": 2.6,
-  "start": 378.9,
+  "start": 379.8,
   "tags": [
    "[warmly]",
    "[gently]"
@@ -172,7 +172,7 @@
   "words": 52,
   "speech": 23.6,
   "pauses": 1.4,
-  "start": 408.8,
+  "start": 409.7,
   "tags": [
    "[gently]",
    "[curious]"
@@ -184,7 +184,7 @@
   "words": 47,
   "speech": 21.4,
   "pauses": 3.7,
-  "start": 433.8,
+  "start": 434.8,
   "tags": [
    "[curious]"
   ]
@@ -195,7 +195,7 @@
   "words": 46,
   "speech": 20.9,
   "pauses": 6.0,
-  "start": 458.9,
+  "start": 459.8,
   "tags": [
    "[thoughtful]",
    "[warmly]"
@@ -207,7 +207,7 @@
   "words": 51,
   "speech": 23.2,
   "pauses": 2.5,
-  "start": 485.8,
+  "start": 486.7,
   "tags": [
    "[serious]"
   ]
@@ -218,7 +218,7 @@
   "words": 49,
   "speech": 22.3,
   "pauses": 0.8,
-  "start": 511.5,
+  "start": 512.4,
   "tags": [
    "[calm]"
   ]
@@ -229,7 +229,7 @@
   "words": 44,
   "speech": 20.0,
   "pauses": 2.8,
-  "start": 534.6,
+  "start": 535.5,
   "tags": [
    "[gently]",
    "[softly]"
@@ -241,7 +241,7 @@
   "words": 50,
   "speech": 22.7,
   "pauses": 6.5,
-  "start": 557.4,
+  "start": 558.3,
   "tags": [
    "[softly]",
    "[pause]",
@@ -254,7 +254,7 @@
   "words": 69,
   "speech": 31.4,
   "pauses": 2.8,
-  "start": 586.6,
+  "start": 587.5,
   "tags": [
    "[warmly]",
    "[calm]"
@@ -266,7 +266,7 @@
   "words": 58,
   "speech": 26.4,
   "pauses": 2.8,
-  "start": 620.8,
+  "start": 621.7,
   "tags": [
    "[gently]",
    "[curious]"
@@ -278,7 +278,7 @@
   "words": 54,
   "speech": 24.5,
   "pauses": 2.8,
-  "start": 649.9,
+  "start": 650.8,
   "tags": [
    "[warmly]"
   ]
@@ -289,7 +289,7 @@
   "words": 76,
   "speech": 34.5,
   "pauses": 3.7,
-  "start": 677.3,
+  "start": 678.2,
   "tags": [
    "[curious]",
    "[warmly]"
@@ -301,7 +301,7 @@
   "words": 80,
   "speech": 36.4,
   "pauses": 6.8,
-  "start": 715.5,
+  "start": 716.4,
   "tags": [
    "[serious]",
    "[slowly]"
@@ -313,7 +313,7 @@
   "words": 55,
   "speech": 25.0,
   "pauses": 3.3,
-  "start": 758.7,
+  "start": 759.6,
   "tags": [
    "[warmly]",
    "[gently]"
@@ -325,7 +325,7 @@
   "words": 42,
   "speech": 19.1,
   "pauses": 3.5,
-  "start": 787.0,
+  "start": 787.9,
   "tags": [
    "[curious]",
    "[warmly]"
@@ -337,7 +337,7 @@
   "words": 54,
   "speech": 24.5,
   "pauses": 1.4,
-  "start": 809.6,
+  "start": 810.5,
   "tags": [
    "[warmly]",
    "[softly]"

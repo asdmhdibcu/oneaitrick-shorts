@@ -2,7 +2,7 @@
 
 10 Dec 2026 · Asad Mehdi
 
-**Status: script v2 LOCKED by Asad (10 Dec). Urdu voice text, pronunciation list, timings and fact ledger are updated to v2; the T01 voice test is priced (estimate only) and styleframes v2 are made. Waiting for Asad: a yes on the T01 voice-test price and on styleframes v2. Nothing has been generated in ElevenLabs, and nothing renders until the voice test and styleframes are approved.**
+**Status: script v2 LOCKED by Asad (10 Dec), plus his three fixes that night (T03 jeevan saathi, rakhein, T18 2024 in Urdu). Urdu voice text, pronunciation list, timings and fact ledger are updated to v2; the T01 voice test is priced (estimate only) and styleframes v2 are made. Waiting for Asad: a yes on the T01 voice-test price and on styleframes v2. Nothing has been generated in ElevenLabs, and nothing renders until the voice test and styleframes are approved.**
 
 Long-form #3 and the channel's first Urdu video, for a Pakistani audience. Content-first, warm and practical: no blame, no gossip, no religious verdict. Topic chosen by Asad (Option C pack, 9 Dec 2026), not a podcast breakdown.
 

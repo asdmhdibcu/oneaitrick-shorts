@@ -1,0 +1,129 @@
+{
+ "file": "rishtay-voice-T01-T29-all-blocks.flac",
+ "asset": "gItGhPKEQsQuTVXgg1j0",
+ "flow": "yuZWUlb5UUfZ3qXijyft",
+ "node": "HygOHZB8uRP3fIER7Pk5",
+ "sample_rate": 44100,
+ "channels": 1,
+ "gap_samples": 44100,
+ "total_samples": 30933504,
+ "note": "All 29 approved takes (T01 = Asad's approved file, byte-identical) decoded from their 128 kb/s mp3 and joined in order with 1.0 s of silence between blocks. Split back by these sample offsets.",
+ "blocks": {
+  "T01": {
+   "start": 0,
+   "samples": 1255968
+  },
+  "T02": {
+   "start": 1300068,
+   "samples": 1150128
+  },
+  "T03": {
+   "start": 2494296,
+   "samples": 917280
+  },
+  "T04": {
+   "start": 3455676,
+   "samples": 1150128
+  },
+  "T05": {
+   "start": 4649904,
+   "samples": 1146600
+  },
+  "T06": {
+   "start": 5840604,
+   "samples": 871416
+  },
+  "T07": {
+   "start": 6756120,
+   "samples": 825552
+  },
+  "T08": {
+   "start": 7625772,
+   "samples": 737352
+  },
+  "T09": {
+   "start": 8407224,
+   "samples": 1136016
+  },
+  "T10": {
+   "start": 9587340,
+   "samples": 1118376
+  },
+  "T11": {
+   "start": 10749816,
+   "samples": 1125432
+  },
+  "T12": {
+   "start": 11919348,
+   "samples": 797328
+  },
+  "T13": {
+   "start": 12760776,
+   "samples": 959616
+  },
+  "T14": {
+   "start": 13764492,
+   "samples": 1164240
+  },
+  "T15": {
+   "start": 14972832,
+   "samples": 857304
+  },
+  "T16": {
+   "start": 15874236,
+   "samples": 786744
+  },
+  "T17": {
+   "start": 16705080,
+   "samples": 814968
+  },
+  "T18": {
+   "start": 17564148,
+   "samples": 934920
+  },
+  "T19": {
+   "start": 18543168,
+   "samples": 797328
+  },
+  "T20": {
+   "start": 19384596,
+   "samples": 896112
+  },
+  "T21": {
+   "start": 20324808,
+   "samples": 1023120
+  },
+  "T22": {
+   "start": 21392028,
+   "samples": 1319472
+  },
+  "T23": {
+   "start": 22755600,
+   "samples": 1188936
+  },
+  "T24": {
+   "start": 23988636,
+   "samples": 1044288
+  },
+  "T25": {
+   "start": 25077024,
+   "samples": 1227744
+  },
+  "T26": {
+   "start": 26348868,
+   "samples": 1569960
+  },
+  "T27": {
+   "start": 27962928,
+   "samples": 1160712
+  },
+  "T28": {
+   "start": 29167740,
+   "samples": 825552
+  },
+  "T29": {
+   "start": 30037392,
+   "samples": 896112
+  }
+ }
+}

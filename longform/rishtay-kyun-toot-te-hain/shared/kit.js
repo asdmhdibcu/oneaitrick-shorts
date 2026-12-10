@@ -24,7 +24,7 @@
 
   // a question alone on screen: small label above, the line rising word by word on the voice
   K.question = function (E, p, label, text, t0, t1, times, hot) {
-    const lab = E.div(p, "qlab", "opacity:0", label); ur(lab);
+    const enL = !/[\u0600-\u06FF]/.test(label); const lab = E.div(p, "qlab" + (enL ? " en" : ""), "opacity:0", label); if (!enL) ur(lab);
     E.tl.fromTo(lab, { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.4 }, t0 - 0.15); E.tl.to(lab, { opacity: 0, duration: 0.35 }, t1);
     const k = E.kin(p, text, 960, 540, 84, t0, t1, { times, hot: hot || [], hotColor: E.COL.lime, cls: "q" });
     E.cover(t0 - 0.1, t1 + 0.3);
@@ -225,3 +225,17 @@
 // a designed beat over the picture itself (dimmed, not blurred): the picture still carries the frame
 (function () { const K = window.KIT; K.over = (E, id, t0, t1, o) => { o = Object.assign({ dim: 0.5 }, o || {}); delete o.blur; delete o.br; if (id.startsWith("CUP_")) { o.dim = Math.max(o.dim, 0.36); o.grade = o.grade || "brightness(.66) saturate(.92)"; }
   return id.startsWith("V_") ? K.vid(E, id, t0, t1, o) : K.take(E, id, t0, t1, Object.assign({ kb: [1.02, 1.07] }, o)); }; })();
+
+// an English heading (titles, chapter and section headings are English from 10 Dec; narration and captions stay Urdu):
+// the words rise on their own beats (or on the spoken Urdu words they translate), one element
+(function () { const K = window.KIT; K.head = (E, p, text, x, y, size, t0, t1, o) => {
+  o = o || {};
+  const c = E.div(p, "en ehead", `left:${x}px;top:${y}px;font-size:${size}px;color:${o.color || "#F5F5F2"}`);
+  gsap.set(c, { xPercent: -50, yPercent: -50 });
+  const ws = text.split(/\s+/).map((w) => { const s = document.createElement("span"); s.className = "ew"; s.textContent = w; c.appendChild(s); c.appendChild(document.createTextNode(" ")); return s; });
+  const times = (o.times || ws.map((_, i) => t0 + i * (o.stagger || 0.1))).map((t, i, a) => Math.max(t, i ? a[i - 1] : t));
+  ws.forEach((s, i) => E.tl.fromTo(s, { opacity: 0, y: 30, filter: "blur(6px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: E.EZ }, times[i]));
+  (o.hot || []).forEach((i) => E.tl.to(ws[i], { color: o.hotColor || E.COL.lime, duration: 0.3 }, times[i] + 0.1));
+  if (t1 != null) E.tl.to(c, { opacity: 0, y: -14, duration: 0.4, ease: "power1.in" }, t1);
+  E.txt(t0, t1 == null ? (p && p.t1 != null ? p.t1 + 0.5 : E.DUR) : t1 + 0.4, "head:" + text); E.appear(t0, "head"); E.sfx(t0, "whoosh", { g: 0.08 });
+  return c; }; })();

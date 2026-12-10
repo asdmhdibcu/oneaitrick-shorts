@@ -115,3 +115,41 @@ Natural-speech habits in this script: "umm" once (T02); small-word repeats "aur,
 2. Shadi Kyun Nahi Chalti? 5 Sach Jo Koi Nahi Batata
 3. Mohabbat Kam, Ana Zyada? Rishton Ka Asal Test
 4. Ghar Walay, Mobile Aur Paisay: Rishta Kis Ne Torra?
+
+## Voice takes (10 Dec, approved T01 + T02–T29)
+
+Instant clone "Asad Mehdi" (`GikVzLs4gqx07FuQ5OmI`), `eleven_v4`, one take per block, no `voice_settings`, prompt = the block's locked v2 Urdu voice text with its tags (the ⟨…⟩ cadence marks are ours and are not sent). All in ElevenLabs flow `yuZWUlb5UUfZ3qXijyft`. Word timings come back with each take (ElevenLabs alignment) and are saved in `build/words/TNN.json`; the pages are now on this real timing (12:53.9 with the cadence pauses).
+Every take completed, in the Instant clone, and its aligned word list matches the locked text word for word (no skipped or squashed words). The alignment follows the input text, so it can't catch a mispronounced word: that needs a listen or a transcription.
+
+| Block | Take (s) | Credits | Generation |
+|---|---|---|---|
+| T01 | 28.48 | 354 | `tNqp0VH08c12IB2XCx7L` |
+| T02 | 26.08 | 167 | `GKX4EgAIHcw4V6EVe29k` |
+| T03 | 20.80 | 138 | `CZSdn8wuu2ydJuuqieIz` |
+| T04 | 26.08 | 166 | `ueKLB4MSdcKtsGiW45LU` |
+| T05 | 26.00 | 166 | `YVQbBC2IrUHeC1hU2Cw1` |
+| T06 | 19.76 | 115 | `mBjmwROblkDfyfBHTlkb` |
+| T07 | 18.72 | 120 | `uNPll3pAGNZ1bpP39LjY` |
+| T08 | 16.72 | 106 | `0dSrJvEaJmhfPY2Gz5Jm` |
+| T09 | 25.76 | 159 | `Z54kInws8gjtT34RakmE` |
+| T10 | 25.36 | 154 | `w7bFP2Rl4mEqahEVhvyG` |
+| T11 | 25.52 | 159 | `VcVnBRhoZ0UExAfZaHym` |
+| T12 | 18.08 | 118 | `afBZUmcWbNmVaofeaxuz` |
+| T13 | 21.76 | 124 | `OTaMHx2923Jb5Iuqr2YA` |
+| T14 | 26.40 | 154 | `eUHDeEGGjNDchR1cae94` |
+| T15 | 19.44 | 126 | `LXxnXLI0Urfq8YhhE2XM` |
+| T16 | 17.84 | 124 | `fj8Ct7cWkUhvbvp6yuZc` |
+| T17 | 18.48 | 116 | `Mn8lN5zFY6HtRpHbEhmg` |
+| T18 | 21.20 | 131 | `3fsVjCFyNkn9uhjbkhrf` |
+| T19 | 18.08 | 114 | `Jfeqe6cQ5VugHWNTGCDb` |
+| T20 | 20.32 | 114 | `KHgKlevtcTtbVc1HnmLn` |
+| T21 | 23.20 | 138 | `3FvUjl20Icfe4wuIJ0Yl` |
+| T22 | 29.92 | 171 | `w36RtUW3yFRC1hTGDjoB` |
+| T23 | 26.96 | 152 | `7ZXVA33bUdt9pASZxlBI` |
+| T24 | 23.68 | 138 | `Wqcq8o1rglJhML9rM6yt` |
+| T25 | 27.84 | 186 | `dR9U2gwZYZkKSBUMMNUW` |
+| T26 | 35.60 | 204 | `1ErbUi8mCVXoCiN0K1EX` |
+| T27 | 26.32 | 146 | `sSb6SPdPaxFtXrjWPdHO` |
+| T28 | 18.72 | 112 | `Z5dwHL0wrIKJq6VnpOmD` |
+| T29 | 20.32 | 134 | `o3WYyTfSoEgvC1tUCmtl` |
+| **Total** | **673.44 (11:13.44)** | **4302** | |

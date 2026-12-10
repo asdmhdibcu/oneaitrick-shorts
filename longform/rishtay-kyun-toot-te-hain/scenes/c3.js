@@ -10,7 +10,7 @@ function buildChapter(E) {
   // T14 · the strength (real footage), then the house
   const tKids = at("T14", "بچوں");
   const w0 = K.vid(E, "V_WED_A", 0, tKids - 0.35, { sfx: false, dim: 0.3 });
-  E.kin(w0, "تیسرا دباؤ: گھر والے", 960, 290, 116, at("T14", "تیسرا"), at("T14", "ہمارے گھر") - 0.4, { times: [at("T14", "تیسرا"), at("T14", "دباؤ"), at("T14", "گھر والے"), at("T14", "والے")], hot: [2, 3] });
+  K.head(E, w0, "PRESSURE 3: FAMILY", 960, 290, 116, at("T14", "تیسرا"), at("T14", "ہمارے گھر") - 0.4, { times: [at("T14", "تیسرا"), at("T14", "دباؤ"), at("T14", "گھر والے")], hot: [2] });
   sfx(at("T14", "گھر والے"), "thud", { g: 0.28 });
   E.kin(w0, "ہماری طاقت بھی", 960, 290, 96, at("T14", "طاقت"), null, { stagger: 0.14, color: COL.gold });
   const H = K.house2(E, tKids - 0.35, b14.t1 + 0.05, {
@@ -27,11 +27,11 @@ function buildChapter(E) {
   // T15 · two lists over a real family meal; everyone's own list; what research says
   const tBoth = at("T15", "اور دونوں"), tRes = at("T15", "تو ریسرچ");
   const vF = K.vid(E, "V_FAM_C", b14.t1 - 0.05, tBoth - 0.1, { dim: 0.48 });
-  const list = (h, hc, lines, keys, t0, t1) => { const c = div(vF, "ledger gold", `left:960px;top:430px;opacity:0`, `<div class="h" style="color:${hc}">${h}</div>` + lines.map((l, i) => `<div class="ln l${i}" style="opacity:0">${l}</div>`).join("")); U(c); gsap.set(c, { xPercent: -50, yPercent: -50 });
+  const list = (h, hc, lines, keys, t0, t1) => { const c = div(vF, "ledger gold", `left:960px;top:430px;opacity:0`, `<div class="h en" style="color:${hc}">${h}</div>` + lines.map((l, i) => `<div class="ln l${i}" style="opacity:0" dir="rtl" lang="ur">${l}</div>`).join("")); gsap.set(c, { xPercent: -50, yPercent: -50 });
     tl.fromTo(c, { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.55, ease: E.EZ }, t0); tl.to(c, { opacity: 0, y: -20, duration: 0.35 }, t1); E.txt(t0, t1 + 0.35, "list:" + h); E.appear(t0, "list"); sfx(t0, "card", { g: 0.18 });
     keys.forEach((k, i) => { const t = at("T15", k); tl.to(c.querySelector(".l" + i), { opacity: 1, duration: 0.35 }, t); sfx(t, "tick", { g: 0.12 }); }); };
-  list("شوہر سے امید", "#7CC4FF", ["ماں کو بھی خوش رکھو", "بیوی کو بھی"], ["ماں کو", "بیوی کو"], at("T15", "شوہر سے"), at("T15", "بیوی سے") - 0.2);
-  list("بیوی سے امید", "#FF7AC6", ["سب کو اپنا لو", "اپنی پسند کم بتاؤ"], ["سب کو", "اپنی پسند"], at("T15", "بیوی سے"), tBoth - 0.4);
+  list("EXPECTED OF THE HUSBAND", "#7CC4FF", ["ماں کو بھی خوش رکھو", "بیوی کو بھی"], ["ماں کو", "بیوی کو"], at("T15", "شوہر سے"), at("T15", "بیوی سے") - 0.2);
+  list("EXPECTED OF THE WIFE", "#FF7AC6", ["سب کو اپنا لو", "اپنی پسند کم بتاؤ"], ["سب کو", "اپنی پسند"], at("T15", "بیوی سے"), tBoth - 0.4);
   const gL = K.back(E, "CUP_CM3", tBoth - 0.1, tRes - 0.1, { blur: 12, br: 0.34 });
   for (let i = 0; i < 7; i++) { const sl = div(gL, "", `position:absolute;left:${420 + i * 160}px;top:430px;width:130px;height:170px;border-radius:10px;background:#efe7da;opacity:0;box-shadow:0 10px 30px rgba(0,0,0,.5)`);
     E.svg(sl, 130, 170, [0, 1, 2, 3].map((k) => `<path d="M18 ${40 + k * 30} L${110 - (k % 2) * 24} ${40 + k * 30}" stroke="#b9ad97" stroke-width="5" stroke-linecap="round"/>`).join(""), "left:0;top:0");
@@ -68,5 +68,5 @@ function buildChapter(E) {
   const tAm = at("T17", "امی"); tl.fromTo(qc, { opacity: 0, y: -20 }, { opacity: 1, y: 0, duration: 0.5, ease: E.EZ }, tAm); E.txt(tAm, H2.sh.t1 + 0.5, "quote"); E.appear(tAm, "quote"); sfx(tAm, "card", { g: 0.2 });
   const vH = K.vid(E, "V_HANDS_D", tIzz - 0.1, rs.a, { dim: 0.3 });
   E.kin(vH, "عزت بھی… اور حد بھی", 960, 300, 104, tIzz, null, { times: [at("T17", "عزت"), at("T17", "بھی"), at("T17", "اور حد"), at("T17", "حد", 2), at("T17", "بھی", 2)], hot: [0, 3], hotColor: COL.gold });
-  E.reset(rs.a, DUR, "CUP_R3", "پیسے، تھکن، خاموشی", "PAISAY, THAKAN, KHAMOSHI");
+  E.reset(rs.a, DUR, "CUP_R3", "MONEY, FATIGUE, SILENCE", null);
 }

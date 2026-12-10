@@ -6,7 +6,7 @@ function buildChapter(E) {
   const K = KIT, U = K.ur;
   const b22 = blk("T22"), b23 = blk("T23"), b24 = blk("T24"), b25 = blk("T25");
   // a habit card on top of its gold-seam take and the beat after it (one element)
-  const habit = (n, t, t0, t1, extra) => { const c = div(E.root, "habit", `left:960px;top:420px;opacity:0`, `<div class="n">${n}</div><div class="t">${t}</div>${extra || ""}`); U(c); gsap.set(c, { xPercent: -50, yPercent: -50 });
+  const habit = (n, t, t0, t1, extra) => { const c = div(E.root, "habit", `left:960px;top:420px;opacity:0`, `<div class="n en">${n}</div><div class="t en">${t}</div>${extra || ""}`); gsap.set(c, { xPercent: -50, yPercent: -50 });
     tl.fromTo(c, { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.6, ease: "back.out(1.6)" }, t0); tl.to(c, { opacity: 0, y: -20, duration: 0.35 }, t1);
     E.txt(t0, t1 + 0.35, "habit:" + t); E.appear(t0, "habit"); sfx(t0, "shimmer", { g: 0.26 }); return c; };
 
@@ -20,10 +20,10 @@ function buildChapter(E) {
   const g3 = K.back(E, "CUP_CM5", tThree - 0.1, tH1 - 0.1, { blur: 10, br: 0.36 });
   const cr = K.cracks(E, g3, 560, 300, 800, 380); [0, 1, 2, 3, 4].forEach((i) => tl.set(cr.ck[i], { strokeDashoffset: 0, opacity: 0.35 }, 0));
   [1, 2, 3].forEach((i, k) => cr.gold(i, tThree + k * 0.2, 0.8));
-  E.kin(g3, "تین عادتیں • چھوٹی، روز کی", 960, 790, 72, tThree, null, { stagger: 0.12, color: COL.gold });
+  K.head(E, g3, "THREE HABITS · SMALL, DAILY", 960, 790, 64, tThree, null, { stagger: 0.12, color: COL.gold });
   K.take(E, "CUP_G1", tH1 - 0.1, tH1 + 1.9, { sfx: "shimmer" });
   const gT = K.back(E, "V_TALK_W", tH1 + 1.9, tNo - 0.1, { blur: 10, br: 0.34 });
-  const h1 = habit("پہلی عادت", "سننا، بنا ٹوکے", tH1, tNo - 0.3, `<div class="clk" style="font-family:InterV;font-weight:900;font-size:96px;color:#C8FF4D;margin-top:-10px;opacity:0">10:00</div>`);
+  const h1 = habit("HABIT 1", "LISTEN, DON'T INTERRUPT", tH1, tNo - 0.3, `<div class="clk" style="font-family:InterV;font-weight:900;font-size:96px;color:#C8FF4D;margin-top:-10px;opacity:0">10:00</div>`);
   const tTen = at("T22", "دس منٹ"); tl.to(h1.querySelector(".clk"), { opacity: 1, duration: 0.3 }, tTen);
   E.count(h1.querySelector(".clk"), tTen + 0.3, tNo - 0.5, 600, 0, (v) => `${Math.floor(v / 60)}:${String(Math.floor(v % 60)).padStart(2, "0")}`, "none"); sfx(tTen, "tickloop", { g: 0.08, d: tNo - tTen - 0.5 });
   const vH = K.vid(E, "V_TALK_H2", tNo - 0.1, tEnd - 0.1, { dim: 0.32 });
@@ -48,7 +48,7 @@ function buildChapter(E) {
   K.take(E, "CUP_G2", tH2 - 0.1, tH2 + 1.9, { sfx: "shimmer" });
   const tBl = at("T23", "تم کبھی");
   const gB = K.back(E, "RM_PHONE", tH2 + 1.9, tLast - 0.1, { blur: 10, br: 0.34 });
-  habit("دوسری عادت", "”مجھے ایسا لگا“", tH2, tBl - 0.35);
+  habit("HABIT 2", "“I FELT…”, NOT BLAME", tH2, tBl - 0.35);
   const R = div(gB, "qcard red", "left:960px;top:400px;width:900px;opacity:0", `<div class="l">الزام</div><div class="q">”تم کبھی وقت نہیں دیتے۔“</div>`); U(R); gsap.set(R, { xPercent: -50, yPercent: -50 });
   tl.fromTo(R, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.45, ease: E.EZ }, tBl); E.txt(tBl, gB.t1 + 0.5, "blame"); E.appear(tBl, "blame"); sfx(tBl, "thud", { g: 0.22 });
   const sh = E.svg(gB, 1920, 1080, `<path class="shd" d="M1400 560 L1480 530 L1560 560 L1560 640 Q1560 720 1480 760 Q1400 720 1400 640 Z" fill="rgba(124,196,255,.85)" stroke="#F5F5F2" stroke-width="6" opacity="0"/>`, "left:0;top:0");
@@ -69,7 +69,7 @@ function buildChapter(E) {
   E.kin(c6, "نرم شروعات", 960, 330, 130, at("T24", "نرم"), null, { stagger: 0.2, color: COL.gold });
   K.take(E, "CUP_G3", tH3 - 0.1, tH3 + 1.9, { sfx: "shimmer" });
   const gMd = K.back(E, "V_TALK_W", tH3 + 1.9, b24.t1, { blur: 12, br: 0.32 });
-  habit("تیسری عادت", "صلح کا مائنڈسیٹ", tH3, tThird - 0.3);
+  habit("HABIT 3", "THE SULAH MINDSET", tH3, tThird - 0.3);
   const md = E.svg(gMd, 1920, 1080, `<path class="l1" d="M620 520 L960 420" stroke="rgba(245,245,242,.5)" stroke-width="6"/><path class="l2" d="M1300 520 L960 420" stroke="rgba(245,245,242,.5)" stroke-width="6"/>
     <circle class="a" cx="620" cy="560" r="90" fill="#7CC4FF"/><circle class="b" cx="1300" cy="560" r="90" fill="#FF7AC6"/>
     <g class="c"><circle cx="960" cy="400" r="110" fill="#E9B44C"/><path d="M930 360 C990 350 1000 420 955 430 C945 432 942 448 930 452" fill="none" stroke="#0B0C10" stroke-width="12" stroke-linecap="round"/></g>`, "left:0;top:0");
@@ -99,7 +99,7 @@ function buildChapter(E) {
   const tSafe = at("T26", "دونوں محفوظ"), tMar = at("T26", "جہاں مار"), tBar = at("T26", "وہاں"), tFirst = at("T26", "وہاں پہلے"), rs = pause("T26", "reset");
   const cold = "saturate(.5) brightness(.75) contrast(1.05)";
   const vC = K.vid(E, "V_TALK_W3", b25.t1 - 0.05, tMar - 0.1, { dim: 0.45, grade: cold, sfx: "swipe" });
-  E.kin(vC, "وہ شرط", 960, 300, 120, at("T26", "وہ شرط"), tSafe - 0.4, { color: COL.red });
+  K.head(E, vC, "THE CONDITION", 960, 300, 110, at("T26", "وہ شرط"), tSafe - 0.4, { color: COL.red });
   E.kin(vC, "دونوں محفوظ ہوں • دونوں چاہتے ہوں", 960, 300, 84, tSafe, null, { stagger: 0.12, hot: [1, 5], hotColor: COL.lime });
   const gD = K.back(E, "RM_QUIET", tMar - 0.1, tFirst - 0.1, { blur: 16, br: 0.24, fo: 0.4 });
   const dl = div(gD, "dcard", "left:960px;top:420px;opacity:0;--ac:#FF6B6B", [["مار پیٹ", "مار"], ["دھمکی", "دھمکی"], ["پیسوں، فون یا باہر جانے پر پہرا", "پیسوں"]].map(([w], i) => `<div class="u d${i}" style="font-size:62px;color:#6B6F7A;text-align:center">${w}</div>`).join(""));
@@ -112,7 +112,7 @@ function buildChapter(E) {
   tl.fromTo(nb, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.45, ease: E.EZ }, tTh); E.txt(tTh, gD.t1 + 0.5, "not a solution"); E.appear(tTh, "not a solution");
   tl.to(nb.querySelector(".sk"), { scaleX: 1, duration: 0.35, ease: "power2.out" }, tHal); tl.to(nb.querySelector(".nh"), { opacity: 1, duration: 0.35 }, tHal); sfx(tHal, "swipe", { g: 0.16 });
   const g8 = E.gshot(tFirst - 0.1, rs.a, "safety", { fi: 0.6 });
-  const sc = div(g8, "safe", "left:960px;top:430px;opacity:0", `<div class="h">پہلے حفاظت</div><div class="row"><div class="r15"><div class="num">15</div><div class="lab">پولیس</div></div><div class="r1099"><div class="num"><span>1</span><span>0</span><span>9</span><span>9</span></div><div class="lab">مفت قانونی مشورہ<br>منسٹری آف ہیومن رائٹس</div></div></div><div class="ft" style="font-family:Nastaliq;font-weight:700;font-size:34px;line-height:2.4;color:#9A9DA6;text-align:center;opacity:0">یہ ویڈیو کسی کو غیر محفوظ جگہ پر رُکنے کو نہیں کہتی</div>`); U(sc); gsap.set(sc, { xPercent: -50, yPercent: -50 });
+  const sc = div(g8, "safe", "left:960px;top:430px;opacity:0", `<div class="h en">SAFETY FIRST</div><div class="row"><div class="r15"><div class="num">15</div><div class="lab">پولیس</div></div><div class="r1099"><div class="num"><span>1</span><span>0</span><span>9</span><span>9</span></div><div class="lab">مفت قانونی مشورہ<br>منسٹری آف ہیومن رائٹس</div></div></div><div class="ft" style="font-family:Nastaliq;font-weight:700;font-size:34px;line-height:2.4;color:#9A9DA6;text-align:center;opacity:0">یہ ویڈیو کسی کو غیر محفوظ جگہ پر رُکنے کو نہیں کہتی</div>`); U(sc); gsap.set(sc, { xPercent: -50, yPercent: -50 });
   tl.fromTo(sc, { opacity: 0, scale: 0.94 }, { opacity: 1, scale: 1, duration: 0.7, ease: E.EZ }, tFirst);
   tl.to(sc, { scale: 1.04, duration: rs.a - tFirst - 0.7, ease: "none" }, tFirst + 0.7);
   tl.set([sc.querySelector(".r15"), sc.querySelector(".r1099")], { opacity: 0 }, 0);
@@ -123,5 +123,5 @@ function buildChapter(E) {
   tl.to(sc.querySelector(".ft"), { opacity: 1, duration: 0.5 }, at("T26", "یہ ویڈیو"));
   E.txt(tFirst, rs.a + 0.5, "safety card"); E.appear(tFirst, "safety");
   (window.__READ = window.__READ || []).push({ id: "safety", readable: +(rs.a - tFirst).toFixed(2) });
-  E.reset(rs.a, DUR, "CUP_R5", "خلاصہ اور صلح", "RECAP · SULAH");
+  E.reset(rs.a, DUR, "CUP_R5", "RECAP &amp; SULAH", null);
 }

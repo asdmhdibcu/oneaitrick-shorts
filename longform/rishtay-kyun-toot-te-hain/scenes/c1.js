@@ -8,8 +8,8 @@ function buildChapter(E) {
 
   // T06 · title on the low cup; who wins; the dishes that became "tum hamesha"
   const tWin = at("T06", "جیتے"), tDish = at("T06", "بات برتن");
-  const c0 = K.take(E, "CUP_CM1", 0, tWin - 0.1, { sfx: false });
-  E.kin(c0, "پہلا دباؤ: انا", 960, 300, 120, at("T06", "پہلا"), at("T06", "سوال", 2) - 0.3, { times: [at("T06", "پہلا"), at("T06", "دباؤ"), at("T06", "انا")], hot: [2] });
+  const c0 = K.take(E, "CUP_CM1", 0, tWin - 0.1, { sfx: false, fo: 0.2 });
+  K.head(E, c0, "PRESSURE 1: EGO", 960, 300, 120, at("T06", "پہلا"), at("T06", "سوال", 2) - 0.3, { times: [at("T06", "پہلا"), at("T06", "دباؤ"), at("T06", "انا")], hot: [2] });
   sfx(at("T06", "انا"), "thud", { g: 0.3 });
   const vF = K.vid(E, "V_TALK_F", tWin - 0.1, tDish - 0.1);
   E.kin(vF, "جیتے گا کون؟", 960, 300, 110, tWin, tDish - 0.5, { stagger: 0.18, hot: [2], hotColor: COL.red });
@@ -74,5 +74,5 @@ function buildChapter(E) {
   const gQ = K.over(E, "CUP_CM0", tQ - 0.1, rs.a, { dim: 0.5 });
   const qw = "میں جیتنا چاہتا ہوں… یا سمجھنا؟".split(/\s+/); const qt = [at("T09", "میں جیتنا"), at("T09", "جیتنا"), at("T09", "چاہتا"), at("T09", "ہوں", 2), at("T09", "یا سمجھنا"), at("T09", "سمجھنا")];
   E.kin(gQ, qw.join(" "), 960, 440, 96, qt[0], null, { times: qt, hot: [5], hotColor: COL.lime }); E.cover(qt[0] - 0.1, rs.a);
-  E.reset(rs.a, DUR, "CUP_R1", "موبائل اور مقابلہ", "MOBILE AUR MUQABLA");
+  E.reset(rs.a, DUR, "CUP_R1", "MOBILE &amp; COMPARISON", null);
 }

@@ -11,12 +11,12 @@ function buildChapter(E) {
   const tSol = at("T01", "سولہ"), tLand = at("T01", "سولہ ہزار", 1, "e");
   const cup = E.media(0, tn - 0.1, "CUP_HOOK", { vid: "v_hook", kb: [1, 1], dim: 0, sfx: false, fo: 0.6 });
   sfx(0, "sub", { g: 0.5 }); sfx(0, "room", { g: 0.2, d: T1end });
-  const lock = div(cup, "lock", "left:96px;top:236px");
-  const tt = div(lock, "ur-title", "", ["رشتے", "کیوں", "ٹوٹتے", "ہیں؟"].map((w) => `<span class="w">${w}</span>`).join(" ")); U(tt);
-  div(lock, "ro", "", "RISHTAY KYUN TOOT-TE HAIN?");
-  const row = div(lock, "score-row", "", `<div class="score"><span class="blank">__</span><span class="slash">/</span><span class="ten">10</span></div><span class="sc-ur" dir="rtl" lang="ur">آپ کا نمبر</span>`);
+  // the title is English (Asad, 10 Dec); narration and captions stay Urdu
+  const lock = div(cup, "lock en", "left:96px;top:200px");
+  const tt = div(lock, "ur-title en", "", ["WHY", "DO", "RELATIONSHIPS", "BREAK?"].map((w) => `<span class="w">${w}</span>`).join(" "));
+  const row = div(lock, "score-row", "", `<div class="score"><span class="blank">__</span><span class="slash">/</span><span class="ten">10</span></div><span class="sc-en">YOUR SCORE</span>`);
   tl.fromTo(tt.querySelectorAll(".w"), { y: 10, opacity: 0.88 }, { y: 0, opacity: 1, duration: 0.7, stagger: 0.12, ease: "power2.out" }, 0);
-  tl.fromTo(row, { opacity: 0, scale: 0.7, transformOrigin: "100% 50%" }, { opacity: 1, scale: 1, duration: 0.55, ease: "back.out(2.2)" }, 1.0); sfx(1.0, "pop", { g: 0.16 });
+  tl.fromTo(row, { opacity: 0, scale: 0.7, transformOrigin: "0% 50%" }, { opacity: 1, scale: 1, duration: 0.55, ease: "back.out(2.2)" }, 1.0); sfx(1.0, "pop", { g: 0.16 });
   const tEnd = at("T01", "وہ روز") - 0.25; tl.to(lock, { opacity: 0, y: -16, duration: 0.6, ease: "power1.in" }, tEnd); E.txt(0, tEnd + 0.6, "hook lockup");
   sfx(at("T01", "ٹوٹتے"), "crack", { g: 0.42 }); sfx(at("T01", "طعنہ"), "crack", { g: 0.3 }); sfx(at("T01", "خاموشی"), "breath", { g: 0 });
   const pl = div(cup, "phonelight", ""); const tf = at("T01", "فون");
@@ -81,7 +81,7 @@ function buildChapter(E) {
   const tq = at("T03", "تین سوال");
   ds.forEach((d, i) => tl.fromTo(d, { scale: 0.4, opacity: 0.3 }, { scale: 1, opacity: 1, backgroundColor: "#C8FF4D", borderColor: "#C8FF4D", duration: 0.4, ease: "back.out(2)" }, tq + i * 0.14));
   sfx(tq, "pops", { g: 0.14 }); E.appear(tq, "dots");
-  E.kin(g3, "ایک چھوٹا سا ٹیسٹ", 960, 420, 96, tTest, at("T03", "جواب صرف") - 0.45, { stagger: 0.14 });
+  K.head(E, g3, "A SMALL TEST", 960, 420, 104, tTest, at("T03", "جواب صرف") - 0.45, { times: [at("T03", "ایک چھوٹا"), at("T03", "چھوٹا"), at("T03", "ٹیسٹ")], hot: [2] });
   E.ur(g3, "جواب صرف آپ کے ذہن میں", 960, 420, at("T03", "جواب صرف"), null, { color: "#F5F5F2", size: 56 });
   K.take(E, "RM_HOME", tMar - 0.1, tNo - 0.1, { kb: [1, 1.03] });
   const tQ1 = at("T04", "لڑائی میں");
@@ -93,12 +93,12 @@ function buildChapter(E) {
   const qa = (k, label, text, first, hot) => { const p0 = pause("T04", "digest", k); const sh = K.over(E, BGQ[k - 1], qStart, p0.b, { dim: 0.58, fo: 0.35, sfx: "rise" });
     const words = text.split(/\s+/); const times = words.map((w, i) => { try { return at("T04", w.replace(/[،؟…:]/g, "")); } catch (e) { return first + i * 0.18; } }).map((t, i, a) => Math.max(t, i ? a[i - 1] : 0));
     K.question(E, sh, label, text, first, p0.b - 0.1, times, hot); qStart = p0.b; return sh; };
-  qa(1, "پہلا سوال", "لڑائی میں پہلے کون جیتتا ہے… انا، یا رشتہ؟", tQ1, [5, 7]);
-  qa(2, "دوسرا سوال", "کیا موبائل، ہماری بات چیت سے زیادہ وقت لے لیتا ہے؟", at("T04", "کیا موبائل"), [1]);
-  qa(3, "تیسرا سوال", "کیا گھر والوں کی بات… ہم دونوں کے درمیان آ جاتی ہے؟", at("T04", "کیا گھر والوں"), [1, 2]);
+  qa(1, "QUESTION 1", "لڑائی میں پہلے کون جیتتا ہے… انا، یا رشتہ؟", tQ1, [5, 7]);
+  qa(2, "QUESTION 2", "کیا موبائل، ہماری بات چیت سے زیادہ وقت لے لیتا ہے؟", at("T04", "کیا موبائل"), [1]);
+  qa(3, "QUESTION 3", "کیا گھر والوں کی بات… ہم دونوں کے درمیان آ جاتی ہے؟", at("T04", "کیا گھر والوں"), [1, 2]);
   const tSc = at("T04", "اب اِن تینوں"), tNum = at("T04", "نمبر دیجیے");
   const g4a = K.over(E, "RM_WARM", qStart, tNum - 0.1, { dim: 0.55 });
-  E.kin(g4a, "تین سوال • ایک نمبر", 960, 470, 80, tSc, null, { stagger: 0.16 });
+  K.head(E, g4a, "3 QUESTIONS · 1 SCORE", 960, 470, 92, tSc, null, { stagger: 0.16, hot: [3, 4] });
   const g4 = K.over(E, "CUP_CM6", tNum - 0.1, b4.t1 + 0.1, { dim: 0.55 });
   const pill = div(g4, "score", "position:absolute;left:960px;top:470px;opacity:0;transform-origin:50% 50%", `<span class="blank">__</span><span class="slash">/</span><span class="ten">10</span>`); gsap.set(pill, { xPercent: -50, yPercent: -50, scale: 1.6 });
   tl.fromTo(pill, { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1.6, duration: 0.6, ease: "back.out(2.4)" }, tNum); sfx(tNum, "pop", { g: 0.2 }); E.txt(tNum, g4.t1 + 0.5, "score pill"); E.appear(tNum, "pill");
@@ -116,17 +116,17 @@ function buildChapter(E) {
   const g5b = K.back(E, "CUP_RECAP", tP - 0.25, tShart - 0.1, { blur: 12, br: 0.32 });
   const cr = K.cracks(E, g5b, 560, 300, 800, 380);
   [0, 1, 2, 3, 4].forEach((i) => cr.crack(i, tP + i * 0.14, 0.45));
-  E.ur(g5b, "پانچ دباؤ", 960, 780, tP, tA - 0.4, { color: "#e9dcc8", size: 56 });
+  K.head(E, g5b, "FIVE PRESSURES", 960, 790, 60, tP, tA - 0.4, { color: "#e9dcc8" });
   [1, 2, 3].forEach((i, k) => cr.gold(i, tA + k * 0.18, 0.8));
-  E.ur(g5b, "تین عادتیں", 960, 780, tA, null, { color: COL.gold, size: 56 });
+  K.head(E, g5b, "THREE HABITS", 960, 790, 60, tA, null, { color: COL.gold });
   // the red line: cold real footage (alone among people), the card on top; the music leaves
   const rs = pause("T05", "reset"), tMar5 = at("T05", "جہاں مار"), tH = at("T05", "حفاظت");
   const cold = "saturate(.55) brightness(.78) contrast(1.05)";
   K.vid(E, "V_ALONE_A", tShart - 0.1, tShart - 0.1 + 7.9, { dim: 0.5, grade: cold, kb: [1.04, 1.1] });
   K.vid(E, "V_ALONE_B", tShart - 0.1 + 7.9, rs.a, { dim: 0.5, grade: cold, kb: [1.06, 1.12] });
-  const rc = div(E.root, "redcard", "left:960px;top:440px;opacity:0", `<div class="u">پہلے حفاظت</div><div class="s">مار پیٹ • دھمکی • قید جیسا کنٹرول</div>`); U(rc); gsap.set(rc, { xPercent: -50, yPercent: -50 });
+  const rc = div(E.root, "redcard", "left:960px;top:440px;opacity:0", `<div class="u en">SAFETY FIRST</div><div class="s">مار پیٹ • دھمکی • قید جیسا کنٹرول</div>`); U(rc); gsap.set(rc, { xPercent: -50, yPercent: -50 });
   tl.fromTo(rc, { opacity: 0, scale: 0.92 }, { opacity: 1, scale: 1, duration: 0.6, ease: E.EZ }, tMar5); tl.to(rc, { opacity: 0, duration: 0.4 }, rs.a);
   tl.fromTo(rc.querySelector(".u"), { color: "#ffffff" }, { color: "#FF6B6B", duration: 0.4 }, tH); E.txt(tMar5, rs.a + 0.4, "redcard"); E.appear(tMar5, "redcard");
   sfx(tShart, "music_out", { g: 0 }); sfx(tH, "thud", { g: 0.24 });
-  E.reset(rs.a, DUR, "CUP_R0", "انا بمقابلہ محبت", "ANA VS MOHABBAT");
+  E.reset(rs.a, DUR, "CUP_R0", "EGO VS LOVE", null);
 }

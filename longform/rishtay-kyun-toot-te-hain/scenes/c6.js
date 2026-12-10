@@ -13,12 +13,12 @@ function buildChapter(E) {
   gsap.set(cupS.m, { x: 300, scale: 1.3, transformOrigin: "50% 50%" });
   const shade = div(cupS, "", "position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,6,5,.9) 0%,rgba(8,6,5,.6) 35%,rgba(8,6,5,0) 55%)");
   const L = div(cupS, "rlist", "");
-  const hd1 = div(L, "hd", "opacity:0", "پانچ دراڑیں"); U(hd1);
+  const hd1 = div(L, "hd en", "opacity:0", "FIVE CRACKS");
   tl.to(hd1, { opacity: 1, duration: 0.4 }, at("T27", "پانچ دراڑیں"));
-  [["انا", "انا"], ["موبائل", "موبائل"], ["گھر والوں کا دباؤ", "گھر والوں"], ["پیسے اور تھکن", "پیسے"], ["خاموشی", "خاموشی"]].forEach(([t, k]) => {
-    const r = div(L, "r", "opacity:0", `${t}<i></i>`); U(r); const ti = at("T27", k); tl.fromTo(r, { opacity: 0, x: 30 }, { opacity: 1, x: 0, duration: 0.4 }, ti); sfx(ti, "crack", { g: 0.12 }); });
-  const hd2 = div(L, "hd", "opacity:0;margin-top:10px", "تین سلوشنز"); U(hd2); tl.to(hd2, { opacity: 1, duration: 0.4 }, at("T27", "تین سلوشنز"));
-  [["سننا، بنا ٹوکے", "سننا"], ["”مجھے ایسا لگا“", "مجھے ایسا"], ["صلح کا مائنڈسیٹ", "صلح کرنے"]].forEach(([t, k]) => { const r = div(L, "r g", "opacity:0", `${t}<i></i>`); U(r); const ti = at("T27", k);
+  [["EGO", "انا"], ["MOBILE", "موبائل"], ["FAMILY PRESSURE", "گھر والوں"], ["MONEY &amp; FATIGUE", "پیسے"], ["SILENCE", "خاموشی"]].forEach(([t, k]) => {
+    const r = div(L, "r en", "opacity:0", `${t}<i></i>`); const ti = at("T27", k); tl.fromTo(r, { opacity: 0, x: 30 }, { opacity: 1, x: 0, duration: 0.4 }, ti); sfx(ti, "crack", { g: 0.12 }); });
+  const hd2 = div(L, "hd en", "opacity:0;margin-top:10px", "THREE SOLUTIONS"); tl.to(hd2, { opacity: 1, duration: 0.4 }, at("T27", "تین سلوشنز"));
+  [["LISTEN, DON'T INTERRUPT", "سننا"], ["“I FELT…”", "مجھے ایسا"], ["THE SULAH MINDSET", "صلح کرنے"]].forEach(([t, k]) => { const r = div(L, "r g en", "opacity:0", `${t}<i></i>`); const ti = at("T27", k);
     tl.fromTo(r, { opacity: 0, x: 30 }, { opacity: 1, x: 0, duration: 0.4 }, ti); sfx(ti, "shimmer", { g: 0.16 }); });
   E.txt(at("T27", "پانچ دراڑیں"), tGone + 0.4, "recap list"); E.appear(at("T27", "پانچ دراڑیں"), "list");
   tl.to(L, { opacity: 0, x: -30, duration: 0.5 }, tGone);
@@ -28,7 +28,7 @@ function buildChapter(E) {
 
   // T28 · the same three questions, one at a time over the rendered room; the score; the SULAH comment
   const tAp = at("T28", "اپنے رشتے"), tCom = at("T28", "اور کمنٹ");
-  E.kin(cupS, "وہی تین سوال، دوبارہ", 400, 440, 66, b27.t1 + 0.1, null, { color: "#9A9DA6" });
+  K.head(E, cupS, "THE SAME 3 QUESTIONS, AGAIN", 470, 440, 54, b27.t1 + 0.1, null, { color: "#C9CBD2", stagger: 0.12 });
   const gQ = K.over(E, "RM_HOME", tQ0, tAp - 0.1, { dim: 0.55, sfx: "whoosh" });
   const qs = [["انا، یا رشتہ؟", "انا", "موبائل"], ["موبائل، یا بات چیت؟", "موبائل", "گھر والوں"], ["گھر والوں کی بات… یا ہم دونوں؟", "گھر والوں", null]];
   qs.forEach(([t, k, nx]) => E.kin(gQ, t, 960, 430, 96, at("T28", k), nx ? at("T28", nx) - 0.3 : null, { stagger: 0.14 }));
@@ -51,7 +51,7 @@ function buildChapter(E) {
   // T29 · tonight, ten minutes (real footage); share (real footage); subscribe; the last line on the mirror of frame one
   const tShare = at("T29", "اگر یہ ویڈیو"), tSub = at("T29", "اور ایسی"), tLast = at("T29", "کیونکہ");
   const vF = K.vid(E, "V_FAM_D", b28.t1 - 0.05, tShare - 0.1, { dim: 0.32 });
-  E.kin(vF, "آج رات • دس منٹ • صرف سن لیجیے", 960, 300, 88, at("T29", "آج رات"), null, { stagger: 0.16, hot: [3, 4], hotColor: COL.gold });
+  E.kin(vF, "آج رات • دس منٹ • صرف سن لیجیے", 960, 300, 88, at("T29", "آج رات"), tShare - 0.5, { stagger: 0.16, hot: [3, 4], hotColor: COL.gold });
   const vW = K.vid(E, "V_WED_C", tShare - 0.1, tSub - 0.1, { dim: 0.34 });
   E.kin(vW, "کسی کے کام آ سکتی ہے؟ بھیج دیجیے", 960, 300, 84, tShare, null, { stagger: 0.12, hot: [6, 7] });
   const ar = E.svg(vW, 1920, 1080, `<g class="sh" opacity="0"><circle cx="960" cy="560" r="80" fill="rgba(200,255,77,.18)" stroke="#C8FF4D" stroke-width="5"/><path d="M925 585 L990 530 M990 530 L960 528 M990 530 L992 560" stroke="#C8FF4D" stroke-width="9" stroke-linecap="round" fill="none"/></g>`, "left:0;top:0");
@@ -62,10 +62,11 @@ function buildChapter(E) {
   const tS = at("T29", "سبسکرائب"); tl.fromTo(sb, { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(2)" }, tSub); tl.to(sb, { scale: 0.92, background: "#3a3d46", duration: 0.15, yoyo: true, repeat: 1 }, tS + 0.3); tl.to(sb, { background: "#3a3d46", duration: 0.2 }, tS + 0.65);
   sfx(tS + 0.3, "pop", { g: 0.22 }); E.txt(tSub, gSb.t1 + 0.5, "subscribe"); E.appear(tSub, "subscribe");
   const fin = E.media(tLast - 0.1, DUR, "CUP_FINAL", { kb: [1, 1], dim: 0, sfx: "swell", fi: 0.8 });
-  const lock = div(fin, "lock", "left:96px;top:236px;opacity:0");
-  const tt = div(lock, "ur-title", "", ["رشتے", "کیوں", "ٹوٹتے", "ہیں؟"].map((w) => `<span class="w">${w}</span>`).join(" ")); U(tt);
+  const lock = div(fin, "lock", "left:96px;top:200px;opacity:0");
+  lock.classList.add("en");
+  const tt = div(lock, "ur-title en", "", ["WHY", "DO", "RELATIONSHIPS", "BREAK?"].map((w) => `<span class="w">${w}</span>`).join(" "));
   tl.to(lock, { opacity: 1, duration: 0.8 }, tLast); E.txt(tLast, DUR, "final title"); E.appear(tLast, "final title");
-  tl.to(tt.querySelectorAll(".w")[2], { color: "#E9B44C", duration: 0.6 }, at("T29", "جڑتے")); sfx(at("T29", "جڑتے"), "shimmer", { g: 0.3 });
+  tl.to(tt.querySelectorAll(".w")[3], { color: "#E9B44C", duration: 0.6 }, at("T29", "جڑتے")); sfx(at("T29", "جڑتے"), "shimmer", { g: 0.3 });
   const end = div(document.getElementById("qlayer"), "", "position:absolute;inset:0;background:#000;opacity:0");
   tl.to(end, { opacity: 1, duration: 0.8, ease: "power1.in" }, DUR - 0.85);
 }

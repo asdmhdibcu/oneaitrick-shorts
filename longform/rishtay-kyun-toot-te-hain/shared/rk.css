@@ -183,3 +183,21 @@ html, body { width:1920px; height:1080px; overflow:hidden; background:var(--bg);
 
 /* stage 3: words often sit on bright pictures (the white cup, daylight footage) */
 .kin { text-shadow: 0 4px 26px rgba(0,0,0,.9), 0 0 70px rgba(0,0,0,.7), 0 2px 4px rgba(0,0,0,.8); }
+
+/* 10 Dec (Asad): the title, chapter cards and section headings are English; narration and captions stay Urdu */
+.en { font-family:"InterV",sans-serif !important; font-weight:900 !important; text-transform:uppercase; letter-spacing:.01em; direction:ltr; unicode-bidi:isolate; }
+.ehead { position:absolute; white-space:nowrap; line-height:1.1; text-shadow:0 6px 30px rgba(0,0,0,.85),0 0 60px rgba(0,0,0,.6); }
+.ehead .ew { display:inline-block; }
+.lock.en { width:1040px; }
+.ur-title.en { font-size:104px; line-height:1.02; white-space:normal; text-align:left; padding:0; color:#fbeedb; text-shadow:0 8px 40px rgba(0,0,0,.7); }
+.lock.en .score-row { justify-content:flex-start; margin-top:34px; }
+.sc-en { font-family:"Mono"; font-weight:700; font-size:26px; letter-spacing:.2em; color:rgba(245,245,242,.82); }
+.chapc .cu.en { font-size:96px; line-height:1.1; padding:10px 0; }
+.qlab.en { font-family:"Mono" !important; font-weight:700 !important; font-size:30px; letter-spacing:.24em; top:215px; }
+.habit .n.en { font-family:"Mono" !important; font-weight:700 !important; font-size:28px; letter-spacing:.24em; margin:16px 0 10px; }
+.habit .t.en { font-size:72px; line-height:1.1; margin:0 0 10px; }
+.safe .h.en { font-size:88px; line-height:1.1; margin:14px 0 20px; }
+.redcard .u.en { font-size:84px; line-height:1.1; margin:18px 0 6px; }
+.rlist .hd.en { font-family:"Mono" !important; font-weight:700 !important; font-size:24px; letter-spacing:.22em; color:var(--muted); text-align:left; margin:10px 0 6px; }
+.rlist .r.en { font-size:40px; line-height:1.5; justify-content:flex-start; text-align:left; }
+.ledger .h.en { font-size:40px; line-height:1.2; padding:14px 0 12px; }

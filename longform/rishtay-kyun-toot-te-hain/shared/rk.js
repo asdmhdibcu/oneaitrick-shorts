@@ -190,7 +190,8 @@
       if (title) {
         const ta = t0 + (o.titleAt || 1.35);
         tl.to(sh.m, { filter: "blur(6px) brightness(0.55)", duration: 0.7, ease: "power1.inOut" }, ta - 0.2);
-        const c = div(sh, "chapc", "opacity:0", `<div class="cu" dir="rtl" lang="ur">${title}</div>${ro ? `<div class="cr">${ro}</div>` : ""}<div class="cl"></div>`);
+        const en = !/[\u0600-\u06FF]/.test(title);   // English chapter cards (Asad, 10 Dec); Urdu still supported
+        const c = div(sh, "chapc", "opacity:0", `<div class="cu${en ? " en" : ""}"${en ? "" : ' dir="rtl" lang="ur"'}>${title}</div>${ro ? `<div class="cr">${ro}</div>` : ""}<div class="cl"></div>`);
         tl.fromTo(c, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.7, ease: EZ }, ta);
         tl.fromTo(c.querySelector(".cl"), { scaleX: 0 }, { scaleX: 1, duration: 0.9, ease: "power2.inOut" }, ta + 0.3);
         txt(ta, t1 + 0.5, "chapter:" + title); appear(ta, "chapter");
@@ -230,13 +231,14 @@
     /* ---------- Urdu karaoke captions (RTL, Nastaliq), hidden inside cover windows ---------- */
     function captions(CAPS) {
       const capsRoot = document.getElementById("caps");
+      let prevEnd = -1;   // a caption never fades in before the one before it has gone (no two lines on screen at once)
       (CAPS || []).forEach((cc) => {
         const keep = cc.w.filter((w) => !covers.some(([a, b]) => w.s >= a && w.s < b));
         if (!keep.length) return;
         let t1 = cc.t1; for (const [a] of covers) if (a > keep[0].s && a < t1) t1 = a;
         const c = div(capsRoot, "ucap"); c.setAttribute("dir", "rtl"); c.setAttribute("lang", "ur");
         const sp = keep.map((w) => { const s = document.createElement("span"); s.className = "cw" + (w.lat ? " lat" : ""); s.textContent = w.d; c.appendChild(s); c.appendChild(document.createTextNode(" ")); return { s, w }; });
-        const st = Math.max(cc.t0 - 0.08, keep[0].s - 0.1);
+        const st = Math.max(cc.t0 - 0.08, keep[0].s - 0.1, prevEnd + 0.01); prevEnd = t1;
         tl.fromTo(c, { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: Math.max(0.01, Math.min(0.14, t1 - st - 0.02)) }, st);
         tl.set(c, { opacity: 0 }, t1);
         sp.forEach(({ s, w }, k) => { const end = k + 1 < sp.length ? sp[k + 1].w.s : t1;

@@ -10,7 +10,7 @@ function buildChapter(E) {
   // T18 · title; the month; Islamabad (real page, reportedly); the counter
   const tMon = at("T18", "جب مہینے"), tIsb = at("T18", "اسلام آباد"), t25 = at("T18", "دو ہزار پچیس");
   const c0 = K.take(E, "CUP_CM3", 0, tMon - 0.1, { sfx: false });
-  E.kin(c0, "چوتھا دباؤ: پیسے اور تھکن", 960, 300, 108, at("T18", "چوتھا"), null, { times: ["چوتھا", "دباؤ", "پیسے", "اور", "تھکن"].map((w) => at("T18", w)), hot: [2, 4] });
+  K.head(E, c0, "PRESSURE 4: MONEY & FATIGUE", 960, 300, 100, at("T18", "چوتھا"), null, { times: ["چوتھا", "دباؤ", "پیسے", "اور", "تھکن"].map((w) => at("T18", w)), hot: [2, 4] });
   sfx(at("T18", "پیسے"), "thud", { g: 0.26 });
   const gM = K.back(E, "RM_HOME", tMon - 0.1, tIsb - 0.1, { blur: 10, br: 0.34 });
   const cal = div(gM, "", "position:absolute;left:560px;top:150px;width:800px;display:grid;grid-template-columns:repeat(6,1fr);gap:12px;opacity:0");
@@ -56,7 +56,7 @@ function buildChapter(E) {
   const vF = K.vid(E, "V_TALK_F3", tWait - 0.1, tFifth - 0.1, { dim: 0.28 });
   E.kin(vF, "”تم ٹھیک ہو؟“", 960, 300, 120, at("T20", "تم ٹھیک"), null, { stagger: 0.18, color: COL.ink });
   const c4 = K.take(E, "CUP_CM4", tFifth - 0.1, b20.t1, {});
-  E.kin(c4, "پانچواں دباؤ: خاموشی", 960, 300, 110, at("T20", "پانچواں"), null, { times: [at("T20", "پانچواں"), at("T20", "دباؤ"), at("T20", "خاموشی")], hot: [2], hotColor: "#9AA7C7" });
+  K.head(E, c4, "PRESSURE 5: SILENCE", 960, 300, 110, at("T20", "پانچواں"), null, { times: [at("T20", "پانچواں"), at("T20", "دباؤ"), at("T20", "خاموشی")], hot: [2], hotColor: "#9AA7C7" });
 
   // T21 · the waveform that goes flat; the room that splits into two worlds; the cup; the reset (R4 carries the land)
   const tHouse = at("T21", "وہ گھر"), tMine = at("T21", "میرا خیال"), la = pause("T21", "land").a;
@@ -76,5 +76,5 @@ function buildChapter(E) {
   E.kin(r2, "دو الگ دنیائیں", 960, 260, 100, tTwo, null, { stagger: 0.2 });
   const c2 = K.take(E, "CUP_CM2", tMine - 0.1, la, {});
   E.kin(c2, "لڑائی کے بعد کی خاموشی", 960, 300, 96, at("T21", "لڑائی کے بعد"), null, { stagger: 0.14, hot: [4], hotColor: "#9AA7C7" });
-  E.reset(la, DUR, "CUP_R4", "بچاؤ کیسے", "BACHAO KAISE", { crackAt: 3.9, phraseAt: 3.6, titleAt: 4.6 });
+  E.reset(la, DUR, "CUP_R4", "HOW TO SAVE IT", null, { crackAt: 3.9, phraseAt: 3.6, titleAt: 4.6 });
 }

@@ -9,7 +9,7 @@ function buildChapter(E) {
   // T10 · title in the room; the phone you won't throw; the moment; the scroll; phubbing
   const tProb = at("T10", "مسئلہ فون"), tUs = at("T10", "اور ہم"), tHab = at("T10", "اس عادت");
   const r0 = K.take(E, "RM_PHONE", 0, tProb - 0.1, { sfx: false, fo: 0.3 });
-  E.kin(r0, "دوسرا دباؤ: موبائل", 960, 300, 120, at("T10", "دوسرا"), at("T10", "پھینک") - 0.6, { times: [at("T10", "دوسرا"), at("T10", "دباؤ"), at("T10", "موبائل")], hot: [2] });
+  K.head(E, r0, "PRESSURE 2: MOBILE", 960, 300, 116, at("T10", "دوسرا"), at("T10", "پھینک") - 0.6, { times: [at("T10", "دوسرا"), at("T10", "دباؤ"), at("T10", "موبائل")], hot: [2] });
   sfx(at("T10", "موبائل"), "buzz", { g: 0.24 });
   const ph = E.svg(r0, 1920, 1080, `<g class="ph"><rect x="900" y="430" width="120" height="230" rx="22" fill="#0c0c0f" stroke="#3a3d46" stroke-width="5"/><rect x="910" y="444" width="100" height="196" rx="14" fill="#5b7bff"/></g>`, "left:0;top:0");
   const tTh = at("T10", "پھینک"), tBack = at("T10", "مانے");
@@ -80,5 +80,5 @@ function buildChapter(E) {
   K.split2(E, b12.t1 - 0.05, tThink - 0.1, "RM_QUIET", { reel: at("T13", "ریل") + 0.1, real: at("T13", "اصل زندگی") });
   const vA = K.vid(E, "V_ALONE_D", tThink - 0.1, rs.a, { dim: 0.3 });
   E.kin(vA, "ہم میں کیا کمی ہے؟", 960, 330, 100, at("T13", "ہم میں"), null, { stagger: 0.16, hot: [3] });
-  E.reset(rs.a, DUR, "CUP_R2", "گھر والوں کا دباؤ", "GHAR WALON KA PRESSURE");
+  E.reset(rs.a, DUR, "CUP_R2", "FAMILY PRESSURE", null);
 }

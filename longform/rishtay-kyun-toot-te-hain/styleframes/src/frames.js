@@ -107,7 +107,7 @@ function split() {
   const cam = new THREE.PerspectiveCamera(34, W / H, 0.1, 60); cam.position.set(0.15, 1.75, 4.9); cam.lookAt(0.05, 0.62, 0);
   cam.setViewOffset(W * 2, H, W, 0, W, H); // right half of a double-wide frame
   // shift so the room centres in the right half
-  if (!window.__ROOM_ONLY) cam.setViewOffset(W, H, -W * 0.25, 0, W, H);
+  if (!window.__ROOM_ONLY) cam.setViewOffset(W, H, -W * 0.25, 0, W, H); else cam.setViewOffset(W, H, -W * (+(new URLSearchParams(location.search).get("off") || 0.5)), 0, W, H);
   const floor = woodTable(scene, 14, "#2a2420");
   const wallM = new THREE.MeshStandardMaterial({ color: "#2b3138", roughness: 0.95 });
   const back = new THREE.Mesh(new THREE.PlaneGeometry(14, 6), wallM); back.position.set(0, 3, -1.6); back.receiveShadow = true; scene.add(back);
@@ -188,16 +188,18 @@ function plate() {
   let cup = null, key = "";
   // one frame from explicit params: c cracks, g gold, grow (last raw crack 0..1), tr (gold travel), orb (deg), dz (dolly), st (steam seconds), sa (steam amount), exp
   window.SETP = (o) => {
-    const P = Object.assign({ c: num("c", 0), g: num("g", 0), grow: num("grow", 1), tr: num("tr", 0), orb: num("orb", 0), dz: num("dz", 1), st: 0, sa: num("sa", 1), exp: num("exp", 1.1) }, o || {});
-    const kk = [P.c, P.g, (+P.grow).toFixed(3), (+P.tr).toFixed(3)].join("/");
-    if (kk !== key) { if (cup) scene.remove(cup); cup = buildCup(scene, { cracks: P.c, gold: P.g, travel: P.tr, steam: P.sa > 0, grow: P.grow }); cup.position.set(0.05, 0, 0.1); cup.rotation.y = 0.05; key = kk; }
+    const P = Object.assign({ c: num("c", 0), g: q.get("g") || "0", grow: num("grow", 1), tr: num("tr", 0), ts: q.get("ts"), deep: num("deep", 1), orb: num("orb", 0), dz: num("dz", 1), st: 0, sa: num("sa", 1), exp: num("exp", 1.1) }, o || {});
+    const gl = String(P.g).includes(",") || String(P.g).startsWith("[") ? String(P.g).replace(/[\[\]]/g, "").split(",").filter(Boolean).map(Number) : +P.g;
+    const tsl = P.ts == null ? null : String(P.ts).split(",").filter(Boolean).map(Number);
+    const kk = [P.c, P.g, P.ts, (+P.grow).toFixed(3), (+P.tr).toFixed(3), (+P.deep).toFixed(2)].join("/");
+    if (kk !== key) { if (cup) scene.remove(cup); cup = buildCup(scene, { cracks: P.c, gold: gl, travel: P.tr, tset: tsl, steam: P.sa > 0, grow: P.grow, deep0: P.deep }); cup.position.set(0.05, 0, 0.1); cup.rotation.y = 0.05; key = kk; }
     if (cup.userData.steam) cup.userData.steam.userData.tick(P.st, P.sa);
     r.toneMappingExposure = P.exp;
     const orb = P.orb * Math.PI / 180, L = new THREE.Vector3(...C[1]), P0 = new THREE.Vector3(...C[0]).sub(L);
     const pos = new THREE.Vector3(P0.x * Math.cos(orb) + P0.z * Math.sin(orb), P0.y, -P0.x * Math.sin(orb) + P0.z * Math.cos(orb)).multiplyScalar(P.dz).add(L);
     cam.position.copy(pos); cam.lookAt(L); c.render();
   };
-  window.SETP({});
+  window.SETP({ st: num("st", 1.7) });
   done();
 }
 function plateRoom(k, q) {

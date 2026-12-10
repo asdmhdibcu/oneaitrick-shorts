@@ -29,6 +29,20 @@
       throw new Error("P missing: " + phrase + " #" + (k || 1));
     }
 
+    // at("T03", "تین سوال", k, "e"): the k-th match of a phrase inside one block (robust when words repeat across a page)
+    const WB = (o.words || []).map((w) => ({ n: norm(w.text), s: w.start, e: w.end, b: w.b }));
+    function at(blk, phrase, k, edge) {
+      const parts = phrase.split(/\s+/).map(norm).filter(Boolean); let c = 0; const L = WB.filter((w) => w.b === blk);
+      for (let i = 0; i + parts.length <= L.length; i++) {
+        let ok = true; for (let j = 0; j < parts.length; j++) if (L[i + j].n !== parts[j]) { ok = false; break; }
+        if (ok && ++c === (k || 1)) return edge === "e" ? L[i + parts.length - 1].e : L[i].s;
+      }
+      throw new Error("at missing: " + blk + " " + phrase + " #" + (k || 1));
+    }
+    const PAUSES = window.PAUSES || [], BLOCKS = window.BLOCKS || [];
+    const pause = (blk, kind, k) => { const L = PAUSES.filter((p) => p.blk === blk && (!kind || p.k === kind)); const p = L[(k || 1) - 1]; if (!p) throw new Error("pause missing " + blk + " " + kind); return p; };
+    const blk = (id) => { const b = BLOCKS.find((x) => x.id === id); if (!b) throw new Error("block missing " + id); return b; };
+
     /* ---------- helpers ---------- */
     function div(p, c, css, html) { const d = document.createElement("div"); if (c) d.className = c; if (css) d.style.cssText = css; if (html != null) d.innerHTML = html; (p || root).appendChild(d); return d; }
     function svg(p, w, h, inner, css) { const s = document.createElementNS(NS, "svg"); s.setAttribute("width", w); s.setAttribute("height", h); s.setAttribute("viewBox", `0 0 ${w} ${h}`); s.style.cssText = "position:absolute;overflow:visible;" + (css || ""); s.innerHTML = inner; (p || root).appendChild(s); return s; }
@@ -43,7 +57,7 @@
     function draw(t, el, d, ease) { const L = el.getTotalLength ? el.getTotalLength() : 1000; el.style.strokeDasharray = L; tl.set(el, { strokeDashoffset: L }, 0); tl.fromTo(el, { strokeDashoffset: L }, { strokeDashoffset: 0, duration: d || 0.9, ease: ease || "power2.inOut" }, t); }
     // odometer-style counter: lands exactly at t1 (easeOutExpo), formatted with thousands separators
     function count(el, t0, t1, from, to, fmt, ease) { const ob = { v: from }; const f = fmt || ((x) => Math.round(x).toLocaleString("en-US")); tl.set(el, { textContent: f(from) }, Math.max(0, t0 - 0.01));
-      tl.fromTo(ob, { v: from }, { v: to, duration: t1 - t0, ease: ease || "expo.out", onUpdate() { el.textContent = f(ob.v); } }, t0); }
+      tl.fromTo(ob, { v: from }, { v: to, duration: t1 - t0, ease: ease || "expo.out", immediateRender: false, onUpdate() { el.textContent = f(ob.v); } }, t0); }
 
     /* ---------- shots: one full-frame layer each ---------- */
     function shot(t0, t1, name, o) {
@@ -73,9 +87,12 @@
         const ms = o.ms || 0, len = Math.min(t1 - t0 + (o.fo != null ? o.fo : 0.5) + 0.1, DUR - t0);
         if (ms + len > M.d + 0.05) console.warn(`clip short: ${id} needs ${len.toFixed(2)} from ${ms}, has ${(M.d - ms).toFixed(2)}`);
         const vid = o.vid || ("v_" + id + "_" + Math.round(t0 * 100));
+        // the renderer only honours a clip's start offset reliably from 0: a trimmed copy (make_cuts_rk.py) plays instead
+        const CUT = ms > 0 ? (window.MEDIA_CUTS || {})[id + "@" + ms] : null;
+        if (ms > 0 && !CUT) console.warn("no cut for " + id + "@" + ms);
         m = document.getElementById(vid);
-        if (!m) { m = document.createElement("video"); m.id = vid; m.muted = true; m.setAttribute("muted", ""); m.setAttribute("playsinline", ""); m.src = M.src;
-          m.setAttribute("data-start", t0.toFixed(3)); m.setAttribute("data-duration", Math.min(len, M.d - ms).toFixed(3)); m.setAttribute("data-media-start", String(ms)); }
+        if (!m) { m = document.createElement("video"); m.id = vid; m.muted = true; m.setAttribute("muted", ""); m.setAttribute("playsinline", ""); m.src = CUT ? CUT.src : M.src;
+          m.setAttribute("data-start", t0.toFixed(3)); m.setAttribute("data-duration", Math.min(len, M.d - ms).toFixed(3)); m.setAttribute("data-media-start", CUT ? "0" : String(ms)); }
         m.className = "clip mfill";
         (window.__VIDS = window.__VIDS || []).push({ id: vid, src: M.src, start: +t0.toFixed(3), dur: +Math.min(len, M.d - ms).toFixed(3), ms });
       } else { m = document.createElement("img"); m.className = "mfill"; m.src = M.src; }
@@ -118,7 +135,12 @@
     // sweeps: [[hlKey, t, dur]]; the card is one element (the capture + its source line)
     function capture(p, t0, t1, id, o) {
       o = o || {};
-      const PR = (window.PROOFS || {})[id]; if (!PR) throw new Error("no capture " + id);
+      const PR = (window.PROOFS || {})[id];
+      if (!PR) { // not in hand: a red slot that names what is missing (QA lists it; the final render is blocked on it)
+        const miss = div(p, "missing", `left:${o.x || 120}px;top:${o.y || 120}px;width:${(o.w || 800) + 48}px;opacity:0`, `CAPTURE NEEDED<br><b>${id}</b><br>${o.need || ""}`);
+        tl.fromTo(miss, { opacity: 0 }, { opacity: 1, duration: 0.3 }, t0); if (t1 < DUR - 0.05) tl.to(miss, { opacity: 0, duration: 0.3 }, t1);
+        (window.__MISSING = window.__MISSING || []).push(id); txt(t0, t1, "missing:" + id); return { wrap: miss, card: miss, box: miss, hls: {} };
+      }
       const w = o.w || 800, h = w * PR.h / PR.w;
       const wrap = div(p, "capwrap", `left:${o.x || 120}px;top:${o.y || 120}px;width:${w + 48}px;perspective:1400px;opacity:0`);
       const card = div(wrap, "ccard", "");
@@ -135,6 +157,46 @@
       txt(t0, Math.min(DUR, t1 + 0.4), "capture:" + id); appear(t0, "capture:" + id); sfx(t0, "paper", { g: 0.3 });
       (window.__MUSE = window.__MUSE || []).push({ id, t0: +t0.toFixed(2), t1: +t1.toFixed(2) });
       return { wrap, card, box, hls };
+    }
+
+    // kinetic Urdu: the words of a line rise in reading order (right to left), each on its own beat or on its spoken word
+    function kin(p, text, x, y, size, t0, t1, o) {
+      o = o || {};
+      const c = div(p, "kin" + (o.cls ? " " + o.cls : ""), `left:${x}px;top:${y}px;font-size:${size}px;color:${o.color || COL.ink}`);
+      c.setAttribute("dir", "rtl"); c.setAttribute("lang", "ur"); gsap.set(c, { xPercent: o.anchor === "r" ? -100 : -50, yPercent: -50 });
+      const ws = text.split(/\s+/).map((w) => { const s = document.createElement("span"); s.className = "kw"; s.innerHTML = w; c.appendChild(s); c.appendChild(document.createTextNode(" ")); return s; });
+      const times = o.times || ws.map((_, i) => t0 + i * (o.stagger || 0.12));
+      ws.forEach((s, i) => tl.fromTo(s, { opacity: 0, y: 26, filter: "blur(6px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: EZ }, times[i]));
+      (o.hot || []).forEach((i) => tl.to(ws[i], { color: o.hotColor || COL.lime, duration: 0.3 }, times[i] + 0.1));
+      if (t1 != null) tl.to(c, { opacity: 0, y: -14, duration: 0.4, ease: "power1.in" }, t1);
+      txt(t0, t1 == null ? DUR : t1 + 0.4, "kin:" + text); appear(t0, "kin"); if (o.sfx !== false) sfx(t0, "whoosh", { g: 0.08 });
+      c.ws = ws; return c;
+    }
+    // a designed card (one element): dark glass, an accent rule, Urdu text; o.icon = inline svg markup
+    function card(p, html, x, y, t0, t1, o) {
+      o = o || {};
+      const c = div(p, "dcard" + (o.cls ? " " + o.cls : ""), `left:${x}px;top:${y}px;${o.w ? "width:" + o.w + "px;" : ""}--ac:${o.color || COL.lime};opacity:0`, html);
+      gsap.set(c, { xPercent: -50, yPercent: -50 });
+      tl.fromTo(c, { opacity: 0, y: 40, scale: 0.96 }, { opacity: 1, y: 0, scale: 1, duration: 0.6, ease: EZ }, t0);
+      if (t1 != null) tl.to(c, { opacity: 0, y: -20, duration: 0.4 }, t1);
+      txt(t0, t1 == null ? DUR : t1 + 0.4, "card"); appear(t0, "card"); sfx(t0, o.sfx || "card", { g: 0.2 });
+      return c;
+    }
+    // chapter reset: the cup take (its crack lands about 0.6 s in), then the next chapter's name over it, music phrase
+    function reset(t0, t1, take, title, ro, o) {
+      o = o || {};
+      const sh = media(t0, t1, take, { kb: [1, 1], dim: 0, sfx: "swell" });
+      sfx(t0 + (o.crackAt || 0.6), "crack", { g: 0.36 }); sfx(t0 + (o.phraseAt || 0), "phrase", { g: 0 });
+      if (title) {
+        const ta = t0 + (o.titleAt || 1.35);
+        tl.to(sh.m, { filter: "blur(6px) brightness(0.55)", duration: 0.7, ease: "power1.inOut" }, ta - 0.2);
+        const c = div(sh, "chapc", "opacity:0", `<div class="cu" dir="rtl" lang="ur">${title}</div>${ro ? `<div class="cr">${ro}</div>` : ""}<div class="cl"></div>`);
+        tl.fromTo(c, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.7, ease: EZ }, ta);
+        tl.fromTo(c.querySelector(".cl"), { scaleX: 0 }, { scaleX: 1, duration: 0.9, ease: "power2.inOut" }, ta + 0.3);
+        txt(ta, t1 + 0.5, "chapter:" + title); appear(ta, "chapter");
+      }
+      cover(t0, t1 + 0.2);
+      return sh;
     }
 
     /* ---------- background: warm drifting light on #0B0C10 (behind graphic shots), mood-tinted ---------- */
@@ -183,6 +245,7 @@
       });
     }
 
+    PAUSES.forEach((p) => { if (p.k === "digest" || p.k === "land") hold(p.a + 0.05, p.b, p.k + " " + p.blk); });
     function finalize() {
       const gp = { f: 0 }, gEl = document.getElementById("grain");
       tl.fromTo(gp, { f: 0 }, { f: DUR * 24, duration: DUR, ease: "none", onUpdate() { const f = Math.floor(gp.f); gEl.style.backgroundPosition = `${(f * 137) % 512}px ${(f * 271) % 512}px`; } }, 0);
@@ -197,9 +260,10 @@
       B.setAttribute("data-shots", JSON.stringify(SHOTS));
       B.setAttribute("data-holds", JSON.stringify(HOLDS));
       B.setAttribute("data-appear", JSON.stringify(APPEAR));
+      B.setAttribute("data-missing", JSON.stringify(window.__MISSING || []));
     }
 
-    return { tl, root, DUR, W, P, rnd, div, svg, sfx, txt, appear, hold, fadeIn, fadeOut, popIn, draw, count, shot, media, gshot, ur, chip, cover, capture,
+    return { at, pause, blk, PAUSES, BLOCKS, kin, card, reset, tl, root, DUR, W, P, rnd, div, svg, sfx, txt, appear, hold, fadeIn, fadeOut, popIn, draw, count, shot, media, gshot, ur, chip, cover, capture,
       mood, moods, captions, finalize, BG, COL, EZ };
   };
 })();

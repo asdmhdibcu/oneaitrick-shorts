@@ -11,7 +11,7 @@ with sync_playwright() as p:
     b = p.chromium.launch(args=["--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist", "--allow-file-access-from-files"])
     for n, q in items:
         t0 = time.time()
-        pg = b.new_page(viewport={"width": 1920, "height": 1080}, device_scale_factor=1.25)
+        pg = b.new_page(viewport={"width": 1920, "height": 1080}, device_scale_factor=float(os.environ.get("PLATE_SCALE", "1.25")))
         msgs = []
         pg.on("pageerror", lambda e: msgs.append("PAGEERROR " + str(e)))
         pg.goto("file://" + os.path.join(here, "frame.html") + "?" + q + "#plate")

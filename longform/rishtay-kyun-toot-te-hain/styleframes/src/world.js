@@ -100,7 +100,10 @@ export const CRACKS = [
   { seed: 53, th: 1.45, len: 0.20, dir: -0.9, y0: 0.18 },  // khamoshi: low hairline
 ];
 // state: cracks = how many cracks show; gold = how many are repaired with gold; travel = 0..1 gold light along the first raw crack
-export function buildCup(scene, { cracks = 1, gold = 0, travel = 0, steam = true, chai = true, grow = 1 } = {}) {
+export function buildCup(scene, { cracks = 1, gold = 0, travel = 0, steam = true, chai = true, grow = 1, tset = null, deep0 = 1 } = {}) {
+  // gold: a count (the first n cracks) or a list of crack indices; tset: cracks the gold light is travelling along (travel 0..1)
+  const gset = new Set(Array.isArray(gold) ? gold : [...Array(gold).keys()]);
+  const tS = new Set(tset == null ? [Array.isArray(gold) ? -1 : gold] : tset);
   const g = new THREE.Group();
   const porcelain = new THREE.MeshPhysicalMaterial({ color: "#f3eee6", roughness: 0.22, clearcoat: 0.9, clearcoatRoughness: 0.12, sheen: 0.2, sheenColor: new THREE.Color("#fff6ea") });
   const goldMat = new THREE.MeshStandardMaterial({ color: GOLD, metalness: 1, roughness: 0.22, emissive: GOLD, emissiveIntensity: 0.55 });
@@ -134,16 +137,17 @@ export function buildCup(scene, { cracks = 1, gold = 0, travel = 0, steam = true
     const p3 = pathTo3D(raw);
     const bi = Math.floor(raw.length * 0.45); const [bth, by] = raw[bi];
     const branch = pathTo3D(crackPath(c.seed + 100, bth, c.len * 0.4, by, (c.dir > 0 ? -0.9 : 0.9)));
-    if (i < gold) {
+    if (gset.has(i)) {
       g.add(tubeAlong(p3, 0.0042, goldMat)); g.add(tubeAlong(branch, 0.003, goldMat));
     } else {
       const last = i === cracks - 1 && grow < 1;
-      if (!last) { g.add(tubeAlong(p3, 0.0016, crackMat)); g.add(tubeAlong(branch, 0.0012, crackMat)); }
+      const dk = i === 0 ? deep0 : 1;
+      if (!last) { g.add(tubeAlong(p3, 0.0016 * dk, crackMat)); g.add(tubeAlong(branch, 0.0012 * dk, crackMat)); }
       else {
         if (grow > 0.02) g.add(tubeAlong(p3, 0.0016, crackMat, Math.min(1, grow / 0.75)));
         if (grow > 0.5) g.add(tubeAlong(branch, 0.0012, crackMat, Math.min(1, (grow - 0.5) / 0.5)));
       }
-      if (i === gold && travel > 0) {
+      if (tS.has(i) && travel > 0) {
         g.add(tubeAlong(p3, 0.0036, goldMat, travel));
         const head = p3[Math.max(1, Math.round(p3.length * travel)) - 1];
         const spark = new THREE.Mesh(new THREE.SphereGeometry(0.0075, 16, 12), new THREE.MeshBasicMaterial({ color: new THREE.Color("#ffe3a0").multiplyScalar(2.2), toneMapped: false }));

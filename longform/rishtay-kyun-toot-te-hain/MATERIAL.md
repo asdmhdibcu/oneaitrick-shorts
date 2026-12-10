@@ -1,4 +1,4 @@
-# Material list · Rishtay Kyun Toot-te Hain? (script v1)
+# Material list · Rishtay Kyun Toot-te Hain? (script v2)
 
 Every asset the video needs, chapter by chapter. **DONE** = in hand · **NEEDED** = must exist before the full render · **OPTIONAL** = improves it. Who: **C** = Claude builds it in code (free) · **M** = Muse captures or sources it · **A** = Asad (approval or a file only he has). Real material carries every real beat; code graphics explain; nothing generated stands in for a real page, place or person.
 
@@ -6,7 +6,7 @@ Every asset the video needs, chapter by chapter. **DONE** = in hand · **NEEDED*
 
 | File | Licence (from BROLL-NOTE) | Planned use | Note |
 |---|---|---|---|
-| `family-meal-together.mp4` | Oxlaey, CC BY-SA 3.0 | Ch.3 T14 "hamare ghar, hamari taaqat" (family kitchen, 4 s+); the tulip bouquet at 0:01.9 is the reel still in styleframe 4 | ILLUSTRATIVE; never captioned as a Pakistani family or a real case; credit in description |
+| `family-meal-together.mp4` | Oxlaey, CC BY-SA 3.0 | Ch.3 T14 "hamare ghar, hamari ik qism ke taaqat" (family kitchen, 4 s+). Styleframe 4 v2 no longer uses its tulip still: the reel is now a rich-lifestyle illustration drawn in code | ILLUSTRATIVE; never captioned as a Pakistani family or a real case; credit in description |
 | `people-in-conversation.mp4` | AthanasiadisDim, CC BY-SA 4.0 | Ch.5 T22 "ek bolta hai, doosra sirf sunta hai" (one man talking to someone off camera) | ILLUSTRATIVE |
 | `alone-among-people.mp4` | NOWNESS, CC BY 3.0 | Ch.4 T21 "ek hi kamray mein... do alag duniyaaen" (alone among people) | ILLUSTRATIVE |
 | `arabic-coffee-pour.mp4` | Sarah Canbel, CC BY-SA 4.0 | Unused for now | It's Arabic coffee in a finjan, not chai; next to our chai cup it would read as a second, different cup. Kept as a fallback hospitality shot for T26 |
@@ -62,8 +62,8 @@ Hands, rooms and places; no identifiable private couples; every clip keeps its I
 | T04, T28 | Three questions as kinetic Urdu type; «__ / 10» bubble; SULAH pill | DONE (type system); NEEDED: animation |
 | T06–T09 | **Ana vs mohabbat balance scale**: a brass scale on the table beside the cup; the ana pan is a hard dark stone, the mohabbat pan holds the chai cup; tilts on each "main", levels on "hum dono" | NEEDED |
 | T08, T24 | 3:00 timer and the 6-year line | NEEDED |
-| T10–T13 | Real room (two chairs, side table, cup, phone glow) + reel split screen (styleframe 4) | DONE as still |
-| T14–T17 | Pressure house: foundation «سہارا», weights, labels, lime boundary ring for "team" (styleframe 3) | DONE as still; NEEDED: the ring and build |
+| T10–T13 | Real room (two chairs, side table, cup, phone glow) + rich-lifestyle reel split screen (styleframe 4 v2: penthouse dinner, skyline, supercar and designer-bag feed cards, no real people) | DONE as still |
+| T14–T17 | Pressure house v2: illustrated Mian Biwi at the table with the cup, Ammi at the door, sister on a video call, susraal checklist, sahara foundation with three medallions, labels; lime boundary ring for "team" (styleframe 3 v2) | DONE as still; NEEDED: the ring, the build, and small character moves (blink, head turn, steam) |
 | T18 | Odometer 85,000 → 91,000 → 100,000+ with the REPORTEDLY chip | NEEDED |
 | T22–T25 | Three habit cards (listen / "mujhe aisa laga" / sulah), the statute document scene, counter 55 | NEEDED |
 | T26 | Safety card «پہلے حفاظت · پولیس 15 · 1099» | NEEDED (static, held 8 s+) |

@@ -2,8 +2,8 @@
  {
   "block": "T01",
   "title": "T01 · Hook",
-  "words": 60,
-  "speech": 27.3,
+  "words": 67,
+  "speech": 30.5,
   "pauses": 3.0,
   "start": 0.0,
   "tags": [
@@ -15,10 +15,10 @@
  {
   "block": "T02",
   "title": "T02 · Scope",
-  "words": 71,
-  "speech": 32.3,
+  "words": 73,
+  "speech": 33.2,
   "pauses": 1.4,
-  "start": 30.3,
+  "start": 33.5,
   "tags": [
    "[calm]"
   ]
@@ -26,10 +26,10 @@
  {
   "block": "T03",
   "title": "T03 · The test",
-  "words": 52,
-  "speech": 23.6,
+  "words": 58,
+  "speech": 26.4,
   "pauses": 0.8,
-  "start": 63.9,
+  "start": 68.0,
   "tags": [
    "[curious]"
   ]
@@ -37,10 +37,10 @@
  {
   "block": "T04",
   "title": "T04 · Three questions",
-  "words": 60,
-  "speech": 27.3,
+  "words": 62,
+  "speech": 28.2,
   "pauses": 5.3,
-  "start": 88.4,
+  "start": 95.2,
   "tags": [
    "[slowly]",
    "[warmly]",
@@ -50,10 +50,10 @@
  {
   "block": "T05",
   "title": "T05 · Promise and the red line",
-  "words": 64,
-  "speech": 29.1,
+  "words": 66,
+  "speech": 30.0,
   "pauses": 3.6,
-  "start": 121.0,
+  "start": 128.7,
   "tags": [
    "[calm]",
    "[serious]"
@@ -65,7 +65,7 @@
   "words": 48,
   "speech": 21.8,
   "pauses": 1.4,
-  "start": 153.6,
+  "start": 162.3,
   "tags": [
    "[curious]"
   ]
@@ -76,7 +76,7 @@
   "words": 48,
   "speech": 21.8,
   "pauses": 2.5,
-  "start": 176.9,
+  "start": 185.5,
   "tags": [
    "[thoughtful]",
    "[warmly]"
@@ -88,7 +88,7 @@
   "words": 45,
   "speech": 20.5,
   "pauses": 1.8,
-  "start": 201.2,
+  "start": 209.8,
   "tags": [
    "[curious]"
   ]
@@ -96,10 +96,10 @@
  {
   "block": "T09",
   "title": "T09 · Win or understand",
-  "words": 66,
-  "speech": 30.0,
+  "words": 67,
+  "speech": 30.5,
   "pauses": 6.6,
-  "start": 223.4,
+  "start": 232.1,
   "tags": [
    "[calm]",
    "[warmly]"
@@ -111,7 +111,7 @@
   "words": 57,
   "speech": 25.9,
   "pauses": 2.6,
-  "start": 260.0,
+  "start": 269.1,
   "tags": [
    "[amused]",
    "[chuckles]",
@@ -121,10 +121,10 @@
  {
   "block": "T11",
   "title": "T11 · A study, and its limit",
-  "words": 64,
-  "speech": 29.1,
+  "words": 66,
+  "speech": 30.0,
   "pauses": 3.5,
-  "start": 288.5,
+  "start": 297.6,
   "tags": [
    "[curious]",
    "[calm]"
@@ -136,7 +136,7 @@
   "words": 41,
   "speech": 18.6,
   "pauses": 1.8,
-  "start": 321.1,
+  "start": 331.1,
   "tags": [
    "[serious]",
    "[thoughtful]"
@@ -148,7 +148,7 @@
   "words": 47,
   "speech": 21.4,
   "pauses": 6.0,
-  "start": 341.6,
+  "start": 351.6,
   "tags": [
    "[thoughtful]",
    "[softly]"
@@ -157,10 +157,10 @@
  {
   "block": "T14",
   "title": "T14 · The strength, and the squeeze",
-  "words": 56,
-  "speech": 25.5,
+  "words": 60,
+  "speech": 27.3,
   "pauses": 2.6,
-  "start": 368.9,
+  "start": 378.9,
   "tags": [
    "[warmly]",
    "[gently]"
@@ -172,7 +172,7 @@
   "words": 52,
   "speech": 23.6,
   "pauses": 1.4,
-  "start": 397.0,
+  "start": 408.8,
   "tags": [
    "[gently]",
    "[curious]"
@@ -184,7 +184,7 @@
   "words": 47,
   "speech": 21.4,
   "pauses": 3.7,
-  "start": 422.0,
+  "start": 433.8,
   "tags": [
    "[curious]"
   ]
@@ -195,7 +195,7 @@
   "words": 46,
   "speech": 20.9,
   "pauses": 6.0,
-  "start": 447.1,
+  "start": 458.9,
   "tags": [
    "[thoughtful]",
    "[warmly]"
@@ -207,7 +207,7 @@
   "words": 51,
   "speech": 23.2,
   "pauses": 2.5,
-  "start": 474.0,
+  "start": 485.8,
   "tags": [
    "[serious]"
   ]
@@ -218,7 +218,7 @@
   "words": 49,
   "speech": 22.3,
   "pauses": 0.8,
-  "start": 499.7,
+  "start": 511.5,
   "tags": [
    "[calm]"
   ]
@@ -229,7 +229,7 @@
   "words": 44,
   "speech": 20.0,
   "pauses": 2.8,
-  "start": 522.8,
+  "start": 534.6,
   "tags": [
    "[gently]",
    "[softly]"
@@ -241,7 +241,7 @@
   "words": 50,
   "speech": 22.7,
   "pauses": 6.5,
-  "start": 545.6,
+  "start": 557.4,
   "tags": [
    "[softly]",
    "[pause]",
@@ -254,7 +254,7 @@
   "words": 69,
   "speech": 31.4,
   "pauses": 2.8,
-  "start": 574.8,
+  "start": 586.6,
   "tags": [
    "[warmly]",
    "[calm]"
@@ -263,10 +263,10 @@
  {
   "block": "T23",
   "title": "T23 · Habit 2: \"mujhe aisa laga\"",
-  "words": 57,
-  "speech": 25.9,
+  "words": 58,
+  "speech": 26.4,
   "pauses": 2.8,
-  "start": 608.9,
+  "start": 620.8,
   "tags": [
    "[gently]",
    "[curious]"
@@ -278,7 +278,7 @@
   "words": 54,
   "speech": 24.5,
   "pauses": 2.8,
-  "start": 637.7,
+  "start": 649.9,
   "tags": [
    "[warmly]"
   ]
@@ -286,10 +286,10 @@
  {
   "block": "T25",
   "title": "T25 · The law already makes room",
-  "words": 75,
-  "speech": 34.1,
+  "words": 76,
+  "speech": 34.5,
   "pauses": 3.7,
-  "start": 665.0,
+  "start": 677.3,
   "tags": [
    "[curious]",
    "[warmly]"
@@ -301,7 +301,7 @@
   "words": 80,
   "speech": 36.4,
   "pauses": 6.8,
-  "start": 702.8,
+  "start": 715.5,
   "tags": [
    "[serious]",
    "[slowly]"
@@ -313,7 +313,7 @@
   "words": 55,
   "speech": 25.0,
   "pauses": 3.3,
-  "start": 746.0,
+  "start": 758.7,
   "tags": [
    "[warmly]",
    "[gently]"
@@ -325,7 +325,7 @@
   "words": 42,
   "speech": 19.1,
   "pauses": 3.5,
-  "start": 774.3,
+  "start": 787.0,
   "tags": [
    "[curious]",
    "[warmly]"
@@ -337,7 +337,7 @@
   "words": 54,
   "speech": 24.5,
   "pauses": 1.4,
-  "start": 796.8,
+  "start": 809.6,
   "tags": [
    "[warmly]",
    "[softly]"

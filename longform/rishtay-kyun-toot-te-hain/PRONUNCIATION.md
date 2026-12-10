@@ -1,4 +1,6 @@
-# Pronunciation list · Rishtay Kyun Toot-te Hain? (script v1)
+# Pronunciation list · Rishtay Kyun Toot-te Hain? (script v2, locked 10 Dec 2026)
+
+**v2:** Asad's changes from `PRONUNCIATION-V2-CHANGES` are applied in place (rows marked *v2*), and new v2 words are added at the end (#123–#137). The Urdu column is exactly what goes into the voice text, so numbers and English words are spelled the way Asad says them.
 
 Words an Urdu voice clone or TTS commonly gets wrong, in order of first use. ★ = check first (key term, number, or a sound Roman spelling hides). Respelling: syllables split by hyphens, the stressed syllable in CAPS; it lives only in this sheet and voice notes, never on screen.
 
@@ -22,23 +24,23 @@ Recommendation: send the **Urdu-script** text (`script-urdu.md`) to the voice, n
 | 5 | T01 | ★ khamoshi | khaa-MO-shee | خاموشی | /xaːmoːʃiː/ | kh = throat /x/ | |
 | 6 | T01 | ehsaas | eh-SAAS | احساس | /ɛɦsaːs/ | | |
 | 7 | T01 | Union Councils | YOO-nee-un KOWN-silz | یونین کونسلز | /juːnɪjən kaʊnsɪlz/ | English loan | |
-| 8 | T01 | ★ do hazaar ikkees | do ha-ZAAR ik-KEES | دو ہزار اکیس | /d̪oː ɦəzaːr ɪkːiːs/ | year 2021, doubled k | |
+| 8 | T01 | ★ twenty twenty one yani do hazaar ikkees | TWEN-tee TWEN-tee WUN YAA-nee do ha-ZAAR ik-KEES | ٹونٹی ٹونٹی ون یعنی دو ہزار اکیس | /ʈwɛnʈiː ʈwɛnʈiː wʌn jaːniː d̪oː ɦəzaːr ɪkːiːs/ | *v2*: English year first, then Urdu (your spelling ٹونٹی; if the test says "toon-tee", the usual press spelling is ٹوئنٹی) | |
 | 9 | T01 | ★ gyarah hazaar | GYAA-rah ha-ZAAR | گیارہ ہزار | /ɡjaːrəɦ ɦəzaːr/ | 11,000 | |
 | 10 | T01 | ★ khula | KHUL-aa | خلع | /xʊlaː/ | throat /x/; often read "kula" | |
 | 11 | T01 | certificates | sar-TI-fi-kets | سرٹیفکیٹ | /sərʈɪfɪkeːʈs/ | English loan | |
 | 12 | T01 | ★ do hazaar chaubees | do ha-ZAAR chau-BEES | دو ہزار چوبیس | /d̪oː ɦəzaːr t͡ʃɔːbiːs/ | year 2024 | |
 | 13 | T01 | ★ solah hazaar | SO-lah ha-ZAAR | سولہ ہزار | /soːləɦ ɦəzaːr/ | 16,000 | |
-| 14 | T02 | ★ talaq | ta-LAAQ | طلاق | /t̪əlaːq/ | q is deep (uvular), not k | |
-| 15 | T02 | qaumi | QAU-mee | قومی | /qɔːmiː/ | q | |
+| 14 | T02 | ★ talaaq (also T19, T25) | ta-LAAQ | طلاق | /t̪əlaːq/ | *v2* spelling; q is deep (uvular), not k | |
+| 15 | T02 | national ya qaumi | NA-shun-al ya QAU-mee | نیشنل یا قومی | /næʃnəl jaː qɔːmiː/ | *v2*: English, then Urdu; q in qaumi | |
 | 16 | T02 | ghalti | GHAL-tee | غلطی | /ɣəlt̪iː/ | gh = throat /ɣ/ | |
 | 17 | T02 | auraton | AU-ra-tõ | عورتوں | /ɔːrət̪õː/ | nasal end | |
-| 18 | T02 | ★ sulah | SU-lah | صلح | /sʊləɦ/ | weight on SU (like subah); your note had su-LAH, so listen for both | |
+| 18 | T02 | ★ sulah | SU-lah | صلح | /sʊləɦ/ | *v2*: SU-lah, as in your v2 sheet (like subah) | |
 | 19 | T02 | nakaam | naa-KAAM | ناکام | /naːkaːm/ | | |
-| 20 | T03 | hamsafar | ham-sa-FAR | ہمسفر | /ɦəmsəfər/ | | |
+| 20 | T03 | hamsafar yani wife | ham-sa-FAR YAA-nee WIFE | ہمسفر یعنی وائف | /ɦəmsəfər jaːniː waɪf/ | *v2*: English after yani | |
 | 21 | T03 | qareeb | qa-REEB | قریب | /qəriːb/ | q | |
 | 22 | T04 | ★ larai | la-RAA-ee | لڑائی | /ləɽaːiː/ | ṛ flap, not r | |
 | 23 | T04 | jeetta | JEET-taa | جیتتا | /d͡ʒiːt̪t̪aː/ | held double t | |
-| 24 | T04 | ★ ana | a-NAA | انا | /ənaː/ | not the name "Anna" | |
+| 24 | T04 | ★ anaa (also T06, T07, T09, T27, T28) | a-NAA | انا | /ənaː/ | *v2* spelling; long final aa; not the name "Anna" | |
 | 25 | T04 | rishta | RISH-taa | رشتہ | /rɪʃt̪aː/ | | |
 | 26 | T04 | ★ baat-cheet | baat-CHEET | بات چیت | /baːt̪ t͡ʃiːt̪/ | dental t's | |
 | 27 | T04 | darmiyan | dar-mi-YAAN | درمیان | /d̪ərmɪjaːn/ | | |
@@ -76,30 +78,30 @@ Recommendation: send the **Urdu-script** text (`script-urdu.md`) to the voice, n
 | 59 | T11 | ta'alluq | ta-AL-luq | تعلق | /t̪əəlːʊq/ | held l, final q | |
 | 60 | T11 | suboot | su-BOOT | ثبوت | /sʊbuːt̪/ | | |
 | 61 | T12 | ★ Rawalpindi | raa-wal-PIN-dee | راولپنڈی | /raːʋəlpɪɳɖiː/ | retroflex ḍ | |
-| 62 | T12 | asbaab | as-BAAB | اسباب | /əsbaːb/ | | |
+| 62 | T12 | wajahen | wa-JA-hẽ | وجہیں | /ʋəd͡ʒəɦẽː/ | *v2* (was asbaab); nasal end | |
 | 63 | T12 | ★ muqabla | mu-QAAB-la | مقابلہ | /mʊqaːblaː/ | q, not k | |
-| 64 | T13 | ★ chaubees ghante | chau-BEES GHAN-tay | چوبیس گھنٹے | /t͡ʃɔːbiːs ɡʱəɳʈeː/ | 24; gh aspirated, ṇṭ retroflex | |
+| 64 | T13 | ★ 24 ghante (said chaubees ghante) | chau-BEES GHAN-tay | چوبیس گھنٹے | /t͡ʃɔːbiːs ɡʱəɳʈeː/ | *v2*: digits in Roman, Urdu words in the voice; gh aspirated, ṇṭ retroflex | |
 | 65 | T13 | thakan | THA-kan | تھکن | /t̪ʰəkən/ | aspirated th, never English "th" | |
 | 66 | T14 | taaqat | TAA-qat | طاقت | /t̪aːqət̪/ | q | |
 | 67 | T14 | susraal | sus-RAAL | سسرال | /sʊsraːl/ | | |
 | 68 | T14 | umeedein | u-MEE-dẽ | امیدیں | /ʊmiːd̪ẽː/ | nasal end | |
-| 69 | T16 | ★ chaar sau chhiyaasi | chaar SAU chhi-YAA-see | چار سو چھیاسی | /t͡ʃaːr sɔː t͡ʃʰɪjaːsiː/ | 486 | |
+| 69 | T16 | ★ 486 (said chaar sau chhiyaasi) | chaar SAU chhi-YAA-see | چار سو چھیاسی | /t͡ʃaːr sɔː t͡ʃʰɪjaːsiː/ | *v2*: digits in Roman, Urdu words in the voice | |
 | 70 | T16 | mutma'in | mut-ma-IN | مطمئن | /mʊt̪məɪn/ | | |
 | 71 | T16 | dulhanein | dul-HA-nẽ | دلہنیں | /d̪ʊlɦənẽː/ | nasal end | |
 | 72 | T17 | hadd | HADD | حد | /ɦəd̪ː/ | held d | |
 | 73 | T17 | bad-tameezi | bad-ta-MEE-zee | بدتمیزی | /bəd̪t̪əmiːziː/ | | |
 | 74 | T17 | sar aankhon par | sar AAN-khõ par | سر آنکھوں پر | /sər ãːkʰõː pər/ | kh here is /kʰ/, not throat | |
-| 75 | T18 | ★ do hazaar teis | do ha-ZAAR TE-ees | دو ہزار تئیس | /d̪oː ɦəzaːr t̪eːiːs/ | year 2023 | |
+| 75 | T18 | ★ 2023 (said do hazaar teyees) | do ha-ZAAR TE-ees | دو ہزار تئیس | /d̪oː ɦəzaːr t̪eːiːs/ | *v2*: digits in Roman, Urdu words in the voice | |
 | 76 | T18 | ★ pachaasi hazaar | pa-CHAA-see ha-ZAAR | پچاسی ہزار | /pət͡ʃaːsiː ɦəzaːr/ | 85,000 | |
-| 77 | T18 | ★ ikyaanve hazaar | ik-YAAN-vay ha-ZAAR | اکانوے ہزار | /ɪkjaːnʋeː ɦəzaːr/ | 91,000 | |
-| 78 | T18 | ★ do hazaar pachees | do ha-ZAAR pa-CHEES | دو ہزار پچیس | /d̪oː ɦəzaːr pət͡ʃiːs/ | year 2025 | |
+| 77 | T18 | ★ 91000 (said ikyaanve hazaar) | ik-YAAN-vay ha-ZAAR | اکانوے ہزار | /ɪkjaːnʋeː ɦəzaːr/ | *v2*: digits in Roman, Urdu words in the voice | |
+| 78 | T18 | ★ 2025 (said do hazaar pachees) | do ha-ZAAR pa-CHEES | دو ہزار پچیس | /d̪oː ɦəzaːr pət͡ʃiːs/ | *v2*: digits in Roman, Urdu words in the voice | |
 | 79 | T18 | ★ ek lakh | ek LAAKH | ایک لاکھ | /eːk laːkʰ/ | 100,000; kh is /kʰ/, not throat | |
 | 80 | T18 | khaali | KHAA-lee | خالی | /xaːliː/ | throat /x/ | |
 | 81 | T18 | chubhti | CHUBH-tee | چبھتی | /t͡ʃʊbʱt̪iː/ | aspirated bh | |
 | 82 | T19 | kharche | KHAR-chay | خرچے | /xərt͡ʃeː/ | throat /x/ | |
 | 83 | T19 | berozgari | be-roz-GAA-ree | بے روزگاری | /beːroːzɡaːriː/ | | |
 | 84 | T19 | nashay | NA-shay | نشے | /nəʃeː/ | | |
-| 85 | T19 | tehqeeq | teh-QEEQ | تحقیق | /t̪ɛɦqiːq/ | two q's | |
+| 85 | T19 | research | ree-SURCH | ریسرچ | /riːsərt͡ʃ/ | *v2*: English (was tehqeeq) | |
 | 86 | T19 | mizaaj | mi-ZAAJ | مزاج | /mɪzaːd͡ʒ/ | | |
 | 87 | T20 | thake | THA-kay | تھکے | /t̪ʰəkeː/ | aspirated th | |
 | 88 | T20 | paanchwan | PAANCH-vã | پانچواں | /pãːt͡ʃʋãː/ | two nasal vowels | |
@@ -118,18 +120,18 @@ Recommendation: send the **Urdu-script** text (`script-urdu.md`) to the voice, n
 | 101 | T24 | samajhdar | sa-majh-DAAR | سمجھدار | /səməd͡ʒʱd̪aːr/ | aspirated jh | |
 | 102 | T25 | qanoon | qaa-NOON | قانون | /qaːnuːn/ | q | |
 | 103 | T25 | ★ saalisi council | saa-li-SEE KOWN-sil | ثالثی کونسل | /saːlɪsiː kaʊnsɪl/ | legal term for arbitration council | |
-| 104 | T25 | ★ nabbe | NAB-bay | نوّے | /nəbːeː/ | 90; spelled نوے, said nabbe | |
+| 104 | T25 | ★ 90 days | NINE-tee DAYS | نائنٹی ڈیز | /naɪnʈiː deːz/ | *v2*: English, as you say it (not nabbe din) | |
 | 105 | T25 | mo'assir | mu-AS-sir | مؤثر | /mʊəsːɪr/ | held s | |
 | 106 | T25 | kaghaz | KAA-ghaz | کاغذ | /kaːɣəz/ | gh = throat /ɣ/ | |
-| 107 | T25 | ★ pachpan | PACH-pan | پچپن | /pət͡ʃpən/ | 55 | |
+| 107 | T25 | ★ fifty five couples | FIF-tee FIVE KUP-ulz | ففٹی فائیو کپلز | /fɪfʈiː faɪv kʌpəlz/ | *v2*: English, as you say it (not pachpan joron) | |
 | 108 | T26 | mehfooz | meh-FOOZ | محفوظ | /mɛɦfuːz/ | | |
 | 109 | T26 | pehra | PEH-raa | پہرا | /pɛɦraː/ | | |
 | 110 | T26 | bardasht | bar-DAASHT | برداشت | /bərd̪aːʃt̪/ | | |
-| 111 | T26 | ★ pandrah | PAND-rah | پندرہ | /pənd̪rəɦ/ | police 15 | |
+| 111 | T26 | ★ Police: 15 (said pandrah) | PAND-rah | پندرہ | /pənd̪rəɦ/ | *v2*: digits in Roman, Urdu word in the voice | |
 | 112 | T26 | ★ ek, sifar, nau, nau | ek, SI-far, NAU, NAU | ایک، صفر، نو، نو | /eːk sɪfər nɔː nɔː/ | helpline 1099, digit by digit | |
 | 113 | T26 | ghair mehfooz | ghair meh-FOOZ | غیر محفوظ | /ɣɛːr mɛɦfuːz/ | gh = throat /ɣ/ | |
-| 114 | T27 | sunehri | su-NEH-ree | سنہری | /sʊnɛɦriː/ | | |
-| 115 | T27 | jor | JOṚ | جوڑ | /d͡ʒoːɽ/ | ṛ flap | |
+| 114 | T27 | ★ solutions | so-LOO-shunz | سلوشنز | /səluːʃənz/ | *v2*: replaces "teen sunehri jor" | |
+| 115 | T27 | ★ sulah karny ka mindset | SU-lah KAR-nay ka MIND-set | صلح کرنے کا مائنڈسیٹ | /sʊləɦ kərneː kaː maɪnd̪seːʈ/ | *v2*: your phrasing (T24 keeps "sulah ka mindset") | |
 | 116 | T27 | ghayab | GHAA-yab | غائب | /ɣaːjəb/ | gh = throat /ɣ/ | |
 | 117 | T28 | ★ SULAH (keyword) | SU-lah | صلح | /sʊləɦ/ | must match #18 | |
 | 118 | T28 | paanch se saat | PAANCH se SAAT | پانچ سے سات | /pãːt͡ʃ seː saːt̪/ | nasal aa | |
@@ -137,3 +139,18 @@ Recommendation: send the **Urdu-script** text (`script-urdu.md`) to the voice, n
 | 120 | all | ghar / ghar walay | GHAR | گھر | /ɡʱər/ | aspirated g, not throat | |
 | 121 | all | khush, khatam, khatir | KHUSH, KHA-tam, KHAA-tir | خوش، ختم، خاطر | /xʊʃ/, /xət̪əm/, /xaːt̪ɪr/ | throat /x/ | |
 | 122 | all | hain, nahi, mein | HÃĨ, na-HĨ, MẼ | ہیں، نہیں، میں | /ɦɛ̃ː/, /nəɦĩː/, /mẽː/ | nasal; no n sound | |
+| 123 | T01 | ★ ik (also T14) | IK | اِک | /ɪk/ | *v2*: your casual "ek"; short i | |
+| 124 | T01 | lagne laga | LAG-nay la-GAA | لگنے لگا | /ləɡneː ləɡaː/ | *v2* | |
+| 125 | T01 | zyada dair tak | ZYAA-daa DAIR tak | زیادہ دیر تک | /zjaːd̪aː d̪eːr t̪ək/ | *v2*; dental d | |
+| 126 | T02 | clear (also T09 "bht clear") | KLEER | کلیئر | /kliːr/ | *v2*: English | |
+| 127 | T03 | numbers | NUM-barz | نمبرز | /nʌmbərz/ | *v2*: you say "numbers", so the voice text says نمبرز (v1 had نمبروں) | |
+| 128 | T03 | ★ zehan | ZE-han | ذہن | /zɛɦən/ | *v2*: replaces dil; your sheet has ze-HAN, natural Urdu leans ZE-han, so listen for both | |
+| 129 | T03 | ★ rakhy | RAKH-ay | رکھے | /rəkʰeː/ | *v2*: spelled like your karny → کرنے; kh here is /kʰ/, not throat. If you meant rakh-EIN, the voice text becomes رکھیں | |
+| 130 | T04 | phr | PHIR | پھر | /pʰɪr/ | *v2*: aspirated ph, not f | |
+| 131 | T05 | pressure | PRE-shur | پریشر | /prɛʃər/ | *v2*: English after yani | |
+| 132 | T09 | bht | BO-hat | بہت | /bəɦʊt̪/ | *v2*: same word as #96 | |
+| 133 | T11 | sukoon | su-KOON | سکون | /sʊkuːn/ | *v2*: yani gloss for itminan | |
+| 134 | T14 | ik qism ke | ik QISM kay | اِک قسم کے | /ɪk qɪsm keː/ | *v2*: q is deep; kept as "ke" as you wrote it | |
+| 135 | T14 | saath dena | SAATH DE-naa | ساتھ دینا | /saːt̪ʰ d̪eːnaː/ | *v2*: aspirated th | |
+| 136 | T18 | ★ 2024 (said do hazaar chaubees) | do ha-ZAAR chau-BEES | دو ہزار چوبیس | /d̪oː ɦəzaːr t͡ʃɔːbiːs/ | *v2*: not in your change list; I used the Urdu form, as in T01. Mark it if you say "twenty twenty four" | |
+| 137 | T23 | lame excuses | LAME ex-KYOO-ziz | لیم ایکسکیوزز | /leːm ɪkskjuːzɪz/ | *v2*: English, as you say it | |

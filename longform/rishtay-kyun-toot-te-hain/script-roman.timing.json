@@ -1,0 +1,346 @@
+[
+ {
+  "block": "T01",
+  "title": "T01 · Hook",
+  "words": 60,
+  "speech": 27.3,
+  "pauses": 3.0,
+  "start": 0.0,
+  "tags": [
+   "[softly]",
+   "[warmly]",
+   "[serious]"
+  ]
+ },
+ {
+  "block": "T02",
+  "title": "T02 · Scope",
+  "words": 71,
+  "speech": 32.3,
+  "pauses": 1.4,
+  "start": 30.3,
+  "tags": [
+   "[calm]"
+  ]
+ },
+ {
+  "block": "T03",
+  "title": "T03 · The test",
+  "words": 52,
+  "speech": 23.6,
+  "pauses": 0.8,
+  "start": 63.9,
+  "tags": [
+   "[curious]"
+  ]
+ },
+ {
+  "block": "T04",
+  "title": "T04 · Three questions",
+  "words": 60,
+  "speech": 27.3,
+  "pauses": 5.3,
+  "start": 88.4,
+  "tags": [
+   "[slowly]",
+   "[warmly]",
+   "[short pause]"
+  ]
+ },
+ {
+  "block": "T05",
+  "title": "T05 · Promise and the red line",
+  "words": 64,
+  "speech": 29.1,
+  "pauses": 3.6,
+  "start": 121.0,
+  "tags": [
+   "[calm]",
+   "[serious]"
+  ]
+ },
+ {
+  "block": "T06",
+  "title": "T06 · Who wins",
+  "words": 48,
+  "speech": 21.8,
+  "pauses": 1.4,
+  "start": 153.6,
+  "tags": [
+   "[curious]"
+  ]
+ },
+ {
+  "block": "T07",
+  "title": "T07 · Two ledgers",
+  "words": 48,
+  "speech": 21.8,
+  "pauses": 2.5,
+  "start": 176.9,
+  "tags": [
+   "[thoughtful]",
+   "[warmly]"
+  ]
+ },
+ {
+  "block": "T08",
+  "title": "T08 · The first three minutes",
+  "words": 45,
+  "speech": 20.5,
+  "pauses": 1.8,
+  "start": 201.2,
+  "tags": [
+   "[curious]"
+  ]
+ },
+ {
+  "block": "T09",
+  "title": "T09 · Win or understand",
+  "words": 66,
+  "speech": 30.0,
+  "pauses": 6.6,
+  "start": 223.4,
+  "tags": [
+   "[calm]",
+   "[warmly]"
+  ]
+ },
+ {
+  "block": "T10",
+  "title": "T10 · Not the phone",
+  "words": 57,
+  "speech": 25.9,
+  "pauses": 2.6,
+  "start": 260.0,
+  "tags": [
+   "[amused]",
+   "[chuckles]",
+   "[calm]"
+  ]
+ },
+ {
+  "block": "T11",
+  "title": "T11 · A study, and its limit",
+  "words": 64,
+  "speech": 29.1,
+  "pauses": 3.5,
+  "start": 288.5,
+  "tags": [
+   "[curious]",
+   "[calm]"
+  ]
+ },
+ {
+  "block": "T12",
+  "title": "T12 · What courts hear",
+  "words": 41,
+  "speech": 18.6,
+  "pauses": 1.8,
+  "start": 321.1,
+  "tags": [
+   "[serious]",
+   "[thoughtful]"
+  ]
+ },
+ {
+  "block": "T13",
+  "title": "T13 · Muqabla",
+  "words": 47,
+  "speech": 21.4,
+  "pauses": 6.0,
+  "start": 341.6,
+  "tags": [
+   "[thoughtful]",
+   "[softly]"
+  ]
+ },
+ {
+  "block": "T14",
+  "title": "T14 · The strength, and the squeeze",
+  "words": 56,
+  "speech": 25.5,
+  "pauses": 2.6,
+  "start": 368.9,
+  "tags": [
+   "[warmly]",
+   "[gently]"
+  ]
+ },
+ {
+  "block": "T15",
+  "title": "T15 · Two lists of expectations",
+  "words": 52,
+  "speech": 23.6,
+  "pauses": 1.4,
+  "start": 397.0,
+  "tags": [
+   "[gently]",
+   "[curious]"
+  ]
+ },
+ {
+  "block": "T16",
+  "title": "T16 · Two studies, two answers",
+  "words": 47,
+  "speech": 21.4,
+  "pauses": 3.7,
+  "start": 422.0,
+  "tags": [
+   "[curious]"
+  ]
+ },
+ {
+  "block": "T17",
+  "title": "T17 · A team, and a boundary",
+  "words": 46,
+  "speech": 20.9,
+  "pauses": 6.0,
+  "start": 447.1,
+  "tags": [
+   "[thoughtful]",
+   "[warmly]"
+  ]
+ },
+ {
+  "block": "T18",
+  "title": "T18 · Money",
+  "words": 51,
+  "speech": 23.2,
+  "pauses": 2.5,
+  "start": 474.0,
+  "tags": [
+   "[serious]"
+  ]
+ },
+ {
+  "block": "T19",
+  "title": "T19 · What the number holds",
+  "words": 49,
+  "speech": 22.3,
+  "pauses": 0.8,
+  "start": 499.7,
+  "tags": [
+   "[calm]"
+  ]
+ },
+ {
+  "block": "T20",
+  "title": "T20 · Tiredness",
+  "words": 44,
+  "speech": 20.0,
+  "pauses": 2.8,
+  "start": 522.8,
+  "tags": [
+   "[gently]",
+   "[softly]"
+  ]
+ },
+ {
+  "block": "T21",
+  "title": "T21 · Silence",
+  "words": 50,
+  "speech": 22.7,
+  "pauses": 6.5,
+  "start": 545.6,
+  "tags": [
+   "[softly]",
+   "[pause]",
+   "[sighs]"
+  ]
+ },
+ {
+  "block": "T22",
+  "title": "T22 · Habit 1: sun-na, bina toke",
+  "words": 69,
+  "speech": 31.4,
+  "pauses": 2.8,
+  "start": 574.8,
+  "tags": [
+   "[warmly]",
+   "[calm]"
+  ]
+ },
+ {
+  "block": "T23",
+  "title": "T23 · Habit 2: \"mujhe aisa laga\"",
+  "words": 57,
+  "speech": 25.9,
+  "pauses": 2.8,
+  "start": 608.9,
+  "tags": [
+   "[gently]",
+   "[curious]"
+  ]
+ },
+ {
+  "block": "T24",
+  "title": "T24 · Habit 3: sulah ka mindset",
+  "words": 54,
+  "speech": 24.5,
+  "pauses": 2.8,
+  "start": 637.7,
+  "tags": [
+   "[warmly]"
+  ]
+ },
+ {
+  "block": "T25",
+  "title": "T25 · The law already makes room",
+  "words": 75,
+  "speech": 34.1,
+  "pauses": 3.7,
+  "start": 665.0,
+  "tags": [
+   "[curious]",
+   "[warmly]"
+  ]
+ },
+ {
+  "block": "T26",
+  "title": "T26 · The red line, in full",
+  "words": 80,
+  "speech": 36.4,
+  "pauses": 6.8,
+  "start": 702.8,
+  "tags": [
+   "[serious]",
+   "[slowly]"
+  ]
+ },
+ {
+  "block": "T27",
+  "title": "T27 · The cup, whole",
+  "words": 55,
+  "speech": 25.0,
+  "pauses": 3.3,
+  "start": 746.0,
+  "tags": [
+   "[warmly]",
+   "[gently]"
+  ]
+ },
+ {
+  "block": "T28",
+  "title": "T28 · Score again",
+  "words": 42,
+  "speech": 19.1,
+  "pauses": 3.5,
+  "start": 774.3,
+  "tags": [
+   "[curious]",
+   "[warmly]"
+  ]
+ },
+ {
+  "block": "T29",
+  "title": "T29 · The last line",
+  "words": 54,
+  "speech": 24.5,
+  "pauses": 1.4,
+  "start": 796.8,
+  "tags": [
+   "[warmly]",
+   "[softly]"
+  ]
+ }
+]

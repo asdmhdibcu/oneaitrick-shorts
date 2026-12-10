@@ -64,11 +64,11 @@ Pause marks are placed in the edit, never left to the voice: `·` micro-breath 0
 | T10 Not the phone | 4:29 | 57 | amused → calm | 3→2 | · ; LAND 2.0 after "nazarandaz karna" | Phone between two chairs (room scene); chuckle bounces the phone; "Phubbing" as a word pop |
 | T11 Study and limit | 4:58 | 66 | curious → calm | 3→2 | D1.5 after "kam tha"; LAND 2.0 end | Proof line (paper abstract) + "300 · Karachi · Lahore · Islamabad"; caveat «تعلق، ثبوت نہیں» |
 | T12 What courts hear | 5:31 | 41 | serious → thoughtful | 3 | D1.2 after "wajah nahi"; · | Rawalpindi page with sweep; Facebook, TikTok, Instagram logos draw on as named; chip «ثابت شدہ اکیلی وجہ نہیں» |
-| T13 Muqabla | 5:52 | 47 | thoughtful → softly | 2 | LAND 3.0; RESET 3.0 | Split screen reel life / real room (styleframe 4); "kya kami hai?" holds on the real room; crack 2 |
-| T14 Strength, squeeze | 6:19 | 60 | warmly → gently | 3→2 | · ; LAND 2.0 after "sab se aakhir mein" | Pressure house: foundation glows «سہارا» first; weights enter on "darmiyan khara" |
-| T15 Two lists | 6:49 | 52 | gently → curious | 2→3 | · ; · | Weights labelled one at a time (styleframe 3); two lists slide in for shohar and biwi |
+| T13 Muqabla | 5:52 | 47 | thoughtful → softly | 2 | LAND 3.0; RESET 3.0 | Split screen: rich reel life (penthouse dinner, skyline, supercar, designer bags) vs the real room (styleframe 4 v2); "kya kami hai?" holds on the real room; crack 2 |
+| T14 Strength, squeeze | 6:19 | 60 | warmly → gently | 3→2 | · ; LAND 2.0 after "sab se aakhir mein" | Pressure house v2: Mian Biwi at the table with the cup; the «سہارا» foundation lights first; Ammi at the door, the sister's call and susraal's checklist enter on "darmiyan khara" |
+| T15 Two lists | 6:49 | 52 | gently → curious | 2→3 | · ; · | Each pressure labelled as it is named (styleframe 3 v2); two lists slide in for shohar and biwi |
 | T16 Two studies | 7:14 | 47 | curious → curious | 3 | D1.2 after "chhota tha"; LAND 2.5 after "khush mileen" | Two proof cards side by side, left lit then right; "two answers" split |
-| T17 Team and boundary | 7:39 | 46 | thoughtful → warmly | 2→3 | LAND 3.0; RESET 3.0 | Lime ring closes round the two chairs on "team"; weights stay outside it on "hadd"; crack 3 |
+| T17 Team and boundary | 7:39 | 46 | thoughtful → warmly | 2→3 | LAND 3.0; RESET 3.0 | Lime ring closes round Mian Biwi at the table on "team"; the pressures stay outside it on "hadd"; crack 3 |
 | T18 Money | 8:06 | 51 | serious → serious | 3 | LAND 2.5 after "ek lakh se zyada" | Odometer 85,000 → 91,000 → 100,000+ landing on each year; chip "REPORTEDLY" |
 | T19 What it holds | 8:32 | 49 | calm → calm | 2 | · | Card «ہر قسم کے فیملی کیسز»; lawyers' view as a quote line, labelled «رائے» |
 | T20 Tiredness | 8:55 | 44 | gently → softly | 2→1 | · ; LAND 2.0 after "tum theek ho?" | Two chairs at night, each lit separately; "tum theek ho?" as a single line, held |

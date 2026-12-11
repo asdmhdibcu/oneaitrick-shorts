@@ -1,20 +1,22 @@
 # Rishtay Kyun Toot-te Hain? · upload pack
 
-10 Dec 2026 · Asad Mehdi · long-form, Urdu (16:9, about 14 min)
+10 Dec 2026 · Asad Mehdi · long-form, Urdu narration, English title and on-screen headings (16:9, 12:54)
 
-**Status: draft pack. Waiting for: the voice (the ElevenLabs file host is blocked here), then the render. Chapter times below are the 132 wpm estimate and get replaced from the real take before upload. Nothing is posted without Asad's approval, and Claude does not post.**
+**Status: final render delivered. Waiting for: Asad's approval of the finished video. Nothing is posted until he approves, and Claude does not post.**
 
-Files (sent as files, not in git): `rishtay-thumbnail-16x9.jpg` (1920×1080), `rishtay-thumbnail-1280x720.jpg`, `rishtay-cover-9x16.jpg` (1080×1920). After the render: the 1080p master, a phone copy, and three SRTs (`.ur.srt` Urdu script, `.ur-Latn.srt` Roman Urdu, `.en.srt` English).
+Files (sent as files, not in git): the 1080p master `rishtay-kyun-toot-te-hain-1080p.mp4` (1920×1080, 30 fps, −14 LUFS), the phone-check copy `rishtay-kyun-toot-te-hain-phone.mp4` (1280×720), `rishtay-thumbnail-16x9.jpg` (1920×1080), `rishtay-thumbnail-1280x720.jpg` (YouTube's upload size), `rishtay-cover-9x16.jpg` (1080×1920), and three SRTs timed from the real takes: `.ur.srt` (Urdu script, the on-screen caption chunks), `.ur-Latn.srt` (Roman Urdu), `.en.srt` (English).
 
-## Title (Urdu first, a curious question, no bait)
+## Title (English, as confirmed 10 Dec; a curious question, no bait)
 
-1. **رشتے کیوں ٹوٹتے ہیں؟ انا، موبائل اور گھر والوں کا دباؤ | Rishtay Kyun Toot-te Hain?** (the search phrase first, in both scripts)
-2. **رشتہ ایک دن میں نہیں ٹوٹتا… پانچ دراڑیں اور تین عادتیں | Rishta Kyun Toota?** (the hook line as the title; matches the thumbnail)
-3. **لڑائی میں پہلے کون جیتتا ہے، انا یا رشتہ؟ | Shaadi Ka Asal Test** (the first test question; keep for a later A/B)
+1. **Why Do Relationships Break? Ego, Phones and Family Pressure | Rishtay Kyun Toot-te Hain** (recommended: the question first, then the three biggest pressures; the Roman search phrase after the bar)
+2. **Why Do Relationships Break? 5 Cracks and 3 Fixes** (repeats the thumbnail word for word, so keep it for an A/B test only)
+3. **Ego or Love: Who Wins the First Fight?** (the first test question; keep for a later A/B)
 
-Suggested pairing: title 2 with the cup thumbnail ("رشتہ کیوں ٹوٹا؟ · RISHTA KYUN TOOTA? · 5 دراڑیں • 3 حل"). The thumbnail has no faces and blames no one: a chai cup with three cracks, one already sealed in gold.
+Thumbnail: the cup with three cracks, one already sealed in gold, and the English title "WHY DO RELATIONSHIPS BREAK?" with "5 CRACKS • 3 FIXES". No faces, no blame. The video's own title card says the same words.
 
 ## Description
+
+Why do relationships break? Not in one day, but a little every day. Five pressures, three habits that can save a relationship, and a small test: give your relationship a score out of 10 at the start, and again at the end.
 
 رشتے ایک دن میں نہیں ٹوٹتے۔ وہ روز تھوڑا تھوڑا ٹوٹتے ہیں: ایک طعنہ، لمبی خاموشی، اور وہ رات جب فون بات سے زیادہ ضروری لگنے لگا۔ اس ویڈیو میں پانچ دباؤ، تین عادتیں، اور شروع اور آخر میں ایک چھوٹا سا ٹیسٹ: اپنے رشتے کو دس میں سے نمبر دیجیے۔
 
@@ -26,15 +28,15 @@ Na ilzaam, na gossip, na koi mazhabi faisla. Every number is shown with its plac
 
 Comment **SULAH** and your two numbers (before → after), e.g. "SULAH, 5 se 7".
 
-### Chapters (estimates; re-timed from the take before upload)
+### Chapters (from the final timing: each starts on its English chapter card)
 
-0:00 رشتے کیوں ٹوٹتے ہیں؟ (ٹیسٹ اور ایک شرط)
-2:42 انا بمقابلہ محبت
-4:29 موبائل اور مقابلہ
-6:19 گھر والوں کا دباؤ
-8:06 پیسے، تھکن، خاموشی
-9:47 بچاؤ کیسے: تین عادتیں
-12:39 خلاصہ اور SULAH
+0:00 Why do relationships break? (a small test)
+2:19 Ego vs love
+3:53 Mobile & comparison
+5:38 Family pressure
+7:15 Money, fatigue, silence
+8:51 How to save it: three habits
+11:35 Recap & SULAH
 
 ### Sources
 
@@ -54,7 +56,7 @@ Comment **SULAH** and your two numbers (before → after), e.g. "SULAH, 5 se 7".
 
 ### Credits
 
-Narration: Asad Mehdi's voice, generated with an ElevenLabs voice clone. 3D cup, illustrations and graphics made in code by One AI Trick. Illustrative footage (not the people or events in the story): Wikimedia Commons: family meal by Oxlaey (CC BY-SA 3.0), conversation by AthanasiadisDim (CC BY-SA 4.0), "alone among people" by NOWNESS (CC BY 3.0), Pakistani wedding (CC BY-SA 4.0) and couple holding hands (CC BY 3.0) [author names for these two still to be filled from their Commons pages]. Page captures: Express Tribune, shown for commentary and evidence. Music: original score made in code.
+Narration: Asad Mehdi's voice, generated with an ElevenLabs voice clone. 3D cup, illustrations and graphics made in code by One AI Trick. Illustrative footage (not the people or events in the story): Wikimedia Commons: family meal by Oxlaey (CC BY-SA 3.0), conversation by AthanasiadisDim (CC BY-SA 4.0), "alone among people" by NOWNESS (CC BY 3.0), Pakistani wedding by Mohammad Murtaza Zaidi (CC BY-SA 4.0), couple holding hands (CC BY 3.0) [author name still needed from Muse: the Commons page it came from]. Page captures: Express Tribune, shown for commentary and evidence. Music: original score made in code.
 
 ## Tags
 
@@ -71,7 +73,7 @@ Agar kahin maar-peet, dhamki ya control hai: pehle hifazat. Police 15 · muft qa
 ## Settings
 
 - **Altered or synthetic content: Yes.** The narration is a cloned voice (Asad's own clone), and the 3D cup and illustrations are made in code.
-- Language: Urdu. Subtitles: Urdu (script), Urdu (Roman), English.
+- Language: Urdu. Title and on-screen headings in English. Subtitles: Urdu (script), Urdu (Roman), English.
 - Category: Education. Audience: not made for kids.
 - Post time: Asad's call (Pakistan evening is the main audience; the channel default is 14:00 UTC).
-- Nothing is posted until Asad approves the finished draft.
+- Nothing is posted until Asad approves the finished video.

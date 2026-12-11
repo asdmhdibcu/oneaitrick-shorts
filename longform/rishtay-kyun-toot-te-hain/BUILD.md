@@ -62,3 +62,12 @@
   CUP_RECAP, 32–34 s, for long blurred backgrounds); clear `assets/vids/*.html` before `static_media_rk.py` or stale
   video tags survive; with 2 CPUs, never run checks
   while 3D takes render (checks time out).
+
+## Final render (10–11 Dec 2026)
+
+- Voice: Asad's zip of T01–T29 (MP3, cut from the joined file), trimmed to each take's exact length (lead-in offsets in `work/voice/user_offsets.json`) into `assets/audio/TNN.wav`. Speech starts within 0.2 s of the first aligned word in every take.
+- `qa_page.py` and `npx hyperframes check` on all 7 pages, then three render batches (c0 c1 c2 · c3 c4 c6 · c5), about 14–17 s of compute per second of video on 2 CPUs.
+- `soundtrack_full.py` was run again once every page was rendered: c3 and c6 each came out one frame longer than the plan, so page starts come from the rendered lengths. `make_srt_rk.py`, `make_coverage_rk.py` and `chapters_rk.py` use the rendered lengths too.
+- Join, mux, encode: `work/finish_final.sh` (the `finish_full.sh` commands without the media and prep steps). Measured: 1080p −14.0 LUFS / −2.3 dBTP; phone −14.1 LUFS / −1.6 dBTP.
+- Thumbnails: `thumbs/thumb.html`, English title; `python3 -I thumbs/render_thumbs.py OUTDIR`.
+- QA results: `QA.md`. Chapter times: `python3 -I chapters_rk.py`.

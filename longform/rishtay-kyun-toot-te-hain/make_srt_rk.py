@@ -12,8 +12,13 @@ from subs_segments import blocks, segments
 out = sys.argv[1]
 plan = json.load(open("work/plan.json")); pages = [f"c{k}" for k in range(7)]
 off, t = {}, 0.0
-for p in pages:
-    off[p] = t; t += plan[p]["dur"]
+for p in pages:  # page start = the rendered lengths when renders exist (as soundtrack_full.py), else the plan
+    d = plan[p]["dur"]; r = f"renders/{p}.mp4"
+    if os.path.exists(r):
+        import subprocess
+        n = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-count_packets", "-show_entries", "stream=nb_read_packets", "-of", "csv=p=0", r], capture_output=True, text=True).stdout.strip()
+        if n: d = int(n) / 30
+    off[p] = t; t += d
 def js(path, var):
     s = open(path).read(); i = s.index("window." + var + "=") + len(var) + 8; return json.JSONDecoder().raw_decode(s[i:])[0]
 def ts(x):
